@@ -1,0 +1,93 @@
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1c1e21;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --accent: #2563eb;
+  --soon: #9ca3af;
+  --warn-bg: #fff7ed;
+  --warn: #c2410c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111317;
+    --card: #1b1e24;
+    --text: #e6e8eb;
+    --muted: #9aa1ab;
+    --line: #2c3038;
+    --accent: #60a5fa;
+    --soon: #5b616b;
+    --warn-bg: #2a1d12;
+    --warn: #fdba74;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.top {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 16px;
+}
+.home { color: var(--text); font-weight: 700; text-decoration: none; font-size: 17px; }
+.crumbs { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.crumbs a { color: var(--accent); text-decoration: none; }
+.app { max-width: 760px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 22px; margin: 4px 0 4px; }
+h2 { font-size: 17px; margin: 24px 0 8px; }
+.sub { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+.grid { display: grid; gap: 10px; }
+.btn {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  color: var(--text);
+  text-decoration: none;
+}
+.btn:active { transform: scale(0.99); }
+.btn .t { font-weight: 600; font-size: 16px; }
+.btn .d { color: var(--muted); font-size: 13px; }
+.btn.off { opacity: 0.55; pointer-events: none; }
+.tag {
+  display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--muted); margin-left: 6px; vertical-align: 1px;
+}
+.notice {
+  background: var(--warn-bg); color: var(--warn);
+  border-radius: 10px; padding: 10px 12px; font-size: 13px; margin: 12px 0;
+}
+.picker {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px;
+}
+.picker label { font-size: 14px; font-weight: 600; display: block; margin-bottom: 6px; }
+.picker select {
+  width: 100%; font-size: 15px; padding: 8px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text);
+}
+.picker .r { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.feat {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 12px 14px; margin-bottom: 8px;
+}
+.feat .n { font-weight: 600; }
+.feat .d { font-size: 14px; margin-top: 2px; }
+.feat .p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.feat .note { font-size: 13px; color: var(--warn); margin-top: 4px; }
+.feat.no { opacity: 0.45; }
+.feat.no .n::after { content: "（你的机型不支持）"; font-weight: 400; font-size: 12px; color: var(--muted); }
+.models { font-size: 14px; }
+.models details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 6px; }
+.models summary { cursor: pointer; font-weight: 600; }
+.models ul { margin: 6px 0 2px; padding-left: 20px; }
+.src a { color: var(--accent); word-break: break-all; }
+.src li { font-size: 13px; margin-bottom: 4px; }
+.foot { text-align: center; font-size: 12px; color: var(--muted); padding: 24px 16px 32px; }

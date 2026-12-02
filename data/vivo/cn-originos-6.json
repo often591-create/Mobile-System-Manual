@@ -1,0 +1,175 @@
+{
+  "title": "OriginOS 6（国行版）",
+  "android": 16,
+  "released": "2025 年 10 月",
+  "summary": "随 vivo X300 系列与 iQOO 15 预装推出，其他机型从 2025 年 11 月起分批升级。",
+  "status_note": "本页功能列表整理自官方发布信息，功能名称为翻译整理，以手机上实际显示为准。设置路径会在实测后补上。",
+  "series": [
+    { "id": "x", "name": "X 系列（数字旗舰）" },
+    { "id": "xfold", "name": "X Fold 折叠屏" },
+    { "id": "xflip", "name": "X Flip 小折叠" },
+    { "id": "s", "name": "S 系列" },
+    { "id": "y", "name": "Y 系列" },
+    { "id": "iqoo", "name": "iQOO 数字系列" },
+    { "id": "iqoo-neo", "name": "iQOO Neo 系列" },
+    { "id": "iqoo-z", "name": "iQOO Z 系列" },
+    { "id": "pad", "name": "平板（vivo Pad / iQOO Pad）" }
+  ],
+  "models": [
+    { "name": "vivo X300 Pro", "series": "x", "upgrade": "预装" },
+    { "name": "vivo X300", "series": "x", "upgrade": "预装" },
+    { "name": "iQOO 15", "series": "iqoo", "upgrade": "预装" },
+
+    { "name": "vivo X Fold5", "series": "xfold", "upgrade": "2025-11" },
+    { "name": "vivo X200 Ultra", "series": "x", "upgrade": "2025-11" },
+    { "name": "vivo X200 Pro 卫星通信版", "series": "x", "upgrade": "2025-11" },
+    { "name": "vivo X200 Pro", "series": "x", "upgrade": "2025-11" },
+    { "name": "vivo X200 Pro mini", "series": "x", "upgrade": "2025-11" },
+    { "name": "vivo X200s", "series": "x", "upgrade": "2025-11" },
+    { "name": "vivo X200", "series": "x", "upgrade": "2025-11" },
+    { "name": "iQOO 13", "series": "iqoo", "upgrade": "2025-11" },
+    { "name": "iQOO Neo10 Pro+", "series": "iqoo-neo", "upgrade": "2025-11" },
+    { "name": "iQOO Neo10 Pro", "series": "iqoo-neo", "upgrade": "2025-11" },
+    { "name": "iQOO Neo10", "series": "iqoo-neo", "upgrade": "2025-11" },
+
+    { "name": "vivo X Fold3 Pro", "series": "xfold", "upgrade": "2025-12" },
+    { "name": "vivo X Fold3", "series": "xfold", "upgrade": "2025-12" },
+    { "name": "vivo X100 Ultra", "series": "x", "upgrade": "2025-12" },
+    { "name": "vivo X100s Pro", "series": "x", "upgrade": "2025-12" },
+    { "name": "vivo X100 Pro", "series": "x", "upgrade": "2025-12" },
+    { "name": "vivo X100s", "series": "x", "upgrade": "2025-12" },
+    { "name": "vivo X100", "series": "x", "upgrade": "2025-12" },
+    { "name": "iQOO 12 Pro", "series": "iqoo", "upgrade": "2025-12" },
+    { "name": "iQOO 12", "series": "iqoo", "upgrade": "2025-12" },
+    { "name": "iQOO Neo9S Pro+", "series": "iqoo-neo", "upgrade": "2025-12" },
+    { "name": "iQOO Neo9S Pro", "series": "iqoo-neo", "upgrade": "2025-12" },
+    { "name": "iQOO Neo9 Pro", "series": "iqoo-neo", "upgrade": "2025-12" },
+    { "name": "iQOO Neo9", "series": "iqoo-neo", "upgrade": "2025-12" },
+    { "name": "iQOO Z10 Turbo+", "series": "iqoo-z", "upgrade": "2025-12" },
+
+    { "name": "vivo X Fold2", "series": "xfold", "upgrade": "2026-01" },
+    { "name": "vivo X90 Pro+", "series": "x", "upgrade": "2026-01" },
+    { "name": "vivo X90 Pro", "series": "x", "upgrade": "2026-01" },
+    { "name": "vivo X90s", "series": "x", "upgrade": "2026-01" },
+    { "name": "vivo X90", "series": "x", "upgrade": "2026-01" },
+    { "name": "vivo S30 Pro mini", "series": "s", "upgrade": "2026-01" },
+    { "name": "vivo S30", "series": "s", "upgrade": "2026-01" },
+    { "name": "iQOO 11 Pro", "series": "iqoo", "upgrade": "2026-01" },
+    { "name": "iQOO 11S", "series": "iqoo", "upgrade": "2026-01" },
+    { "name": "iQOO 11", "series": "iqoo", "upgrade": "2026-01" },
+    { "name": "iQOO Z10 Turbo Pro", "series": "iqoo-z", "upgrade": "2026-01" },
+    { "name": "iQOO Z10 Turbo", "series": "iqoo-z", "upgrade": "2026-01" },
+
+    { "name": "vivo X Flip", "series": "xflip", "upgrade": "2026-02" },
+    { "name": "vivo S20 Pro", "series": "s", "upgrade": "2026-02" },
+    { "name": "vivo S20", "series": "s", "upgrade": "2026-02" },
+    { "name": "iQOO Neo8 Pro", "series": "iqoo-neo", "upgrade": "2026-02" },
+    { "name": "iQOO Neo8", "series": "iqoo-neo", "upgrade": "2026-02" },
+    { "name": "iQOO Z9 Turbo+", "series": "iqoo-z", "upgrade": "2026-02" },
+    { "name": "iQOO Z9 Turbo 长续航版", "series": "iqoo-z", "upgrade": "2026-02" },
+    { "name": "iQOO Z9 Turbo", "series": "iqoo-z", "upgrade": "2026-02" },
+    { "name": "iQOO Z9", "series": "iqoo-z", "upgrade": "2026-02" },
+
+    { "name": "vivo X Fold+", "series": "xfold", "upgrade": "2026-03" },
+    { "name": "vivo S19 Pro", "series": "s", "upgrade": "2026-03" },
+    { "name": "vivo S19", "series": "s", "upgrade": "2026-03" },
+    { "name": "vivo Pad5 Pro", "series": "pad", "upgrade": "2026-03" },
+    { "name": "vivo Pad5", "series": "pad", "upgrade": "2026-03" },
+    { "name": "vivo Pad5e", "series": "pad", "upgrade": "2026-03" },
+    { "name": "vivo Pad3 Pro", "series": "pad", "upgrade": "2026-03" },
+    { "name": "vivo Pad3", "series": "pad", "upgrade": "2026-03" },
+    { "name": "iQOO 10 Pro", "series": "iqoo", "upgrade": "2026-03" },
+    { "name": "iQOO 10", "series": "iqoo", "upgrade": "2026-03" },
+    { "name": "iQOO Pad5 Pro", "series": "pad", "upgrade": "2026-03" },
+    { "name": "iQOO Pad5", "series": "pad", "upgrade": "2026-03" },
+    { "name": "iQOO Pad5e", "series": "pad", "upgrade": "2026-03" },
+    { "name": "iQOO Pad2 Pro", "series": "pad", "upgrade": "2026-03" },
+    { "name": "iQOO Pad2", "series": "pad", "upgrade": "2026-03" },
+
+    { "name": "vivo S18 Pro", "series": "s", "upgrade": "2026-04" },
+    { "name": "vivo S18", "series": "s", "upgrade": "2026-04" },
+    { "name": "vivo S18e", "series": "s", "upgrade": "2026-04" },
+    { "name": "vivo Y500", "series": "y", "upgrade": "2026-04" },
+    { "name": "iQOO Neo7 竞速版", "series": "iqoo-neo", "upgrade": "2026-04" },
+    { "name": "iQOO Neo7", "series": "iqoo-neo", "upgrade": "2026-04" },
+    { "name": "iQOO Neo7 SE", "series": "iqoo-neo", "upgrade": "2026-04" },
+
+    { "name": "vivo Y300 GT", "series": "y", "upgrade": "2026-05" },
+    { "name": "vivo Y300 Pro+", "series": "y", "upgrade": "2026-05" },
+    { "name": "vivo Y300", "series": "y", "upgrade": "2026-05" },
+    { "name": "vivo Y300c", "series": "y", "upgrade": "2026-05" },
+    { "name": "vivo Y300t", "series": "y", "upgrade": "2026-05" },
+    { "name": "vivo Y300+", "series": "y", "upgrade": "2026-05" }
+  ],
+  "upgrade_note": "升级月份为 vivo 2025 年 10 月公布的公测计划，正式版推送时间可能不同。",
+  "sections": [
+    {
+      "title": "外观与操作",
+      "features": [
+        { "name": "光影空间设计", "desc": "新的设计语言，模拟自然光线和景深，让界面更有层次。", "support": "all" },
+        { "name": "通知堆叠", "desc": "同类通知叠在一起显示，通知栏更整齐。", "support": "all" },
+        { "name": "渐变模糊", "desc": "前景和背景之间用逐渐变化的模糊分隔，画面更清楚。", "support": "all" },
+        { "name": "镜面屏幕效果", "desc": "从不同角度看手机，画面会有不同的光影变化。", "support": "all" },
+        { "name": "AI 光效", "desc": "和小 V 互动时会出现对应的光效。", "support": "all" },
+        { "name": "自定义锁屏（华容网格）", "desc": "锁屏用模块化网格排版，时钟和照片的位置可以自由摆放。", "support": "all" },
+        { "name": "新动画效果", "desc": "弹性动效、形变和模糊过渡，开关 App 和切换画面更连贯。", "support": "all" },
+        { "name": "锁屏与桌面改进", "desc": "新增经典时钟样式，文件夹和图层管理更方便。", "support": "all" },
+        { "name": "主题与控制中心", "desc": "新增预设主题，控制中心统一音频和视频控制，拖放操作更顺手。", "support": "all" }
+      ]
+    },
+    {
+      "title": "流畅度与续航",
+      "features": [
+        { "name": "蓝河流畅引擎", "desc": "整套系统流畅度优化的总称，包含下面几项。", "support": "all" },
+        { "name": "双路渲染架构", "desc": "官方称帧率稳定性提高 11%，渲染效率提高 35%。", "support": "all" },
+        { "name": "超核架构", "desc": "官方称打开 App 快 11%，连续打开多个 App 快 14%。", "support": "all" },
+        { "name": "存储与内存优化", "desc": "优化 CPU 缓存、内存和储存，官方称重负载读写快 230%，内存回收快 15%。", "support": "all" },
+        { "name": "场景智能 2.0", "desc": "视频通话、刷短视频和玩游戏时自动省电，官方称续航提升 7% 到 18%。", "support": "all" },
+        { "name": "系统轻量化 3.0", "desc": "官方称待机时间最多延长 7%。", "support": "all" }
+      ]
+    },
+    {
+      "title": "AI 功能",
+      "features": [
+        { "name": "实况照片 AI 消除", "desc": "把实况照片（Live Photo）里不要的人或物体去掉。", "support": "all", "note": "国际版没有这个功能。" },
+        { "name": "小 V 圈搜 2.0", "desc": "圈出画面上的链接、商品或地址，直接辨识和搜索。", "support": "all" },
+        { "name": "小 V 记忆 2.0", "desc": "记录和整理屏幕上看过的内容，之后可以回头找。", "support": "all" },
+        { "name": "vivo 输入法与 AI 搜索", "desc": "输入法加入预测输入，搜索可以用对话的方式提问。", "support": "all" },
+        { "name": "快速购票", "desc": "加快演唱会、博物馆和旅游票的预订流程。", "support": "all" }
+      ]
+    },
+    {
+      "title": "跨设备互联",
+      "features": [
+        { "name": "vivo 办公套件", "desc": "在手机、电脑和网页之间快速传文件。", "support": "all" },
+        { "name": "摇一摇跨品牌传图", "desc": "两台设备一起摇一摇，就能传送高清照片，不耗流量。", "support": "all", "note": "国际版没有这个功能。" },
+        { "name": "连接 iPad", "desc": "支持和 iPad 之间接续使用 App。", "support": "all" },
+        { "name": "车机小窗 2.0", "desc": "把手机 App 以小窗显示在车机屏幕上。", "support": "all" },
+        { "name": "打印协同", "desc": "多设备之间支持协同打印。", "support": "all" }
+      ]
+    },
+    {
+      "title": "健康与无障碍",
+      "features": [
+        { "name": "护眼模式（AI 疲劳检测）", "desc": "检测眼睛疲劳并减少刺激，可以定时开启和预览效果。", "support": "all" },
+        { "name": "AI 睡眠模式", "desc": "官方称减少 25% 蓝光。", "support": "all" },
+        { "name": "动态视觉辅助", "desc": "在移动中（例如坐车）减少画面的动态模糊。", "support": "all" },
+        { "name": "人声增强", "desc": "让通话和声音更清楚。", "support": "all" },
+        { "name": "蓝牙助听器", "desc": "可以直接连接蓝牙助听器。", "support": "all" }
+      ]
+    },
+    {
+      "title": "手机管家与隐私",
+      "features": [
+        { "name": "耗电面板", "desc": "查看各 App 的耗电情况。", "support": "all" },
+        { "name": "智能 App 管控", "desc": "自动管理 App 的后台行为。", "support": "all" },
+        { "name": "隐私管理加强", "desc": "更细的隐私权限管理。", "support": "all" }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "IT之家：OriginOS 6 首批公测招募与适配机型", "url": "https://www.ithome.com/0/891/870.htm" },
+    { "title": "FoneArena：vivo introduces OriginOS 6", "url": "https://www.fonearena.com/blog/466406/vivo-originos-6-features-devices.html" },
+    { "title": "Android Authority：国际版与国行版功能差异", "url": "https://www.androidauthority.com/p-3603373" }
+  ]
+}

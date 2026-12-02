@@ -1,0 +1,67 @@
+{
+  "brands": [
+    {
+      "id": "vivo",
+      "name": "vivo / iQOO",
+      "system": "OriginOS",
+      "note": "国行 2020 年起使用 OriginOS；国际版 2025 年 OriginOS 6 起取代 Funtouch OS",
+      "regions": [
+        {
+          "id": "cn",
+          "name": "国行版",
+          "versions": [
+            { "id": "originos-6", "name": "OriginOS 6", "android": 16, "year": 2025, "status": "ready", "file": "data/vivo/cn-originos-6.json" },
+            { "id": "originos-5", "name": "OriginOS 5", "android": 15, "year": 2024, "status": "planned" },
+            { "id": "originos-4", "name": "OriginOS 4", "android": 14, "year": 2023, "status": "planned" }
+          ]
+        },
+        {
+          "id": "global",
+          "name": "国际版",
+          "versions": [
+            { "id": "originos-6", "name": "OriginOS 6", "android": 16, "year": 2025, "status": "planned" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米 / Redmi / POCO",
+      "system": "HyperOS",
+      "note": "2023 年 HyperOS 1.0 起取代 MIUI",
+      "regions": [
+        { "id": "cn", "name": "国行版", "versions": [] },
+        { "id": "global", "name": "国际版", "versions": [] }
+      ]
+    },
+    {
+      "id": "coloros",
+      "name": "OPPO / 一加 / realme",
+      "system": "ColorOS · OxygenOS · realme UI",
+      "note": "三个品牌系统底层相同，内容共用，差异另外标注",
+      "regions": [
+        { "id": "cn", "name": "国行版", "versions": [] },
+        { "id": "global", "name": "国际版", "versions": [] }
+      ]
+    },
+    {
+      "id": "samsung",
+      "name": "三星",
+      "system": "One UI",
+      "note": "2018 年起使用 One UI",
+      "regions": [
+        { "id": "all", "name": "全部地区", "versions": [] }
+      ]
+    },
+    {
+      "id": "honor",
+      "name": "荣耀",
+      "system": "MagicOS",
+      "note": "2022 年 MagicOS 7.0 起取代 Magic UI",
+      "regions": [
+        { "id": "cn", "name": "国行版", "versions": [] },
+        { "id": "global", "name": "国际版", "versions": [] }
+      ]
+    }
+  ]
+}
