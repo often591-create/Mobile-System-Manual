@@ -1,0 +1,44 @@
+{
+ "title": "OPPO / 一加 / 真我 开发者模式",
+ "system": "ColorOS（一加国际版 ColorOS 17 以前是 OxygenOS，真我是 realme UI）",
+ "enable": [
+  "打开「设置」→「关于本机」→「版本信息」。",
+  "连续点击「版本号」7 次，直到提示已进入开发者模式，有锁屏密码时需要输入。",
+  "返回「设置」→「系统设置」（部分版本是「其他设置」），就能看到「开发者选项」。"
+ ],
+ "enable_note": "开启后可以在「通知与状态栏 → 快捷开关管理」把「开发者选项」加到下拉控制中心。",
+ "sections": [
+  {
+   "title": "ColorOS 特有的地方",
+   "items": [
+    {
+     "name": "禁止权限监控",
+     "desc": "在开发者选项最下面。ColorOS 默认会挡掉部分 adb 授权指令，打开这个开关后，那些指令才会生效。",
+     "warn": "打开后系统对 App 权限的监控会变少，用完建议关掉。"
+    },
+    {
+     "name": "确认 adb 是否连上",
+     "desc": "电脑上输入 adb devices，显示 device 就是连上；显示 unauthorized 时要在手机弹窗按允许。"
+    },
+    {
+     "name": "内测与解锁",
+     "desc": "已解锁或 ROOT 的手机无法参加官方内测和尝鲜升级。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "少数派：ColorOS 开发者选项与禁止权限监控",
+   "url": "https://sspai.com/post/67110"
+  },
+  {
+   "title": "太平洋电脑网：ColorOS 开发者选项",
+   "url": "https://www.pconline.com.cn/ask/28225.html"
+  },
+  {
+   "title": "IT之家：ColorOS 15 内测说明（已解锁无法升级）",
+   "url": "https://www.ithome.com/0/809/912.htm"
+  }
+ ]
+}

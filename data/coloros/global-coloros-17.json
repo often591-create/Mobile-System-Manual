@@ -1,0 +1,123 @@
+{
+ "title": "ColorOS 17（国际版）",
+ "android": 17,
+ "released": "2026 年 10 月",
+ "summary": "国际版 10 月推出。从这一版起，一加的 OxygenOS 和真我的 realme UI 都改用 ColorOS，三个品牌系统统一。",
+ "status_note": "国际版名单各地区不同，这里只列出已公布的一加机型。OPPO 和真我国际版请看当地公告。",
+ "upgrade_note": "一加的推送日期来自 ColorOS Global 官方帐号公布的时间表。",
+ "sections": [
+  {
+   "title": "主要特色",
+   "features": [
+    {
+     "name": "Flow 设计",
+     "desc": "类似液态玻璃的设计，Luminous 渲染引擎让动画跟着触摸反应。",
+     "support": "all"
+    },
+    {
+     "name": "统一渲染架构",
+     "desc": "元素之间的转场更连贯。",
+     "support": "all"
+    },
+    {
+     "name": "三品牌统一",
+     "desc": "OPPO、一加、真我国际版都用 ColorOS 17，不再有 OxygenOS 和 realme UI。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "9to5Google：Oppo confirms ColorOS 17 devices",
+   "url": "https://9to5google.com/2026/10/13/oppo-confirms-list-of-devices-getting-its-android-17-update-rollout-starts-this-month/"
+  },
+  {
+   "title": "9to5Google：OnePlus ColorOS 17 November list",
+   "url": "https://9to5google.com/2026/11/05/the-android-17-coloros-17-update-november-2026-device-list/"
+  },
+  {
+   "title": "91mobiles：ColorOS 17 roundup",
+   "url": "https://www.91mobiles.com/hub/coloros-17-update-roundup-release-timeline-eligible-phones-features/"
+  }
+ ],
+ "models": [
+  {
+   "name": "OnePlus 13R",
+   "series": "oneplus",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OnePlus 12",
+   "series": "oneplus",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OnePlus Pad 3",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OnePlus Open",
+   "series": "oneplus",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OnePlus Nord 6",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OnePlus Nord CE 6",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OnePlus 12R 等其他 13 款机型",
+   "series": "oneplus",
+   "upgrade": "2026-12 至 2027 第一季度"
+  }
+ ],
+ "series": [
+  {
+   "id": "find-x",
+   "name": "OPPO Find X 旗舰"
+  },
+  {
+   "id": "find-n",
+   "name": "OPPO Find N 折叠屏"
+  },
+  {
+   "id": "reno",
+   "name": "OPPO Reno"
+  },
+  {
+   "id": "oppo-k",
+   "name": "OPPO K"
+  },
+  {
+   "id": "oppo-a",
+   "name": "OPPO A"
+  },
+  {
+   "id": "oneplus",
+   "name": "一加数字系列"
+  },
+  {
+   "id": "oneplus-ace",
+   "name": "一加 Ace / Turbo / Nord"
+  },
+  {
+   "id": "realme-gt",
+   "name": "真我 GT / Neo"
+  },
+  {
+   "id": "realme",
+   "name": "真我数字 / V 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

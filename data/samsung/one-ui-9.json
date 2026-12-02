@@ -1,0 +1,246 @@
+{
+ "title": "One UI 9",
+ "android": 17,
+ "released": "2026 年 7 月",
+ "summary": "随 Galaxy Z Fold8、Z Flip8 首发，2026 年 9 月 16 日起推送到 Galaxy S26 系列，之后扩展到更多机型。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。三星国行版和国际版用的是同一套 One UI，但部分 AI 和 Google 服务在中国大陆版不同。",
+ "upgrade_note": "推送时间各地区不同，这里按三星各地官方公告整理，不是完整的全球时间表。",
+ "sections": [
+  {
+   "title": "Galaxy AI",
+   "features": [
+    {
+     "name": "Now Nudge 加强",
+     "desc": "按情境主动给出建议。",
+     "support": "all"
+    },
+    {
+     "name": "Now Brief 卡片升级",
+     "desc": "每日摘要卡片内容更丰富。",
+     "support": "all"
+    },
+    {
+     "name": "My FanCam",
+     "desc": "拍视频时自动追踪并重新构图主体。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "隐私",
+   "features": [
+    {
+     "name": "隐私提醒",
+     "desc": "新的隐私保护工具，提醒可疑的权限使用。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "9to5Google：One UI 9 rollout begins",
+   "url": "https://9to5google.com/2026/09/16/samsung-android-17-one-ui-9-update-list/"
+  },
+  {
+   "title": "Android Authority：One UI 9 global rollout",
+   "url": "https://www.androidauthority.com/one-ui-9-galaxy-s26-global-rollout-3712036/"
+  },
+  {
+   "title": "9to5Google：Samsung confirmed One UI 9 list",
+   "url": "https://9to5google.com/2026/10/23/samsung-galaxy-android-17-update-list-confirmed/"
+  },
+  {
+   "title": "TechRepublic：One UI 9 rollout",
+   "url": "https://www.techrepublic.com/article/news-samsung-one-ui-9-android-17-galaxy-phones/"
+  }
+ ],
+ "models": [
+  {
+   "name": "Galaxy Z Fold8 Ultra",
+   "series": "fold",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy Z Fold8",
+   "series": "fold",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy Z Flip8",
+   "series": "flip",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S26 FE",
+   "series": "fe",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy A18",
+   "series": "a",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S26 Ultra",
+   "series": "s",
+   "upgrade": "2026-09"
+  },
+  {
+   "name": "Galaxy S26+",
+   "series": "s",
+   "upgrade": "2026-09"
+  },
+  {
+   "name": "Galaxy S26",
+   "series": "s",
+   "upgrade": "2026-09"
+  },
+  {
+   "name": "Galaxy S25 Ultra",
+   "series": "s",
+   "upgrade": "2026-09"
+  },
+  {
+   "name": "Galaxy S25+",
+   "series": "s",
+   "upgrade": "2026-09"
+  },
+  {
+   "name": "Galaxy S25",
+   "series": "s",
+   "upgrade": "2026-09"
+  },
+  {
+   "name": "Galaxy Z Fold7",
+   "series": "fold",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Z Flip7",
+   "series": "flip",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy S24 Ultra",
+   "series": "s",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy S24",
+   "series": "s",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy S24 FE",
+   "series": "fe",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy S23 Ultra",
+   "series": "s",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy S23",
+   "series": "s",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy S23 FE",
+   "series": "fe",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Z Fold6",
+   "series": "fold",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Z Flip6",
+   "series": "flip",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Z Fold5",
+   "series": "fold",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Z Flip5",
+   "series": "flip",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy A57",
+   "series": "a",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy A55",
+   "series": "a",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy A54",
+   "series": "a",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy A36",
+   "series": "a",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy A25",
+   "series": "a",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Tab S11 / Ultra",
+   "series": "tab",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Tab S10 系列",
+   "series": "tab",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Tab S9 系列",
+   "series": "tab",
+   "upgrade": "2026-10 至 11"
+  },
+  {
+   "name": "Galaxy Tab A11",
+   "series": "tab",
+   "upgrade": "2026-10 至 11"
+  }
+ ],
+ "series": [
+  {
+   "id": "s",
+   "name": "Galaxy S"
+  },
+  {
+   "id": "fe",
+   "name": "Galaxy S FE"
+  },
+  {
+   "id": "fold",
+   "name": "Galaxy Z Fold"
+  },
+  {
+   "id": "flip",
+   "name": "Galaxy Z Flip"
+  },
+  {
+   "id": "a",
+   "name": "Galaxy A / M / F"
+  },
+  {
+   "id": "tab",
+   "name": "Galaxy Tab"
+  }
+ ]
+}

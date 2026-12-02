@@ -66,7 +66,8 @@
             }
           ]
         }
-      ]
+      ],
+      "dev": "data/vivo/dev.json"
     },
     {
       "id": "xiaomi",
@@ -148,38 +149,145 @@
             }
           ]
         }
-      ]
+      ],
+      "dev": "data/xiaomi/dev.json"
     },
     {
       "id": "coloros",
       "name": "OPPO / 一加 / realme",
       "system": "ColorOS · OxygenOS · realme UI",
-      "note": "三个品牌系统底层相同，内容共用，差异另外标注",
+      "note": "三个品牌系统底层相同；2026 年 ColorOS 17 起一加、真我国际版也统一改用 ColorOS",
       "regions": [
         {
           "id": "cn",
           "name": "国行版",
-          "versions": []
+          "versions": [
+            {
+              "id": "coloros-17",
+              "name": "ColorOS 17",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/coloros/cn-coloros-17.json"
+            },
+            {
+              "id": "coloros-16",
+              "name": "ColorOS 16",
+              "android": 16,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/coloros/cn-coloros-16.json"
+            },
+            {
+              "id": "coloros-15",
+              "name": "ColorOS 15",
+              "android": 15,
+              "year": 2024,
+              "status": "ready",
+              "file": "data/coloros/cn-coloros-15.json"
+            },
+            {
+              "id": "coloros-14",
+              "name": "ColorOS 14",
+              "android": 14,
+              "year": 2023,
+              "status": "ready",
+              "file": "data/coloros/cn-coloros-14.json"
+            }
+          ]
         },
         {
           "id": "global",
           "name": "国际版",
-          "versions": []
+          "versions": [
+            {
+              "id": "coloros-17",
+              "name": "ColorOS 17",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/coloros/global-coloros-17.json"
+            },
+            {
+              "id": "coloros-16",
+              "name": "ColorOS 16 / OxygenOS 16 / realme UI 7",
+              "android": 16,
+              "year": 2025,
+              "status": "planned"
+            },
+            {
+              "id": "coloros-15",
+              "name": "ColorOS 15 / OxygenOS 15 / realme UI 6",
+              "android": 15,
+              "year": 2024,
+              "status": "planned"
+            },
+            {
+              "id": "coloros-14",
+              "name": "ColorOS 14 / OxygenOS 14 / realme UI 5",
+              "android": 14,
+              "year": 2023,
+              "status": "planned"
+            }
+          ]
         }
-      ]
+      ],
+      "dev": "data/coloros/dev.json"
     },
     {
       "id": "samsung",
       "name": "三星",
       "system": "One UI",
-      "note": "2018 年起使用 One UI",
+      "note": "2018 年起使用 One UI，国行和国际版是同一套系统",
       "regions": [
         {
           "id": "all",
           "name": "全部地区",
-          "versions": []
+          "versions": [
+            {
+              "id": "one-ui-9",
+              "name": "One UI 9",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/samsung/one-ui-9.json"
+            },
+            {
+              "id": "one-ui-8-5",
+              "name": "One UI 8.5",
+              "android": 16,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/samsung/one-ui-8-5.json"
+            },
+            {
+              "id": "one-ui-8",
+              "name": "One UI 8",
+              "android": 16,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/samsung/one-ui-8.json"
+            },
+            {
+              "id": "one-ui-7",
+              "name": "One UI 7",
+              "android": 15,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/samsung/one-ui-7.json"
+            },
+            {
+              "id": "one-ui-6",
+              "name": "One UI 6",
+              "android": 14,
+              "year": 2023,
+              "status": "ready",
+              "file": "data/samsung/one-ui-6.json"
+            }
+          ]
         }
-      ]
+      ],
+      "dev": "data/samsung/dev.json"
     },
     {
       "id": "honor",
@@ -190,14 +298,86 @@
         {
           "id": "cn",
           "name": "国行版",
-          "versions": []
+          "versions": [
+            {
+              "id": "magicos-11",
+              "name": "MagicOS 11",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/honor/cn-magicos-11.json"
+            },
+            {
+              "id": "magicos-10",
+              "name": "MagicOS 10",
+              "android": 16,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/honor/cn-magicos-10.json"
+            },
+            {
+              "id": "magicos-9",
+              "name": "MagicOS 9.0",
+              "android": 15,
+              "year": 2024,
+              "status": "ready",
+              "file": "data/honor/cn-magicos-9.json"
+            },
+            {
+              "id": "magicos-8",
+              "name": "MagicOS 8.0",
+              "android": 14,
+              "year": 2024,
+              "status": "ready",
+              "file": "data/honor/cn-magicos-8.json"
+            },
+            {
+              "id": "magicos-7",
+              "name": "MagicOS 7.0",
+              "android": 13,
+              "year": 2022,
+              "status": "ready",
+              "file": "data/honor/cn-magicos-7.json"
+            }
+          ]
         },
         {
           "id": "global",
           "name": "国际版",
-          "versions": []
+          "versions": [
+            {
+              "id": "magicos-11",
+              "name": "MagicOS 11",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/honor/global-magicos-11.json"
+            },
+            {
+              "id": "magicos-10",
+              "name": "MagicOS 10",
+              "android": 16,
+              "year": 2025,
+              "status": "planned"
+            },
+            {
+              "id": "magicos-9",
+              "name": "MagicOS 9.0",
+              "android": 15,
+              "year": 2024,
+              "status": "planned"
+            },
+            {
+              "id": "magicos-8",
+              "name": "MagicOS 8.0",
+              "android": 14,
+              "year": 2024,
+              "status": "planned"
+            }
+          ]
         }
-      ]
+      ],
+      "dev": "data/honor/dev.json"
     }
   ]
 }

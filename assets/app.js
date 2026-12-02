@@ -68,7 +68,40 @@
       <div class="grid">${b.regions.map(r => {
         const ready = r.versions.some(v => v.status === "ready");
         return btn(`#/${bid}/${r.id}`, r.name, "", ready ? "" : "制作中", !ready);
-      }).join("")}</div>`;
+      }).join("")}</div>
+      ${devButton(b)}`;
+  }
+
+  function devButton(b) {
+    if (!b.dev) return "";
+    return `<h2>其他</h2><div class="grid">${btn(`#/${b.id}/dev`, "开发者模式说明", "怎么打开开发者选项、这个品牌特有的设置")}</div>`;
+  }
+
+  // 开发者模式说明页：品牌专属内容 + 各品牌通用内容
+  async function pageDev(bid) {
+    const b = (await brands()).find(x => x.id === bid);
+    if (!b || !b.dev) return notFound();
+    if (!versionCache[b.dev]) versionCache[b.dev] = await getJSON(b.dev);
+    if (!versionCache.common) versionCache.common = await getJSON("data/dev-common.json");
+    const d = versionCache[b.dev];
+    const c = versionCache.common;
+    setCrumbs([{ text: b.name, href: `#/${bid}` }, { text: "开发者模式" }]);
+    const items = list => list.map(i => `<div class="feat">
+      <div class="n">${esc(i.name)}</div>
+      <div class="d">${esc(i.desc)}</div>
+      ${i.warn ? `<div class="note">⚠ ${esc(i.warn)}</div>` : ""}</div>`).join("");
+    const secs = list => list.map(s => `<h2>${esc(s.title)}</h2>${items(s.items)}`).join("");
+    const sources = [...(d.sources || []), ...(c.sources || [])];
+    app.innerHTML = `<h1>${esc(d.title)}</h1>
+      <p class="sub">适用系统：${esc(d.system)}。菜单名称可能因版本不同，以手机实际显示为准。</p>
+      <h2>怎么打开</h2>
+      <ol class="steps">${d.enable.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+      ${d.enable_note ? `<div class="notice">${esc(d.enable_note)}</div>` : ""}
+      ${secs(d.sections)}
+      ${secs(c.sections)}
+      <h2>资料来源</h2>
+      <ul class="src">${sources.map(s =>
+        `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>`;
   }
 
   // 第三层：系统版本（系统名称 + 安卓版本一起显示）
@@ -84,7 +117,8 @@
         const ready = v.status === "ready";
         return btn(`#/${bid}/${rid}/${v.id}`, `${v.name}（Android ${v.android}）`,
           `${v.year} 年推出`, ready ? "" : "制作中", !ready);
-      }).join("")}</div>`;
+      }).join("")}</div>
+      ${b.regions.length === 1 ? devButton(b) : ""}`;
   }
 
   // 第四层：内容
@@ -185,6 +219,7 @@
     try {
       if (parts.length === 0) await pageHome();
       else if (parts.length === 1) await pageBrand(parts[0]);
+      else if (parts.length === 2 && parts[1] === "dev") await pageDev(parts[0]);
       else if (parts.length === 2) await pageRegion(parts[0], parts[1]);
       else await pageVersion(parts[0], parts[1], parts[2]);
     } catch (e) {

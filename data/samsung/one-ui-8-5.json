@@ -1,0 +1,139 @@
+{
+ "title": "One UI 8.5",
+ "android": 16,
+ "released": "2026 年 2 月",
+ "summary": "随 Galaxy S26 系列首发，2026 年 5 月 6 日起从韩国开始推送到旧机型，5 月 11 日扩大到全球。是 One UI 8 和 9 之间的半年度更新。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。三星国行版和国际版用的是同一套 One UI，但部分 AI 和 Google 服务在中国大陆版不同。",
+ "upgrade_note": "完整功能只限 Galaxy S、Tab S 和 Z 系列；其他机型陆续推送。",
+ "sections": [
+  {
+   "title": "互联",
+   "features": [
+    {
+     "name": "Quick Share 支持 AirDrop",
+     "desc": "可以直接和苹果设备用 AirDrop 互传。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "Galaxy AI",
+   "features": [
+    {
+     "name": "Bixby 改版",
+     "desc": "重新设计的 Bixby 助理。",
+     "support": "all"
+    },
+    {
+     "name": "S26 的 AI 功能下放",
+     "desc": "原本 S26 独占的 AI 功能开放给 S25、S24 等旧机型。",
+     "support": [
+      "s",
+      "fe",
+      "fold",
+      "flip",
+      "tab"
+     ],
+     "note": "完整功能只限 Galaxy S、Tab S 和 Z 系列。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "9to5Google：One UI 8.5 stable rollout",
+   "url": "https://9to5google.com/2026/05/06/samsung-galaxy-one-ui-8-5-stable-update-list/"
+  },
+  {
+   "title": "Android Central：One UI 8.5 lands on older phones",
+   "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsungs-stable-one-ui-8-5-update-officially-lands-on-older-galaxy-phones"
+  },
+  {
+   "title": "TechCabal：One UI 8.5 features",
+   "url": "https://techcabal.com/2026/05/07/samsung-one-ui-8-5-update-features-eligible-phones"
+  }
+ ],
+ "models": [
+  {
+   "name": "Galaxy S26 Ultra",
+   "series": "s",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S26+",
+   "series": "s",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S26",
+   "series": "s",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S25 Ultra",
+   "series": "s",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy S25+",
+   "series": "s",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy S25",
+   "series": "s",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy S25 Edge",
+   "series": "s",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy S25 FE",
+   "series": "fe",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy Z Fold7",
+   "series": "fold",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy Z Flip7",
+   "series": "flip",
+   "upgrade": "2026-05"
+  },
+  {
+   "name": "Galaxy S24 系列",
+   "series": "s",
+   "upgrade": "2026-05"
+  }
+ ],
+ "series": [
+  {
+   "id": "s",
+   "name": "Galaxy S"
+  },
+  {
+   "id": "fe",
+   "name": "Galaxy S FE"
+  },
+  {
+   "id": "fold",
+   "name": "Galaxy Z Fold"
+  },
+  {
+   "id": "flip",
+   "name": "Galaxy Z Flip"
+  },
+  {
+   "id": "a",
+   "name": "Galaxy A / M / F"
+  },
+  {
+   "id": "tab",
+   "name": "Galaxy Tab"
+  }
+ ]
+}

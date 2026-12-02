@@ -1,0 +1,36 @@
+{
+ "title": "三星开发者模式",
+ "system": "One UI",
+ "enable": [
+  "打开「设置」→「关于手机」→「软件信息」。",
+  "连续点击「编译编号」7 次，直到提示开发者模式已开启，有锁屏密码时需要输入。",
+  "返回「设置」，「开发者选项」会出现在设置列表的最下面。"
+ ],
+ "enable_note": "三星的编译编号放在「软件信息」里面一层，不在「关于手机」第一页。",
+ "sections": [
+  {
+   "title": "三星特有的地方",
+   "items": [
+    {
+     "name": "自动拦截器会挡 USB 调试",
+     "desc": "One UI 6 起的「自动拦截器」会阻止 USB 线传来的指令和非官方来源的 App。One UI 6.1.1 以后出厂的新机默认开启。要用 adb 时先到「设置 → 安全和隐私 → 自动拦截器」暂时关闭。",
+     "warn": "用完记得重新打开自动拦截器。"
+    },
+    {
+     "name": "最大限制模式",
+     "desc": "自动拦截器里的「最大限制」会再多挡一些功能，开着时更难调试。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "三星官方：自动拦截器说明",
+   "url": "https://www.samsung.com/ca/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/"
+  },
+  {
+   "title": "AnExplorer：三星开启开发者选项",
+   "url": "https://anexplorer.io/devmode/android/samsung-galaxy"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "title": "MagicOS 7.0（国行版）",
+ "android": 13,
+ "released": "2022 年 11 月",
+ "summary": "2022 年 11 月 22 日发布，取代 Magic UI，是荣耀系统第一次用「MagicOS」这个名字。随 Magic Vs 和荣耀 80 系列首发。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "月份为官方公布的国行升级计划。",
+ "sections": [
+  {
+   "title": "四大根技术",
+   "features": [
+    {
+     "name": "MagicRing 信任环",
+     "desc": "手机、平板、电脑自动组网，可以用一套键盘鼠标同时操作三台设备，跨设备拖拽文件。",
+     "support": "all"
+    },
+    {
+     "name": "Magic Live 智慧引擎",
+     "desc": "按场景主动提醒，例如取件码、航班、观影取票。",
+     "support": "all"
+    },
+    {
+     "name": "Turbo X 系统引擎",
+     "desc": "加快打开 App，优化耗电。",
+     "support": "all"
+    },
+    {
+     "name": "MagicGuard 荣耀安全",
+     "desc": "系统、隐私和支付安全防护。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "外观",
+   "features": [
+    {
+     "name": "新设计与荣耀字体",
+     "desc": "扁平图标、流畅动画和新的 Honor Sans 字体，桌面可以放大文件夹。",
+     "support": "all"
+    },
+    {
+     "name": "Magic Text",
+     "desc": "辨识图片里的文字，可以存成 PDF。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "荣耀官网：MagicOS 7.0 发布",
+   "url": "https://www.honor.com/cn/news/honor-magicos-china-launch/"
+  },
+  {
+   "title": "GSMArena：MagicOS 7.0 rollout schedule",
+   "url": "https://www.gsmarena.com/honor_announces_magicos_70_and_early_rollout_schedule_-news-56624.php"
+  },
+  {
+   "title": "快科技：MagicOS 7.0 发布",
+   "url": "https://news.mydrivers.com/1/874/874345.htm"
+  }
+ ],
+ "models": [
+  {
+   "name": "荣耀 Magic Vs",
+   "series": "magic-v",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 80 Pro",
+   "series": "number",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 80",
+   "series": "number",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 Magic V",
+   "series": "magic-v",
+   "upgrade": "2022-12"
+  },
+  {
+   "name": "荣耀 Magic3 至臻版",
+   "series": "magic",
+   "upgrade": "2022-12"
+  },
+  {
+   "name": "荣耀 Magic3 Pro",
+   "series": "magic",
+   "upgrade": "2022-12"
+  },
+  {
+   "name": "荣耀 Magic3",
+   "series": "magic",
+   "upgrade": "2022-12"
+  },
+  {
+   "name": "荣耀 V40",
+   "series": "number",
+   "upgrade": "2022-12"
+  },
+  {
+   "name": "荣耀 Magic4 至臻版",
+   "series": "magic",
+   "upgrade": "2023-01"
+  },
+  {
+   "name": "荣耀 Magic4 Pro",
+   "series": "magic",
+   "upgrade": "2023-01"
+  },
+  {
+   "name": "荣耀 Magic4",
+   "series": "magic",
+   "upgrade": "2023-01"
+  },
+  {
+   "name": "荣耀 70 Pro+",
+   "series": "number",
+   "upgrade": "2023-02"
+  },
+  {
+   "name": "荣耀 70 Pro",
+   "series": "number",
+   "upgrade": "2023-02"
+  },
+  {
+   "name": "荣耀 70",
+   "series": "number",
+   "upgrade": "2023-02"
+  },
+  {
+   "name": "荣耀 60 Pro",
+   "series": "number",
+   "upgrade": "2023-03"
+  },
+  {
+   "name": "荣耀 60",
+   "series": "number",
+   "upgrade": "2023-03"
+  },
+  {
+   "name": "荣耀 50 系列",
+   "series": "number",
+   "upgrade": "2023-03"
+  }
+ ],
+ "series": [
+  {
+   "id": "magic",
+   "name": "Magic 数字旗舰"
+  },
+  {
+   "id": "magic-v",
+   "name": "Magic V 折叠屏"
+  },
+  {
+   "id": "number",
+   "name": "荣耀数字系列（100～600）"
+  },
+  {
+   "id": "gt",
+   "name": "GT / Power / WIN"
+  },
+  {
+   "id": "x",
+   "name": "X 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

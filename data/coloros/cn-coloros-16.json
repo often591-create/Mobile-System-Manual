@@ -1,0 +1,366 @@
+{
+ "title": "ColorOS 16（国行版）",
+ "android": 16,
+ "released": "2025 年 10 月",
+ "summary": "2025 年 10 月 15 日在 OPPO 开发者大会发布，随 Find X9 系列、一加 15 预装。2026 年 4 月推出「新一代 ColorOS 16」半年度大更新。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "这里只列出 2025 年 11 月以后的批次；首批（Find X8、Find N5、一加 13 等）和真我机型还没整理进来。OPPO A 系列请看手机的系统更新。",
+ "sections": [
+  {
+   "title": "流畅",
+   "features": [
+    {
+     "name": "极光引擎（无缝动画）",
+     "desc": "官方称是安卓首个无缝架构，打开和关闭 App、拉出负一屏都有连贯的动画。",
+     "support": "all"
+    },
+    {
+     "name": "潮汐引擎与繁星编译器",
+     "desc": "官方称重载流畅稳定性最高提升 37%，功耗下降 13%。",
+     "support": "all"
+    },
+    {
+     "name": "大众机并行动画",
+     "desc": "较便宜的机型也有并行动画。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "设计",
+   "features": [
+    {
+     "name": "光场设计",
+     "desc": "模拟真实光影变化，界面更通透。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "新一代 ColorOS 16（2026 年 4 月更新）",
+   "features": [
+    {
+     "name": "锁屏岛",
+     "desc": "锁屏底部新增一个岛，可以放健康、音乐、日历等常用服务。",
+     "support": "all",
+     "note": "由 2026 年新机首发，再分批推送到旧机型。"
+    },
+    {
+     "name": "通知收纳与系统级无缝动画",
+     "desc": "通知可以收纳，日历、短信、录音、天气、文件管理都有无缝动画。",
+     "support": "all"
+    },
+    {
+     "name": "AI 一键闪记",
+     "desc": "新增旅行合集、记大师参数、菜单翻译等场景。",
+     "support": "all"
+    },
+    {
+     "name": "小布建议到站提醒",
+     "desc": "坐地铁时提醒你快到站了。",
+     "support": "all"
+    },
+    {
+     "name": "全景自由窗",
+     "desc": "小窗可以推拉换大小、四指捏放换布局、双击变全屏。",
+     "support": "all"
+    },
+    {
+     "name": "电脑屏幕协同",
+     "desc": "把电脑屏幕扩展到手机，键盘鼠标共享。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：ColorOS 16 深度体验",
+   "url": "https://www.ithome.com/0/889/589.htm"
+  },
+  {
+   "title": "什么值得买：ColorOS 16 首批机型",
+   "url": "https://post.smzdm.com/p/adovdnkx/"
+  },
+  {
+   "title": "IT之家：ColorOS 16 11 月升级机型",
+   "url": "https://www.ithome.com/0/894/407.htm"
+  },
+  {
+   "title": "IT之家：ColorOS 16 12 月升级计划",
+   "url": "https://www.ithome.com/0/901/526.htm"
+  },
+  {
+   "title": "IT之家：ColorOS 16 2026 年第 1 季度计划",
+   "url": "https://www.ithome.com/0/909/644.htm"
+  },
+  {
+   "title": "IT之家：新一代 ColorOS 16",
+   "url": "https://www.ithome.com/0/939/742.htm"
+  }
+ ],
+ "models": [
+  {
+   "name": "OPPO Pad 4 Pro",
+   "series": "pad",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 5 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 5",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 5 至尊版",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 5 竞速版",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加平板 2 Pro",
+   "series": "pad",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Find N3",
+   "series": "find-n",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Find N3 Flip",
+   "series": "find-n",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Find X7 Ultra",
+   "series": "find-x",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Find X7",
+   "series": "find-x",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Pad 3 Pro",
+   "series": "pad",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 12",
+   "series": "oneplus",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加平板 Pro",
+   "series": "pad",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 3 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 3",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "一加 Ace 3V",
+   "series": "oneplus-ace",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Reno14 Pro",
+   "series": "reno",
+   "upgrade": "2025-11"
+  },
+  {
+   "name": "OPPO Find N2",
+   "series": "find-n",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "OPPO Find N2 Flip",
+   "series": "find-n",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "OPPO Find X6 Pro",
+   "series": "find-x",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "OPPO Find X6",
+   "series": "find-x",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "一加 11",
+   "series": "oneplus",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "OPPO K13 Turbo Pro",
+   "series": "oppo-k",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "OPPO K13 Turbo",
+   "series": "oppo-k",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "一加 Ace 2 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "一加 Ace 2",
+   "series": "oneplus-ace",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "一加 Ace 2V",
+   "series": "oneplus-ace",
+   "upgrade": "2025-12"
+  },
+  {
+   "name": "OPPO Pad 3",
+   "series": "pad",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "一加平板",
+   "series": "pad",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Reno12 Pro",
+   "series": "reno",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO K12s",
+   "series": "oppo-k",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Reno12",
+   "series": "reno",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO K12x",
+   "series": "oppo-k",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO K12",
+   "series": "oppo-k",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Pad 2",
+   "series": "pad",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO K12 Plus",
+   "series": "oppo-k",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Reno11 Pro",
+   "series": "reno",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Reno11",
+   "series": "reno",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Reno10 Pro+",
+   "series": "reno",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "OPPO Reno9 Pro+",
+   "series": "reno",
+   "upgrade": "2026-01"
+  },
+  {
+   "name": "一加 10 Pro",
+   "series": "oneplus",
+   "upgrade": "2026-02"
+  },
+  {
+   "name": "OPPO Find X5 Pro",
+   "series": "find-x",
+   "upgrade": "2026-02"
+  },
+  {
+   "name": "OPPO Find X5 Pro 天玑版",
+   "series": "find-x",
+   "upgrade": "2026-02"
+  },
+  {
+   "name": "OPPO Pad SE",
+   "series": "pad",
+   "upgrade": "2026-02"
+  }
+ ],
+ "series": [
+  {
+   "id": "find-x",
+   "name": "OPPO Find X 旗舰"
+  },
+  {
+   "id": "find-n",
+   "name": "OPPO Find N 折叠屏"
+  },
+  {
+   "id": "reno",
+   "name": "OPPO Reno"
+  },
+  {
+   "id": "oppo-k",
+   "name": "OPPO K"
+  },
+  {
+   "id": "oppo-a",
+   "name": "OPPO A"
+  },
+  {
+   "id": "oneplus",
+   "name": "一加数字系列"
+  },
+  {
+   "id": "oneplus-ace",
+   "name": "一加 Ace / Turbo / Nord"
+  },
+  {
+   "id": "realme-gt",
+   "name": "真我 GT / Neo"
+  },
+  {
+   "id": "realme",
+   "name": "真我数字 / V 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

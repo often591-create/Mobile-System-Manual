@@ -10,9 +10,11 @@
 |---|---|---|
 | vivo / iQOO | OriginOS | 国行 4、5、6、7 ✅；国际版 6、7 ✅ |
 | 小米 / Redmi / POCO | HyperOS（澎湃 OS） | 国行 1、2、3、4 ✅；国际版 1、4 ✅，2、3 制作中 |
-| OPPO / 一加 / realme | ColorOS · OxygenOS · realme UI | 制作中 |
-| 三星 | One UI | 制作中 |
-| 荣耀 | MagicOS | 制作中 |
+| OPPO / 一加 / 真我 | ColorOS（含 OxygenOS · realme UI） | 国行 14、15、16、17 ✅；国际版 17 ✅，14～16 制作中 |
+| 三星 | One UI | 6、7、8、8.5、9 ✅ |
+| 荣耀 | MagicOS | 国行 7、8、9、10、11 ✅；国际版 11 ✅，8～10 制作中 |
+
+每个品牌都有「开发者模式说明」：怎么打开开发者选项、品牌特有的限制，以及常用选项的说明。
 
 ## 文件结构
 
@@ -21,6 +23,8 @@ index.html          网页入口
 assets/             样式和程序
 data/brands.json    品牌、地区、系统版本目录
 data/<品牌>/*.json  每个系统版本的内容（功能、机型、升级时间）
+data/<品牌>/dev.json 开发者模式说明（品牌专属）
+data/dev-common.json 开发者模式说明（各品牌通用）
 ```
 
 新增内容只需要改 `data/` 里的 JSON 文件，不用动网页程序。

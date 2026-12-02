@@ -1,0 +1,48 @@
+{
+ "title": "小米 / Redmi / POCO 开发者模式",
+ "system": "澎湃 OS（HyperOS）",
+ "enable": [
+  "打开「设置」→「我的设备」→「全部参数与信息」。",
+  "连续点击「OS 版本」7 次，直到提示「您已处于开发者模式」。",
+  "返回「设置」→「更多设置」，就能看到「开发者选项」。"
+ ],
+ "enable_note": "国际版的菜单名称可能是「About phone → All specs → OS version」。",
+ "sections": [
+  {
+   "title": "小米特有的地方",
+   "items": [
+    {
+     "name": "USB 安装要插卡并登录小米账号",
+     "desc": "开发者选项里的「USB 安装」和「USB 调试（安全设置）」需要插入 SIM 卡、登录小米账号才能打开。"
+    },
+    {
+     "name": "USB 调试（安全设置）",
+     "desc": "允许电脑通过 adb 模拟点击、修改设置。部分 adb 工具需要它。"
+    },
+    {
+     "name": "adb 冻结系统 App 失效",
+     "desc": "澎湃 OS 关闭了以前用 adb 冻结系统 App 的方法，小黑屋、冰箱等工具需要改用设备管理员方式。"
+    },
+    {
+     "name": "不再提供 ROOT 权限管理",
+     "desc": "澎湃 OS 取消了系统自带的 ROOT 开关。"
+    },
+    {
+     "name": "解锁 Bootloader",
+     "desc": "要用小米官方解锁工具，国行版还要满足社区等级和答题等条件，并等待审核时间。",
+     "warn": "解锁会清空资料，并影响部分支付和安全功能。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "阿里云开发者社区：小米 14 开启 USB 功能",
+   "url": "https://developer.aliyun.com/article/1718315"
+  },
+  {
+   "title": "新浪众测：澎湃 OS 常见问题",
+   "url": "https://zhongce.sina.com.cn/iframe/article/view/176814/"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "title": "One UI 7",
+ "android": 15,
+ "released": "2025 年 1 月",
+ "summary": "随 Galaxy S25 系列首发，2025 年 4 月 7 日起推送到旧机型，一直持续到 6、7 月。是一次大改版。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。三星国行版和国际版用的是同一套 One UI，但部分 AI 和 Google 服务在中国大陆版不同。",
+ "upgrade_note": "推送时间各地区不同。",
+ "sections": [
+  {
+   "title": "设计",
+   "features": [
+    {
+     "name": "简化的桌面与新组件",
+     "desc": "重新设计的桌面和小组件，锁屏可以更多自定义。",
+     "support": "all"
+    },
+    {
+     "name": "Now Bar",
+     "desc": "在锁屏显示最重要的实时信息。",
+     "support": "all",
+     "note": "Galaxy A 系列的 Now Bar 位置不同。"
+    },
+    {
+     "name": "Now Brief",
+     "desc": "AI 整理的每日摘要。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "Galaxy AI",
+   "features": [
+    {
+     "name": "AI Select",
+     "desc": "圈选屏幕内容后给出 AI 操作建议。",
+     "support": "all"
+    },
+    {
+     "name": "写作助手与绘图助手",
+     "desc": "AI 改写文字、辅助绘图。",
+     "support": "all"
+    },
+    {
+     "name": "音频橡皮擦",
+     "desc": "去掉视频里不要的声音，从 S25 下放到 S24、Fold6、Flip6。",
+     "support": [
+      "s",
+      "fold",
+      "flip"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "GSMArena：One UI 7 official rollout schedule",
+   "url": "https://www.gsmarena.com/samsung_shares_one_ui_7_official_rollout_schedule_-news-67000.php"
+  },
+  {
+   "title": "9to5Google：Samsung Android 15 update schedule",
+   "url": "https://9to5google.com/samsung-android-15-update-schedule/"
+  },
+  {
+   "title": "TechRadar：One UI 7 rollout",
+   "url": "https://www.techradar.com/phones/samsung-galaxy-phones/heres-when-samsungs-one-ui-7-upgrade-will-finally-roll-out-to-your-older-galaxy-devices"
+  }
+ ],
+ "models": [
+  {
+   "name": "Galaxy S25 Ultra",
+   "series": "s",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S25+",
+   "series": "s",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S25",
+   "series": "s",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy Tab S10 系列",
+   "series": "tab",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S24 Ultra",
+   "series": "s",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy S24+",
+   "series": "s",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy S24",
+   "series": "s",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy Z Fold6",
+   "series": "fold",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy Z Flip6",
+   "series": "flip",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy S23 系列",
+   "series": "s",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy Z Fold5",
+   "series": "fold",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy Z Flip5",
+   "series": "flip",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy Tab S9 系列",
+   "series": "tab",
+   "upgrade": "2025-04"
+  },
+  {
+   "name": "Galaxy S22 系列",
+   "series": "s",
+   "upgrade": "2025-05 至 07"
+  },
+  {
+   "name": "Galaxy Z Fold4",
+   "series": "fold",
+   "upgrade": "2025-05 至 07"
+  },
+  {
+   "name": "Galaxy A54",
+   "series": "a",
+   "upgrade": "2025-05 至 07"
+  },
+  {
+   "name": "其他 Galaxy A / M / F 机型",
+   "series": "a",
+   "upgrade": "2025-05 至 07"
+  }
+ ],
+ "series": [
+  {
+   "id": "s",
+   "name": "Galaxy S"
+  },
+  {
+   "id": "fe",
+   "name": "Galaxy S FE"
+  },
+  {
+   "id": "fold",
+   "name": "Galaxy Z Fold"
+  },
+  {
+   "id": "flip",
+   "name": "Galaxy Z Flip"
+  },
+  {
+   "id": "a",
+   "name": "Galaxy A / M / F"
+  },
+  {
+   "id": "tab",
+   "name": "Galaxy Tab"
+  }
+ ]
+}

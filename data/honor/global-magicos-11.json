@@ -1,0 +1,177 @@
+{
+ "title": "MagicOS 11（国际版）",
+ "android": 17,
+ "released": "2026 年 10 月",
+ "summary": "国际版 Beta 9 月至 11 月开放，正式版 2026 年 10 月起推送，目标 2027 年 3 月完成。",
+ "status_note": "国际版各地区时间不同，这里列出官方公布的 Beta 机型。",
+ "upgrade_note": "旗舰先推送，数字系列和平板年底前，X 系列和入门机型 2026 年底至 2027 年初。",
+ "sections": [
+  {
+   "title": "主要特色",
+   "features": [
+    {
+     "name": "液态玻璃设计",
+     "desc": "基于琉光和蜂鸟架构，官方称动画比 MagicOS 10 快约 20%。",
+     "support": "all"
+    },
+    {
+     "name": "图标与 Dock 上色",
+     "desc": "桌面图标和 Dock 可以自己调颜色。",
+     "support": "all"
+    },
+    {
+     "name": "YOYO 助理升级",
+     "desc": "可以处理 1000 多个场景。",
+     "support": "all",
+     "note": "接入的 1 万多家第三方 AI 服务大多在中国。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Gizmochina：MagicOS 11 global rollout",
+   "url": "https://www.gizmochina.com/?p=759024"
+  },
+  {
+   "title": "Gizmochina：MagicOS 11 features",
+   "url": "https://www.gizmochina.com/?p=754676"
+  },
+  {
+   "title": "Tabletowo：MagicOS 11 beta list",
+   "url": "https://www.tabletowo.pl/?p=1083823"
+  },
+  {
+   "title": "NokiaMob：MagicOS 11 schedule",
+   "url": "https://nokiamob.net/2026/10/16/when-will-your-honor-phone-get-android-17-magicos-11-update-schedule-revealed/"
+  }
+ ],
+ "models": [
+  {
+   "name": "Honor Magic V6",
+   "series": "magic-v",
+   "upgrade": "2026-10 起正式版"
+  },
+  {
+   "name": "Honor Magic7",
+   "series": "magic",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor Magic7 Lite",
+   "series": "magic",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor Magic V5",
+   "series": "magic-v",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 600 Pro",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 600",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 600 Lite",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 400 Pro",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 400",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 200 Pro",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor 200 Smart",
+   "series": "number",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X9d",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X8d",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X7d",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X5d",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X7c",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X5c",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor X6b 5G",
+   "series": "x",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor MagicPad 4",
+   "series": "pad",
+   "upgrade": "2026-09 至 11 Beta"
+  },
+  {
+   "name": "Honor MagicPad 3",
+   "series": "pad",
+   "upgrade": "2026-09 至 11 Beta"
+  }
+ ],
+ "series": [
+  {
+   "id": "magic",
+   "name": "Magic 数字旗舰"
+  },
+  {
+   "id": "magic-v",
+   "name": "Magic V 折叠屏"
+  },
+  {
+   "id": "number",
+   "name": "荣耀数字系列（100～600）"
+  },
+  {
+   "id": "gt",
+   "name": "GT / Power / WIN"
+  },
+  {
+   "id": "x",
+   "name": "X 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

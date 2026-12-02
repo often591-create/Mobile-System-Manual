@@ -1,0 +1,276 @@
+{
+ "title": "ColorOS 15（国行版）",
+ "android": 15,
+ "released": "2024 年 10 月",
+ "summary": "2024 年 10 月 17 日在 OPPO 开发者大会发布，存量机型 11 月起分批升级。2025 年 4 月推出「满血 ColorOS 15」更新。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "这里只列出部分批次；Find X5、Find N2 Flip 等在 2024 年 12 月开放内测。",
+ "sections": [
+  {
+   "title": "设计",
+   "features": [
+    {
+     "name": "自然光影设计",
+     "desc": "新的光影效果、动画和图标。",
+     "support": "all"
+    },
+    {
+     "name": "分离通知中心与控制中心",
+     "desc": "从左上角和右上角分别拉出通知和控制中心。",
+     "support": "all"
+    },
+    {
+     "name": "实况照片升级",
+     "desc": "更多机型支持实况照片，可以加美颜和滤镜，并能和 iPhone 互传实况照片。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅",
+   "features": [
+    {
+     "name": "极光引擎 + 潮汐引擎",
+     "desc": "官方称响应时间缩短 18%，安装 App 快 26%。",
+     "support": "all"
+    },
+    {
+     "name": "满血 ColorOS 15（2025 年 4 月）",
+     "desc": "加入堆叠动画，较便宜的机型也有并行动画。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "超级小布助手",
+     "desc": "支持一键问屏、一拍即问、一圈即搜、图片和文档问答，能多轮连续对话。",
+     "support": "all"
+    },
+    {
+     "name": "AI 帮写",
+     "desc": "辨识屏幕上的图文，一键生成文案。",
+     "support": "all"
+    },
+    {
+     "name": "AI 去反光",
+     "desc": "去掉照片里的玻璃反光。",
+     "support": "all"
+    },
+    {
+     "name": "小布接入 DeepSeek",
+     "desc": "2025 年起小布助手融合 DeepSeek 深度思考。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "车载与管家",
+   "features": [
+    {
+     "name": "智慧车载设置页",
+     "desc": "集中管理 Car+ 车联、数字车钥匙和车控。",
+     "support": "all"
+    },
+    {
+     "name": "手机管家升级",
+     "desc": "新增系统加速和仿冒应用检测。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：ColorOS 15 正式发布",
+   "url": "https://www.ithome.com/0/802/962.htm"
+  },
+  {
+   "title": "IT之家：ColorOS 15 11 月首批适配计划",
+   "url": "https://www.ithome.com/0/807/287.htm"
+  },
+  {
+   "title": "IT之家：ColorOS 15 11 月体验升级",
+   "url": "https://www.ithome.com/0/809/912.htm"
+  },
+  {
+   "title": "IT之家：满血 ColorOS 15",
+   "url": "https://www.ithome.com/0/847/994.htm"
+  },
+  {
+   "title": "Notebookcheck：ColorOS 15 roadmap",
+   "url": "https://www.notebookcheck.net/OnePlus-and-Oppo-unveil-ColorOS-15-with-fresh-design-confirm-Android-15-update-roadmap.903074.0.html"
+  }
+ ],
+ "models": [
+  {
+   "name": "OPPO Find X7",
+   "series": "find-x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "OPPO Find X7 Ultra",
+   "series": "find-x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "一加 12",
+   "series": "oneplus",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "一加平板 Pro",
+   "series": "pad",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "OPPO Find N3",
+   "series": "find-n",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "OPPO Find N3 Flip",
+   "series": "find-n",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "一加 Ace 3",
+   "series": "oneplus-ace",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "一加 Ace 3 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "OPPO Find X6 Pro",
+   "series": "find-x",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "OPPO Find X6",
+   "series": "find-x",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "一加 11",
+   "series": "oneplus",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "一加 Ace 2 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "一加 Ace 2",
+   "series": "oneplus-ace",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "一加 Ace 3V",
+   "series": "oneplus-ace",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "OPPO Pad 2",
+   "series": "pad",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "OPPO Pad 3 Pro",
+   "series": "pad",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "OPPO Reno9 Pro+",
+   "series": "reno",
+   "upgrade": "2025-02"
+  },
+  {
+   "name": "OPPO Reno10",
+   "series": "reno",
+   "upgrade": "2025-02"
+  },
+  {
+   "name": "OPPO K11",
+   "series": "oppo-k",
+   "upgrade": "2025-02"
+  },
+  {
+   "name": "OPPO K11x",
+   "series": "oppo-k",
+   "upgrade": "2025-02"
+  },
+  {
+   "name": "OPPO K12 Plus",
+   "series": "oppo-k",
+   "upgrade": "2025-02"
+  },
+  {
+   "name": "一加 Ace",
+   "series": "oneplus-ace",
+   "upgrade": "2025-02"
+  },
+  {
+   "name": "OPPO Reno9 Pro",
+   "series": "reno",
+   "upgrade": "2025-03"
+  },
+  {
+   "name": "OPPO Reno9",
+   "series": "reno",
+   "upgrade": "2025-03"
+  },
+  {
+   "name": "OPPO Reno8 Pro+",
+   "series": "reno",
+   "upgrade": "2025-03"
+  }
+ ],
+ "series": [
+  {
+   "id": "find-x",
+   "name": "OPPO Find X 旗舰"
+  },
+  {
+   "id": "find-n",
+   "name": "OPPO Find N 折叠屏"
+  },
+  {
+   "id": "reno",
+   "name": "OPPO Reno"
+  },
+  {
+   "id": "oppo-k",
+   "name": "OPPO K"
+  },
+  {
+   "id": "oppo-a",
+   "name": "OPPO A"
+  },
+  {
+   "id": "oneplus",
+   "name": "一加数字系列"
+  },
+  {
+   "id": "oneplus-ace",
+   "name": "一加 Ace / Turbo / Nord"
+  },
+  {
+   "id": "realme-gt",
+   "name": "真我 GT / Neo"
+  },
+  {
+   "id": "realme",
+   "name": "真我数字 / V 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

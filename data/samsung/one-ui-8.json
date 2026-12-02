@@ -1,0 +1,153 @@
+{
+ "title": "One UI 8",
+ "android": 16,
+ "released": "2025 年 7 月",
+ "summary": "随 Galaxy Z Fold7、Z Flip7 首发，2025 年 9 月 15 日起推送到 Galaxy S25 系列，10 月起大批旧机型升级。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。三星国行版和国际版用的是同一套 One UI，但部分 AI 和 Google 服务在中国大陆版不同。",
+ "upgrade_note": "这里只列出主要机型，Galaxy A、M、F 和平板陆续升级。",
+ "sections": [
+  {
+   "title": "主要特色",
+   "features": [
+    {
+     "name": "个人化建议",
+     "desc": "按使用习惯给出 AI 建议。",
+     "support": "all"
+    },
+    {
+     "name": "Knox 防护加强",
+     "desc": "加强安全防护，包括让失窃手机无法使用的保护。",
+     "support": "all"
+    },
+    {
+     "name": "Gemini Live 与画圈搜索",
+     "desc": "整合 Google 的 AI 功能。",
+     "support": "all",
+     "note": "中国大陆版本的 Google 功能不同。"
+    },
+    {
+     "name": "大屏优化",
+     "desc": "折叠屏和平板的多任务优化。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "9to5Google：One UI 8 update list",
+   "url": "https://9to5google.com/2025/10/02/samsung-galaxy-android-16-one-ui-8-update-list-schedule/"
+  },
+  {
+   "title": "Notebookcheck：One UI 8 rollout",
+   "url": "https://www.notebookcheck.net/Stable-One-UI-8-0-update-now-rolling-out-to-eligible-devices.1114894.0.html"
+  },
+  {
+   "title": "SamMobile：One UI 8 eligible devices",
+   "url": "https://www.sammobile.com/news/samsung-one-ui-8-android-16-eligible-galaxy-phones-tablets/"
+  }
+ ],
+ "models": [
+  {
+   "name": "Galaxy Z Fold7",
+   "series": "fold",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy Z Flip7",
+   "series": "flip",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy Z Flip7 FE",
+   "series": "flip",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S25 FE",
+   "series": "fe",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Galaxy S25 Ultra",
+   "series": "s",
+   "upgrade": "2025-09"
+  },
+  {
+   "name": "Galaxy S25+",
+   "series": "s",
+   "upgrade": "2025-09"
+  },
+  {
+   "name": "Galaxy S25",
+   "series": "s",
+   "upgrade": "2025-09"
+  },
+  {
+   "name": "Galaxy S24 系列",
+   "series": "s",
+   "upgrade": "2025-09"
+  },
+  {
+   "name": "Galaxy S24",
+   "series": "s",
+   "upgrade": "2025-10"
+  },
+  {
+   "name": "Galaxy A56",
+   "series": "a",
+   "upgrade": "2025-10"
+  },
+  {
+   "name": "Galaxy Z Fold6",
+   "series": "fold",
+   "upgrade": "2025-10"
+  },
+  {
+   "name": "Galaxy Z Flip6",
+   "series": "flip",
+   "upgrade": "2025-10"
+  },
+  {
+   "name": "Galaxy S23 系列",
+   "series": "s",
+   "upgrade": "2025-10"
+  },
+  {
+   "name": "Galaxy Z Fold5",
+   "series": "fold",
+   "upgrade": "2025-10"
+  },
+  {
+   "name": "Galaxy Z Flip5",
+   "series": "flip",
+   "upgrade": "2025-10"
+  }
+ ],
+ "series": [
+  {
+   "id": "s",
+   "name": "Galaxy S"
+  },
+  {
+   "id": "fe",
+   "name": "Galaxy S FE"
+  },
+  {
+   "id": "fold",
+   "name": "Galaxy Z Fold"
+  },
+  {
+   "id": "flip",
+   "name": "Galaxy Z Flip"
+  },
+  {
+   "id": "a",
+   "name": "Galaxy A / M / F"
+  },
+  {
+   "id": "tab",
+   "name": "Galaxy Tab"
+  }
+ ]
+}

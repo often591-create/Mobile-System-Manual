@@ -1,0 +1,273 @@
+{
+ "title": "MagicOS 11（国行版）",
+ "android": 17,
+ "released": "2026 年 9 月",
+ "summary": "2026 年 9 月 15 日在荣耀开发者大会发布，随荣耀 Magic9 首发。存量机型 10 月起陆续推送。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "第三批是 11 月 19 日起免报名的尝鲜升级（设置 → 系统和更新 → 软件更新 → 右上角三个点 → 升级尝鲜）。官方提醒升级后不支持直接降级。",
+ "sections": [
+  {
+   "title": "外观与流畅",
+   "features": [
+    {
+     "name": "琉光架构（动态液态玻璃）",
+     "desc": "安卓上第一个液态玻璃设计，通透程度可以无级调节，官方称功耗几乎不增加。",
+     "support": "all"
+    },
+    {
+     "name": "蜂鸟架构（液态动效）",
+     "desc": "新的物理回弹模型，官方称整机流畅度提升 20% 以上。",
+     "support": "all"
+    },
+    {
+     "name": "图标与 Dock 上色",
+     "desc": "桌面图标和 Dock 可以自己调颜色。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "YOYO 智能体升级",
+     "desc": "支持 100 步以上的长任务，主动服务覆盖 1000 多个生活场景，接入 1 万多家第三方 AI 服务。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "互联",
+   "features": [
+    {
+     "name": "苹果设备互通",
+     "desc": "荣耀手机可以和 iPhone、Mac、iPad 互通。",
+     "support": "all"
+    },
+    {
+     "name": "跨品牌碰一碰分享",
+     "desc": "和其他安卓品牌推进碰一碰分享，扩展到部分相机和车机。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "11 月更新",
+   "features": [
+    {
+     "name": "双卡信号堆叠",
+     "desc": "状态栏的双卡信号叠在一起显示。",
+     "support": "all"
+    },
+    {
+     "name": "通透模式效果增强开关",
+     "desc": "可以加强液态玻璃的通透效果。",
+     "support": "all"
+    },
+    {
+     "name": "PC 模式焕新",
+     "desc": "平板的电脑模式重新设计。",
+     "support": [
+      "pad"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "荣耀官网：MagicOS 11 发布",
+   "url": "https://www.honor.com/cn/news/magic-os-launch/"
+  },
+  {
+   "title": "凤凰网/IT之家：MagicOS 11 推送 Magic V6 等",
+   "url": "https://tech.ifeng.com/c/8xpg1t4MbbV"
+  },
+  {
+   "title": "凤凰网/IT之家：MagicOS 11 第三批尝鲜",
+   "url": "https://tech.ifeng.com/c/8yBQvXvxF8L"
+  },
+  {
+   "title": "IT之家：荣耀平板 MagicOS 11",
+   "url": "https://ithome.com/1/017/550.htm"
+  }
+ ],
+ "models": [
+  {
+   "name": "荣耀 Magic9 系列",
+   "series": "magic",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 WIN2 系列",
+   "series": "gt",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 Magic V6",
+   "series": "magic-v",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Magic8 RSR 保时捷设计",
+   "series": "magic",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Magic8 Pro",
+   "series": "magic",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Magic8 Pro Air",
+   "series": "magic",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Magic8",
+   "series": "magic",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Magic V5",
+   "series": "magic-v",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Magic7 系列",
+   "series": "magic",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "荣耀 Robot Phone",
+   "series": "magic",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 Magic Vs3",
+   "series": "magic-v",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 Magic V2",
+   "series": "magic-v",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 Magic5 Pro",
+   "series": "magic",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 Magic5",
+   "series": "magic",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 GT",
+   "series": "gt",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 300 Ultra",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 300 Pro",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 300",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 200 Pro",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 200",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 100 Pro",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 100",
+   "series": "number",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 90 GT",
+   "series": "gt",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 Power",
+   "series": "gt",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 X80 Pro Max",
+   "series": "x",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 X70 Pro Max",
+   "series": "x",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 X70",
+   "series": "x",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀 MagicPad4",
+   "series": "pad",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀平板 20",
+   "series": "pad",
+   "upgrade": "2026-11 第三批尝鲜"
+  },
+  {
+   "name": "荣耀平板 10",
+   "series": "pad",
+   "upgrade": "2026-11 第三批尝鲜"
+  }
+ ],
+ "series": [
+  {
+   "id": "magic",
+   "name": "Magic 数字旗舰"
+  },
+  {
+   "id": "magic-v",
+   "name": "Magic V 折叠屏"
+  },
+  {
+   "id": "number",
+   "name": "荣耀数字系列（100～600）"
+  },
+  {
+   "id": "gt",
+   "name": "GT / Power / WIN"
+  },
+  {
+   "id": "x",
+   "name": "X 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

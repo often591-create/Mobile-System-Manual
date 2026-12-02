@@ -1,0 +1,588 @@
+{
+ "title": "ColorOS 17（国行版）",
+ "android": 17,
+ "released": "2026 年 9 月",
+ "summary": "OPPO、一加、真我三个品牌同步升级，正式版 10 月 8 日起分批推送。从这一版起，一加和真我的国际版也统一改用 ColorOS。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "卫星通信版、限量版、定制版和对应机型同时升级，这里不重复列出。官方说明部分计划可能因研发进度变动。",
+ "sections": [
+  {
+   "title": "设计与流畅",
+   "features": [
+    {
+     "name": "流体设计",
+     "desc": "覆盖视觉、动效和触感的新设计语言，会感知手指按压的力度和方向，给出有弹性的动效和光影。",
+     "support": "all"
+    },
+    {
+     "name": "潮汐引擎",
+     "desc": "按你的使用习惯调度资源，保持系统流畅。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "小布主动待办",
+     "desc": "自动找出日程、邀请、电影和行程，整理成待办，也能处理取件码和抢票闹钟。",
+     "support": "all"
+    },
+    {
+     "name": "小布建议",
+     "desc": "覆盖 700 多个场景，可以接百度地图、高德地图做全程导航和地铁换乘提醒。",
+     "support": "all"
+    },
+    {
+     "name": "小布一句话直达",
+     "desc": "用语音调用支付宝、微信、腾讯地图等服务，完成支付、导航和发消息。",
+     "support": "all"
+    },
+    {
+     "name": "AI 修图师",
+     "desc": "一句话描述想要的氛围来调整照片，保留 2K 画质和 HDR。",
+     "support": "all"
+    },
+    {
+     "name": "一站式 AI 笔记",
+     "desc": "个人知识管理空间，可以一键导出信息速览图。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "互联",
+   "features": [
+    {
+     "name": "Car+ 车联",
+     "desc": "下车后导航会接续到手机上继续。",
+     "support": "all"
+    },
+    {
+     "name": "耳机实时同声传译",
+     "desc": "戴耳机时可以实时翻译。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "安全与无障碍",
+   "features": [
+    {
+     "name": "关怀模式",
+     "desc": "一键切换成适合长辈的设置，并自动拦截恶意软件和敏感权限。",
+     "support": "all"
+    },
+    {
+     "name": "全链路 AI 防诈",
+     "desc": "根据使用行为提前提醒可能的诈骗。",
+     "support": "all"
+    },
+    {
+     "name": "无障碍智能读屏",
+     "desc": "读出屏幕上的内容。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "OPPO 新闻中心：ColorOS 17 正式发布",
+   "url": "https://www.oppo.com/cn/newsroom/press/549/"
+  },
+  {
+   "title": "IT之家：ColorOS 17 正式版升级计划",
+   "url": "https://ithome.com/1/010/568.htm"
+  },
+  {
+   "title": "9to5Google：ColorOS 17 与 OxygenOS 停用",
+   "url": "https://9to5google.com/2026/11/05/the-android-17-coloros-17-update-november-2026-device-list/"
+  }
+ ],
+ "models": [
+  {
+   "name": "OPPO Find N6",
+   "series": "find-n",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X9 Ultra",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X9s Pro",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X9 Pro",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X9",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 15",
+   "series": "oneplus",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 15T",
+   "series": "oneplus",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "真我 GT8 Pro",
+   "series": "realme-gt",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find N5",
+   "series": "find-n",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X8 Ultra",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X8s+",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X8s",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X8 Pro",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find X8",
+   "series": "find-x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Pad 5 Pro",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Pad Mini",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 13",
+   "series": "oneplus",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 13T",
+   "series": "oneplus",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加平板 3 Pro",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "真我 GT7 Pro",
+   "series": "realme-gt",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "真我 GT8",
+   "series": "realme-gt",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "真我 Neo8",
+   "series": "realme-gt",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 Ace 6",
+   "series": "oneplus-ace",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 Ace 6 至尊版",
+   "series": "oneplus-ace",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "一加 Ace 6T",
+   "series": "oneplus-ace",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Reno16 Pro",
+   "series": "reno",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Reno16",
+   "series": "reno",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "OPPO Find N3",
+   "series": "find-n",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Find N3 Flip",
+   "series": "find-n",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Find X7 Ultra",
+   "series": "find-x",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Find X7",
+   "series": "find-x",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Reno15 Pro",
+   "series": "reno",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Reno15",
+   "series": "reno",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Reno15c",
+   "series": "reno",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Reno14 Pro",
+   "series": "reno",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Reno14",
+   "series": "reno",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO K15 Pro+",
+   "series": "oppo-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO K15 Pro",
+   "series": "oppo-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO K15",
+   "series": "oppo-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Pad 6",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Pad 5",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Pad 4 Pro",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 12",
+   "series": "oneplus",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 Ace 5 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 Ace 5",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 Ace 5 至尊版",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 Ace 5 竞速版",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 Turbo 6",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加 Turbo 6V",
+   "series": "oneplus-ace",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加平板 2 Pro",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "一加平板 2",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 GT5 Pro",
+   "series": "realme-gt",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 GT7",
+   "series": "realme-gt",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 Neo7",
+   "series": "realme-gt",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 Neo7 Turbo",
+   "series": "realme-gt",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 Neo7 SE",
+   "series": "realme-gt",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 15 Pro",
+   "series": "realme",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 15",
+   "series": "realme",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "真我 15T",
+   "series": "realme",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "OPPO Find X6 Pro",
+   "series": "find-x",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Find X6",
+   "series": "find-x",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Reno13 Pro",
+   "series": "reno",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Reno13",
+   "series": "reno",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO K13 Turbo Pro",
+   "series": "oppo-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO K13 Turbo",
+   "series": "oppo-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO K12s",
+   "series": "oppo-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Pad Air5",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Pad 3 Pro",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Pad 3",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加 11",
+   "series": "oneplus",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加 Ace 3 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加 Ace 3",
+   "series": "oneplus-ace",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加 Ace 3V",
+   "series": "oneplus-ace",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加 Turbo 6X Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加 Turbo 6X",
+   "series": "oneplus-ace",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加平板 Pro",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "一加平板",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 GT6",
+   "series": "realme-gt",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 GT Neo6",
+   "series": "realme-gt",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 GT Neo6 SE",
+   "series": "realme-gt",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 Neo7x",
+   "series": "realme-gt",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 14 Pro+",
+   "series": "realme",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 14 Pro",
+   "series": "realme",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 14",
+   "series": "realme",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 V70s",
+   "series": "realme",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "真我 V70",
+   "series": "realme",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "OPPO Find N2",
+   "series": "find-n",
+   "upgrade": "2027 第一季度"
+  },
+  {
+   "name": "OPPO Find N2 Flip",
+   "series": "find-n",
+   "upgrade": "2027 第一季度"
+  }
+ ],
+ "series": [
+  {
+   "id": "find-x",
+   "name": "OPPO Find X 旗舰"
+  },
+  {
+   "id": "find-n",
+   "name": "OPPO Find N 折叠屏"
+  },
+  {
+   "id": "reno",
+   "name": "OPPO Reno"
+  },
+  {
+   "id": "oppo-k",
+   "name": "OPPO K"
+  },
+  {
+   "id": "oppo-a",
+   "name": "OPPO A"
+  },
+  {
+   "id": "oneplus",
+   "name": "一加数字系列"
+  },
+  {
+   "id": "oneplus-ace",
+   "name": "一加 Ace / Turbo / Nord"
+  },
+  {
+   "id": "realme-gt",
+   "name": "真我 GT / Neo"
+  },
+  {
+   "id": "realme",
+   "name": "真我数字 / V 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

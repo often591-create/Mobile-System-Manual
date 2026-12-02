@@ -1,0 +1,204 @@
+{
+ "title": "MagicOS 8.0（国行版）",
+ "android": 14,
+ "released": "2024 年 1 月",
+ "summary": "2024 年 1 月 10 日发布，随荣耀 Magic6 系列首发。官方公测计划覆盖 42 款手机和平板，2024 年上半年分批开启。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "这里以系列列出，详细时间各机型不同。",
+ "sections": [
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "意图识别人机交互",
+     "desc": "用语音、图片、手势、眼动等方式，系统猜到你想做什么就直接提供服务。",
+     "support": "all"
+    },
+    {
+     "name": "魔法大模型",
+     "desc": "70 亿参数的端侧大模型。",
+     "support": [
+      "magic"
+     ],
+     "note": "由 Magic6 系列首发。"
+    },
+    {
+     "name": "荣耀任意门",
+     "desc": "一按一拖，把内容拖到打车、购物比价、分享等服务。",
+     "support": "all"
+    },
+    {
+     "name": "全局收藏",
+     "desc": "三指下滑收藏网页、图片、视频、文档，多设备同步。",
+     "support": "all"
+    },
+    {
+     "name": "AI 消除（2024 年 7 月更新）",
+     "desc": "去掉照片里的路人和杂物。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅",
+   "features": [
+    {
+     "name": "人因动效与可打断动画",
+     "desc": "打开和退出 App 的动画可以中途打断。",
+     "support": "all"
+    },
+    {
+     "name": "存储空间压缩",
+     "desc": "无损压缩 App 和文件来释放空间（系统管家 → 清理加速 → 存储空间压缩）。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "快科技：MagicOS 8.0 发布",
+   "url": "https://news.mydrivers.com/1/957/957506.htm"
+  },
+  {
+   "title": "荣耀官网：MagicOS 8.0 发布",
+   "url": "https://www.honor.com/cn/news/magicos-launch-2024/"
+  },
+  {
+   "title": "IT之家：MagicOS 8.0 多款机型推送",
+   "url": "https://www.ithome.com/0/758/688.htm"
+  },
+  {
+   "title": "IT之家：MagicOS 8.0 第三波升级",
+   "url": "https://ithome.com/0/784/924.htm"
+  }
+ ],
+ "models": [
+  {
+   "name": "荣耀 Magic6 Pro",
+   "series": "magic",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 Magic6",
+   "series": "magic",
+   "upgrade": "预装"
+  },
+  {
+   "name": "荣耀 Magic V2",
+   "series": "magic-v",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 Magic Vs2",
+   "series": "magic-v",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 Magic Vs",
+   "series": "magic-v",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 Magic V",
+   "series": "magic-v",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 Magic5 系列",
+   "series": "magic",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 Magic4 系列",
+   "series": "magic",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 Magic3 系列",
+   "series": "magic",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 90 系列",
+   "series": "number",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 80 系列",
+   "series": "number",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 70 系列",
+   "series": "number",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 60 系列",
+   "series": "number",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 50 系列",
+   "series": "number",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 X50",
+   "series": "x",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 X50 Pro",
+   "series": "x",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 X50 GT",
+   "series": "x",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀 X40 GT",
+   "series": "x",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀平板 9",
+   "series": "pad",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "荣耀平板 V8 Pro",
+   "series": "pad",
+   "upgrade": "2024 上半年"
+  }
+ ],
+ "series": [
+  {
+   "id": "magic",
+   "name": "Magic 数字旗舰"
+  },
+  {
+   "id": "magic-v",
+   "name": "Magic V 折叠屏"
+  },
+  {
+   "id": "number",
+   "name": "荣耀数字系列（100～600）"
+  },
+  {
+   "id": "gt",
+   "name": "GT / Power / WIN"
+  },
+  {
+   "id": "x",
+   "name": "X 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

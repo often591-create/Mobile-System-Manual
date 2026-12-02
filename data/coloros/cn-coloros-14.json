@@ -1,0 +1,228 @@
+{
+ "title": "ColorOS 14（国行版）",
+ "android": 14,
+ "released": "2023 年 11 月",
+ "summary": "2023 年 11 月 16 日在 OPPO 开发者大会发布，是 ColorOS 十周年版本。存量机型 2023 年 12 月起陆续升级。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "upgrade_note": "这里只列出 2023 年 12 月这一批，其他批次还没整理进来。",
+ "sections": [
+  {
+   "title": "设计",
+   "features": [
+    {
+     "name": "水生设计升级",
+     "desc": "新的声音、配色和交互，加入 10 组水生主题铃声。",
+     "support": "all"
+    },
+    {
+     "name": "流体云",
+     "desc": "用气泡、胶囊、卡片三种形态显示实时提醒；复制特定内容时会自动弹出卡片。",
+     "support": "all"
+    },
+    {
+     "name": "壁纸一键模糊（2024 年 6 月更新）",
+     "desc": "桌面壁纸可以一键模糊。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 与效率",
+   "features": [
+    {
+     "name": "识屏采集与闪速抠图",
+     "desc": "快速提取屏幕上的文字、图片、链接。",
+     "support": "all"
+    },
+    {
+     "name": "中转站",
+     "desc": "把提取的内容集中存放，手机、电脑、平板之间共用。",
+     "support": "all"
+    },
+    {
+     "name": "微软 Phone Link",
+     "desc": "系统内置，不用另外下载就能连接 Windows 电脑。",
+     "support": "all"
+    },
+    {
+     "name": "文件随心开",
+     "desc": "支持打开 CAD、Keynote 等格式。",
+     "support": "all"
+    },
+    {
+     "name": "AI 消除（2024 年 6 月更新）",
+     "desc": "去掉照片里的路人和杂物。",
+     "support": "all",
+     "note": "随 2024 年 6 月更新推送到 Find X7、Find N3、一加 11、12 等机型。"
+    }
+   ]
+  },
+  {
+   "title": "隐私",
+   "features": [
+    {
+     "name": "照片权限管理",
+     "desc": "App 每次只能读取你选定的照片或视频。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "快科技：ColorOS 14 正式发布",
+   "url": "https://news.mydrivers.com/1/946/946279.htm"
+  },
+  {
+   "title": "IT之家：ColorOS 14 12 月升级计划",
+   "url": "https://www.ithome.com/0/736/511.htm"
+  },
+  {
+   "title": "IT之家：ColorOS 14 六月升级",
+   "url": "https://www.ithome.com/0/776/262.htm"
+  },
+  {
+   "title": "手机王：ColorOS 14 国际版",
+   "url": "https://www.sogi.com.tw/articles/oppo_coloros_14/6260742"
+  }
+ ],
+ "models": [
+  {
+   "name": "OPPO Find X5 Pro 天玑版",
+   "series": "find-x",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "一加 Ace 2",
+   "series": "oneplus-ace",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "一加 Ace Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Reno10 Pro+",
+   "series": "reno",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "一加 Ace 2V",
+   "series": "oneplus-ace",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Reno8 Pro+",
+   "series": "reno",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Pad 2",
+   "series": "pad",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO K11x",
+   "series": "oppo-k",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO A1",
+   "series": "oppo-a",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Reno10",
+   "series": "reno",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "一加 Ace 2 Pro",
+   "series": "oneplus-ace",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Reno9",
+   "series": "reno",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO K10x",
+   "series": "oppo-k",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO A1 Pro",
+   "series": "oppo-a",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO K11",
+   "series": "oppo-k",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Find X3 Pro",
+   "series": "find-x",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "一加 9 Pro",
+   "series": "oneplus",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "一加 9RT",
+   "series": "oneplus",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "OPPO Reno8 Pro",
+   "series": "reno",
+   "upgrade": "2023-12"
+  }
+ ],
+ "series": [
+  {
+   "id": "find-x",
+   "name": "OPPO Find X 旗舰"
+  },
+  {
+   "id": "find-n",
+   "name": "OPPO Find N 折叠屏"
+  },
+  {
+   "id": "reno",
+   "name": "OPPO Reno"
+  },
+  {
+   "id": "oppo-k",
+   "name": "OPPO K"
+  },
+  {
+   "id": "oppo-a",
+   "name": "OPPO A"
+  },
+  {
+   "id": "oneplus",
+   "name": "一加数字系列"
+  },
+  {
+   "id": "oneplus-ace",
+   "name": "一加 Ace / Turbo / Nord"
+  },
+  {
+   "id": "realme-gt",
+   "name": "真我 GT / Neo"
+  },
+  {
+   "id": "realme",
+   "name": "真我数字 / V 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

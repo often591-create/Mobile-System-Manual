@@ -1,0 +1,188 @@
+{
+ "title": "One UI 6",
+ "android": 14,
+ "released": "2023 年 10 月",
+ "summary": "2023 年 10 月 30 日起推送到 Galaxy S23 系列，之后几个月扩展到大部分机型。",
+ "status_note": "本页功能列表整理自官方发布信息与新闻报道，功能名称以手机上实际显示为准。设置路径会在实测后补上。三星国行版和国际版用的是同一套 One UI，但部分 AI 和 Google 服务在中国大陆版不同。",
+ "upgrade_note": "推送时间各地区不同。",
+ "sections": [
+  {
+   "title": "设计",
+   "features": [
+    {
+     "name": "新快捷面板",
+     "desc": "Wi-Fi 和蓝牙有独立的位置，亮度条移到下方。",
+     "support": "all"
+    },
+    {
+     "name": "新默认字体与表情符号",
+     "desc": "更现代的字体和重新设计的 emoji。",
+     "support": "all"
+    },
+    {
+     "name": "壁纸随时间或模式切换",
+     "desc": "按时间或情境模式自动换壁纸。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "安全",
+   "features": [
+    {
+     "name": "自动拦截器（Auto Blocker）",
+     "desc": "阻止安装非官方来源的 App，并拦截 USB 线发送的指令。",
+     "support": "all",
+     "note": "One UI 6.1.1 起新增更多防护；会影响开发者模式的 USB 调试，详见开发者模式说明。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "GSMArena：One UI 6 rolling out to S23",
+   "url": "https://www.gsmarena.com/stable_one_ui_6_with_android_14_now_rolling_out_to_galaxy_s23_series-news-60406.php"
+  },
+  {
+   "title": "9to5Google：Samsung Android 14 update schedule",
+   "url": "https://9to5google.com/2024/01/30/samsung-android-14-update-schedule/"
+  },
+  {
+   "title": "三星官方：自动拦截器说明",
+   "url": "https://www.samsung.com/ca/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/"
+  }
+ ],
+ "models": [
+  {
+   "name": "Galaxy S23 Ultra",
+   "series": "s",
+   "upgrade": "2023-10"
+  },
+  {
+   "name": "Galaxy S23+",
+   "series": "s",
+   "upgrade": "2023-10"
+  },
+  {
+   "name": "Galaxy S23",
+   "series": "s",
+   "upgrade": "2023-10"
+  },
+  {
+   "name": "Galaxy S23 FE",
+   "series": "fe",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy S22 系列",
+   "series": "s",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy S21 系列",
+   "series": "s",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy Z Fold5",
+   "series": "fold",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy Z Flip5",
+   "series": "flip",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy Z Fold4",
+   "series": "fold",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy Z Flip4",
+   "series": "flip",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy A54",
+   "series": "a",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy Tab S9 FE",
+   "series": "tab",
+   "upgrade": "2023-11 至 12"
+  },
+  {
+   "name": "Galaxy Z Fold3",
+   "series": "fold",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy Z Flip3",
+   "series": "flip",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A53",
+   "series": "a",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A34",
+   "series": "a",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A24",
+   "series": "a",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A14",
+   "series": "a",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A73",
+   "series": "a",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A33",
+   "series": "a",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Galaxy A23",
+   "series": "a",
+   "upgrade": "2024-01"
+  }
+ ],
+ "series": [
+  {
+   "id": "s",
+   "name": "Galaxy S"
+  },
+  {
+   "id": "fe",
+   "name": "Galaxy S FE"
+  },
+  {
+   "id": "fold",
+   "name": "Galaxy Z Fold"
+  },
+  {
+   "id": "flip",
+   "name": "Galaxy Z Flip"
+  },
+  {
+   "id": "a",
+   "name": "Galaxy A / M / F"
+  },
+  {
+   "id": "tab",
+   "name": "Galaxy Tab"
+  }
+ ]
+}
