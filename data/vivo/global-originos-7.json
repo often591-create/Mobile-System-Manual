@@ -1,0 +1,170 @@
+{
+ "title": "OriginOS 7（国际版）",
+ "android": 17,
+ "released": "2026 年 9 月",
+ "summary": "国际版和国行版同期发布。X300 Pro、iQOO 15 最先开放预览计划，V80、X Fold6 出厂预装。",
+ "status_note": "国际版的升级名单各地区不同，这里只列出已确认的机型。",
+ "models": [
+  {
+   "name": "vivo X Fold6",
+   "series": "xfold",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo V80",
+   "series": "v",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X300 Pro",
+   "series": "x",
+   "upgrade": "2026-09 预览计划"
+  },
+  {
+   "name": "iQOO 15",
+   "series": "iqoo",
+   "upgrade": "2026-09 预览计划"
+  }
+ ],
+ "upgrade_note": "其他机型的正式升级时间请看当地 vivo 公告。",
+ "sections": [
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "动态光效设计",
+     "desc": "触碰的元素会弹性变形，动画跟着手指方向和速度走。",
+     "support": "all"
+    },
+    {
+     "name": "透明材质三档",
+     "desc": "玻璃质感有 Real、Natural、Soft 三档，面板、导航栏和按钮可以调清透度或上色。",
+     "support": "all",
+     "note": "高端 X 系列才有完整的模糊质感，V、T 等中低端系列效果较少。"
+    },
+    {
+     "name": "互动锁屏主题",
+     "desc": "Wiggle、Glint、Pet Pals 等主题会随触摸或倾斜手机产生动画。",
+     "support": "all"
+    },
+    {
+     "name": "StickIt 贴纸",
+     "desc": "在锁屏或桌面放预设或自制贴纸。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "多任务与效率",
+   "features": [
+    {
+     "name": "Origin Workbench（原子工作台）",
+     "desc": "同一个屏幕最多同时运行 5 个 App。",
+     "support": "all"
+    },
+    {
+     "name": "笔记与录音 AI 工具",
+     "desc": "笔记和录音 App 加入 AI 整理功能。",
+     "support": "all"
+    },
+    {
+     "name": "AI 搜索",
+     "desc": "用对话的方式搜索。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅度",
+   "features": [
+    {
+     "name": "性能提升",
+     "desc": "官方称 App 冷启动快 10%，切换页面快 11%，渲染效率提升 14.4%。",
+     "support": "all"
+    },
+    {
+     "name": "内存与储存回收",
+     "desc": "内存回收提升 60%，256 GB 机型最多可多出 25 GB 空间。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "苹果设备互联",
+   "features": [
+    {
+     "name": "Apple Watch 配对",
+     "desc": "同步通知和运动数据。",
+     "support": "all"
+    },
+    {
+     "name": "AirPods 状态",
+     "desc": "在原子岛显示 AirPods 状态。",
+     "support": "all"
+    },
+    {
+     "name": "iCloud 文件",
+     "desc": "在 vivo 文件管理浏览 iCloud 文件。",
+     "support": "all"
+    },
+    {
+     "name": "屏幕接续",
+     "desc": "可以接续到 Mac、iPad 和 Windows。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "91mobiles：OriginOS 7 unveiled globally",
+   "url": "https://www.91mobiles.com/hub/originos-7-unveiled-globally-vivo-iqoo-smartphones/"
+  },
+  {
+   "title": "91mobiles：OriginOS 7 update roundup",
+   "url": "https://www.91mobiles.com/hub/originos-7-update-roundup-release-timeline-eligible-phones-features/"
+  }
+ ],
+ "series": [
+  {
+   "id": "x",
+   "name": "X 系列（数字旗舰）"
+  },
+  {
+   "id": "xfold",
+   "name": "X Fold 折叠屏"
+  },
+  {
+   "id": "xflip",
+   "name": "X Flip / X Note 等"
+  },
+  {
+   "id": "s",
+   "name": "S 系列"
+  },
+  {
+   "id": "y",
+   "name": "Y 系列"
+  },
+  {
+   "id": "v",
+   "name": "V 系列（国际版）"
+  },
+  {
+   "id": "iqoo",
+   "name": "iQOO 数字系列"
+  },
+  {
+   "id": "iqoo-neo",
+   "name": "iQOO Neo 系列"
+  },
+  {
+   "id": "iqoo-z",
+   "name": "iQOO Z 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板（vivo Pad / iQOO Pad）"
+  }
+ ]
+}

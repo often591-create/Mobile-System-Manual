@@ -1,0 +1,239 @@
+{
+ "title": "澎湃 OS 2（国行版）",
+ "android": 15,
+ "released": "2024 年 10 月",
+ "summary": "2024 年 10 月 29 日随 Xiaomi 15 系列发布，存量机型 2024 年 11 月起陆续推送。",
+ "status_note": "本页功能列表整理自官方发布信息，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "models": [
+  {
+   "name": "Xiaomi 15 Pro",
+   "series": "xiaomi",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi 15",
+   "series": "xiaomi",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi Pad 7 Pro",
+   "series": "pad",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi Pad 7",
+   "series": "pad",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi 14 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "Xiaomi 14 Pro",
+   "series": "xiaomi",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "Xiaomi 14",
+   "series": "xiaomi",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "REDMI K70 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "REDMI K70 Pro",
+   "series": "redmi-k",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "REDMI K70",
+   "series": "redmi-k",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "REDMI K70E",
+   "series": "redmi-k",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "Xiaomi MIX Fold 4",
+   "series": "fold",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "Xiaomi MIX Flip",
+   "series": "fold",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "Xiaomi Pad 6S Pro 12.4",
+   "series": "pad",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "Xiaomi 13 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "Xiaomi 13 Pro",
+   "series": "xiaomi",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "Xiaomi 13",
+   "series": "xiaomi",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "Xiaomi Civi 4 Pro",
+   "series": "civi",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "REDMI K60 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "REDMI Turbo 3",
+   "series": "redmi-k",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "REDMI K60 Pro",
+   "series": "redmi-k",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "REDMI K60",
+   "series": "redmi-k",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "Xiaomi MIX Fold 3",
+   "series": "fold",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "REDMI Note 14 Pro+",
+   "series": "redmi-note",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "REDMI Note 14 Pro",
+   "series": "redmi-note",
+   "upgrade": "2024-12"
+  }
+ ],
+ "upgrade_note": "这里只列出 2024 年内的推送机型，2025 年才升级的机型还没整理进来。",
+ "sections": [
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "超级小爱",
+     "desc": "新的 AI 助理，有全新视觉设计和多模态交互，可以导航、打车、设定米家自动化。",
+     "support": "all",
+     "note": "首批机型支持；之后批次的部分机型不支持。2024 年 12 月起通过更新开放。"
+    },
+    {
+     "name": "AI 创作工具",
+     "desc": "AI 电影感锁屏时钟、壁纸生成、图片重绘，备忘录录音、写作和翻译。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅度（HyperCore）",
+   "features": [
+    {
+     "name": "自研微架构调度器",
+     "desc": "更精细地调度 CPU，提升流畅度和能效。",
+     "support": "all"
+    },
+    {
+     "name": "焕新存储管理 2.0",
+     "desc": "改善长期使用后的读写速度。",
+     "support": "all"
+    },
+    {
+     "name": "联合渲染 2.0",
+     "desc": "图形算法和硬件结合，提升画面流畅度。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "跨设备",
+   "features": [
+    {
+     "name": "苹果生态互联",
+     "desc": "安装「小米互联服务」后，可以和苹果设备互传文件和图片。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：澎湃 OS 2 完整发版计划",
+   "url": "https://www.ithome.com/0/806/252.htm"
+  },
+  {
+   "title": "IT之家：澎湃 OS 2 覆盖更多机型",
+   "url": "https://www.ithome.com/0/819/334.htm"
+  },
+  {
+   "title": "什么值得买：澎湃 OS 2 首批机型",
+   "url": "https://post.smzdm.com/p/ag5vqdk7/"
+  },
+  {
+   "title": "游民星空：澎湃 OS 2 主要特性",
+   "url": "https://www.gamersky.com/tech/202411/1842691.shtml"
+  }
+ ],
+ "series": [
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi 数字系列"
+  },
+  {
+   "id": "xiaomi-t",
+   "name": "Xiaomi T 系列"
+  },
+  {
+   "id": "fold",
+   "name": "MIX 折叠屏 / MIX"
+  },
+  {
+   "id": "civi",
+   "name": "Civi 系列"
+  },
+  {
+   "id": "redmi-k",
+   "name": "REDMI K / Turbo 系列"
+  },
+  {
+   "id": "redmi-note",
+   "name": "REDMI Note 系列"
+  },
+  {
+   "id": "redmi",
+   "name": "REDMI 数字系列"
+  },
+  {
+   "id": "poco",
+   "name": "POCO"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

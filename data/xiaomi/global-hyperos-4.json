@@ -1,0 +1,217 @@
+{
+ "title": "HyperOS 4（国际版）",
+ "android": 17,
+ "released": "2026 年 11 月",
+ "summary": "国际版 2026 年 9 月开放 Beta 招募，正式版 11 月 3 日起分三波推送，全球超过 80 款设备。",
+ "status_note": "国际版名单按系列公布，这里以系列列出。实际推送时间各地区不同。",
+ "models": [
+  {
+   "name": "Xiaomi 17 系列",
+   "series": "xiaomi",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "Xiaomi 17T 系列",
+   "series": "xiaomi-t",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "Xiaomi 15",
+   "series": "xiaomi",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "REDMI Note 17 系列",
+   "series": "redmi-note",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "REDMI Note 15 系列",
+   "series": "redmi-note",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "REDMI 17 系列",
+   "series": "redmi",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "REDMI 15 系列",
+   "series": "redmi",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "POCO F8 系列",
+   "series": "poco",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "POCO X8 系列",
+   "series": "poco",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "POCO M8 系列",
+   "series": "poco",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "POCO C85",
+   "series": "poco",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "POCO C95 Pro",
+   "series": "poco",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "Xiaomi Pad 8 系列",
+   "series": "pad",
+   "upgrade": "2026-11 第一波"
+  },
+  {
+   "name": "Xiaomi 15T 系列",
+   "series": "xiaomi-t",
+   "upgrade": "2026-11 第二波"
+  },
+  {
+   "name": "POCO F7 系列",
+   "series": "poco",
+   "upgrade": "2026-11 第二波"
+  },
+  {
+   "name": "POCO F9 系列",
+   "series": "poco",
+   "upgrade": "2026-11 第二波"
+  },
+  {
+   "name": "Xiaomi Pad 7",
+   "series": "pad",
+   "upgrade": "2026-11 第二波"
+  },
+  {
+   "name": "Xiaomi 14 系列",
+   "series": "xiaomi",
+   "upgrade": "2026-12 第三波"
+  },
+  {
+   "name": "Xiaomi 13 系列",
+   "series": "xiaomi",
+   "upgrade": "2026-12 第三波"
+  },
+  {
+   "name": "Xiaomi MIX Flip",
+   "series": "fold",
+   "upgrade": "2026-12 第三波"
+  },
+  {
+   "name": "Xiaomi 13T 系列",
+   "series": "xiaomi-t",
+   "upgrade": "2026-12 第三波"
+  },
+  {
+   "name": "REDMI Note 14 系列",
+   "series": "redmi-note",
+   "upgrade": "2026-12 第三波"
+  },
+  {
+   "name": "POCO F6 系列",
+   "series": "poco",
+   "upgrade": "2026-12 第三波"
+  }
+ ],
+ "upgrade_note": "官方说明这些是开启推送的日期，不是每台确定收到更新的日期。",
+ "sections": [
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "Soft Light Glass（柔光玻璃）",
+     "desc": "半透明面板、重新设计的通知、可自定义锁屏。",
+     "support": "all",
+     "note": "和国行版一样有硬件要求，旧机型可能没有完整效果。"
+    },
+    {
+     "name": "文件夹与小组件",
+     "desc": "文件夹大小可调，小组件可以堆叠。",
+     "support": "all"
+    },
+    {
+     "name": "小窗改进",
+     "desc": "浮动窗口支持更好，动画更顺。",
+     "support": "all"
+    },
+    {
+     "name": "Super Island",
+     "desc": "支持超过 130 种服务的实时信息。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 与安全",
+   "features": [
+    {
+     "name": "Super XiaoAi 2.0",
+     "desc": "基于 MiMo 大模型，可以搜相册、整理行程、控制智能家居、辨识屏幕上的商品。",
+     "support": "all",
+     "note": "部分功能只限支持的机型和中国版软件。"
+    },
+    {
+     "name": "敏感操作确认",
+     "desc": "删除或分享资料等敏感操作前会弹出确认。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Android Central：HyperOS 4 update schedule",
+   "url": "https://www.androidcentral.com/phones/xiaomi/hyperos-4-update-schedule-every-xiaomi-redmi-and-poco-phone-getting-android-17"
+  },
+  {
+   "title": "9to5Google：HyperOS 4 rollout",
+   "url": "https://9to5google.com/?p=735492"
+  }
+ ],
+ "series": [
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi 数字系列"
+  },
+  {
+   "id": "xiaomi-t",
+   "name": "Xiaomi T 系列"
+  },
+  {
+   "id": "fold",
+   "name": "MIX 折叠屏 / MIX"
+  },
+  {
+   "id": "civi",
+   "name": "Civi 系列"
+  },
+  {
+   "id": "redmi-k",
+   "name": "REDMI K / Turbo 系列"
+  },
+  {
+   "id": "redmi-note",
+   "name": "REDMI Note 系列"
+  },
+  {
+   "id": "redmi",
+   "name": "REDMI 数字系列"
+  },
+  {
+   "id": "poco",
+   "name": "POCO"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

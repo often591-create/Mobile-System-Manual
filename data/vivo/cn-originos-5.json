@@ -1,0 +1,368 @@
+{
+ "title": "OriginOS 5（国行版）",
+ "android": 15,
+ "released": "2024 年 10 月",
+ "summary": "2024 年 10 月 10 日发布，随 vivo X200 系列与 iQOO 13 预装，存量机型 11 月起分批公测。",
+ "status_note": "本页功能列表整理自官方发布信息，功能名称为翻译整理，以手机上实际显示为准。设置路径会在实测后补上。",
+ "models": [
+  {
+   "name": "vivo X200 Pro",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X200 Pro mini",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X200",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "iQOO 13",
+   "series": "iqoo",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X Fold3 Pro",
+   "series": "xfold",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X Fold3",
+   "series": "xfold",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X100 Ultra",
+   "series": "x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X100s Pro",
+   "series": "x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X100 Pro",
+   "series": "x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X100s",
+   "series": "x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X100",
+   "series": "x",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "iQOO 12 Pro",
+   "series": "iqoo",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "iQOO 12",
+   "series": "iqoo",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "iQOO Neo9S Pro+",
+   "series": "iqoo-neo",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "iQOO Neo9S Pro",
+   "series": "iqoo-neo",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "iQOO Neo9 Pro",
+   "series": "iqoo-neo",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "iQOO Neo9",
+   "series": "iqoo-neo",
+   "upgrade": "2024-11"
+  },
+  {
+   "name": "vivo X Fold2",
+   "series": "xfold",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "vivo X Flip",
+   "series": "xflip",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "vivo X90 Pro+",
+   "series": "x",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "vivo X90 Pro",
+   "series": "x",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "vivo X90s",
+   "series": "x",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "vivo X90",
+   "series": "x",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "iQOO 11 Pro",
+   "series": "iqoo",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "iQOO 11S",
+   "series": "iqoo",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "iQOO 11",
+   "series": "iqoo",
+   "upgrade": "2024-12"
+  },
+  {
+   "name": "iQOO Z9 Turbo+",
+   "series": "iqoo-z",
+   "upgrade": "2024-12"
+  }
+ ],
+ "upgrade_note": "这里只列出官方首两批公测名单，之后的批次还没整理进来。",
+ "sections": [
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "磨砂玻璃设计",
+     "desc": "统一材质、颜色和布局，可以选择透明或磨砂玻璃效果。",
+     "support": "all"
+    },
+    {
+     "name": "原子岛",
+     "desc": "在状态栏显示实时活动；复制内容时会推荐相关操作，把内容拖到状态栏也会展开相关服务。",
+     "support": "all"
+    },
+    {
+     "name": "桌面组件堆叠",
+     "desc": "多个桌面组件可以叠在一起，按场景切换显示。",
+     "support": "all"
+    },
+    {
+     "name": "锁屏小组件",
+     "desc": "锁屏可以加入设备电量等小组件，锁屏样式可以深度自定义。",
+     "support": "all"
+    },
+    {
+     "name": "情境壁纸 2.0",
+     "desc": "新增会随时间和天气变化的「情境山海」等壁纸。",
+     "support": "all"
+    },
+    {
+     "name": "全景天气",
+     "desc": "天气 App 用地平线视角和动态画面显示天气。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "蓝心小 V 升级",
+     "desc": "可以语音唤醒或长按底部呼出小 V 搜索框，也能把文件和图片拖给它。",
+     "support": "all"
+    },
+    {
+     "name": "小 V 建议",
+     "desc": "桌面卡片会按场景显示天气、出行提醒等建议。",
+     "support": "all"
+    },
+    {
+     "name": "小 V 写作",
+     "desc": "润色、改写、总结文字，整合在原子笔记、vivo 文档、邮件和输入法里。",
+     "support": "all"
+    },
+    {
+     "name": "小 V 电话助手",
+     "desc": "通话时显示实时字幕，挂断后自动生成摘要和待办；支持中英、中日、中韩同声传译。",
+     "support": "all"
+    },
+    {
+     "name": "小 V 帮记",
+     "desc": "会议记录支持多语言翻译，提到关键词或点名时会提醒你。",
+     "support": "all"
+    },
+    {
+     "name": "小 V 圈搜",
+     "desc": "圈出屏幕上的内容直接搜索。",
+     "support": "all"
+    },
+    {
+     "name": "视频语义搜索",
+     "desc": "用一句话描述，就能在相册里找到对应的视频片段。",
+     "support": "all"
+    },
+    {
+     "name": "AI 视频剪辑 / 时光剪影",
+     "desc": "自动配转场和背景音乐，还能 AI 作词作曲。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅度与续航",
+   "features": [
+    {
+     "name": "原子动效 5.0",
+     "desc": "光影、交互和转场效果的 1000 多项优化。",
+     "support": "all"
+    },
+    {
+     "name": "虚拟显卡 2.0",
+     "desc": "加快打开 App 和切换页面，50 多款游戏支持超分辨率。",
+     "support": "all"
+    },
+    {
+     "name": "内存账本机制",
+     "desc": "重负载时更合理地分配内存。",
+     "support": "all"
+    },
+    {
+     "name": "蓝海续航 2.0",
+     "desc": "看视频时降低 CPU 占用来延长续航。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "无障碍",
+   "features": [
+    {
+     "name": "vivo 看见",
+     "desc": "用 AI 回答视障用户关于眼前画面的问题。",
+     "support": "all"
+    },
+    {
+     "name": "vivo 听说",
+     "desc": "把方言转成文字并翻译成普通话。",
+     "support": "all"
+    },
+    {
+     "name": "手语翻译",
+     "desc": "把中文语音翻译成手语。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "互联与安全",
+   "features": [
+    {
+     "name": "互联中心 2.0",
+     "desc": "管理车机、家电等智能设备，支持 Matter 协议。",
+     "support": "all"
+    },
+    {
+     "name": "vivo 办公套件",
+     "desc": "在手机、平板和电脑之间传文件。",
+     "support": "all"
+    },
+    {
+     "name": "无网通信",
+     "desc": "没有信号时也能在一定距离内通信。",
+     "support": "all"
+    },
+    {
+     "name": "离线查找与远程删除",
+     "desc": "手机离线时也能被找到，必要时可以远程删除敏感资料。",
+     "support": "all"
+    },
+    {
+     "name": "锁屏密码 96 小时内用旧密码重置",
+     "desc": "忘记新密码时，96 小时内可以用旧密码重置。",
+     "support": [
+      "x",
+      "s",
+      "iqoo",
+      "iqoo-neo"
+     ],
+     "note": "首发 X200、S20、iQOO 13、iQOO Neo10 系列，再逐步推送到第一批公测机型。"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：OriginOS 5 发布",
+   "url": "https://www.ithome.com/0/801/078.htm"
+  },
+  {
+   "title": "IT之家：OriginOS 5 内测更新内容",
+   "url": "https://www.ithome.com/0/801/152.htm"
+  },
+  {
+   "title": "IT之家：锁屏密码旧密码重置适配机型",
+   "url": "https://www.ithome.com/0/814/834.htm"
+  },
+  {
+   "title": "FoneArena：vivo introduces OriginOS 5",
+   "url": "https://www.fonearena.com/blog/437753/vivo-originos-5-features-devices.html"
+  }
+ ],
+ "series": [
+  {
+   "id": "x",
+   "name": "X 系列（数字旗舰）"
+  },
+  {
+   "id": "xfold",
+   "name": "X Fold 折叠屏"
+  },
+  {
+   "id": "xflip",
+   "name": "X Flip / X Note 等"
+  },
+  {
+   "id": "s",
+   "name": "S 系列"
+  },
+  {
+   "id": "y",
+   "name": "Y 系列"
+  },
+  {
+   "id": "v",
+   "name": "V 系列（国际版）"
+  },
+  {
+   "id": "iqoo",
+   "name": "iQOO 数字系列"
+  },
+  {
+   "id": "iqoo-neo",
+   "name": "iQOO Neo 系列"
+  },
+  {
+   "id": "iqoo-z",
+   "name": "iQOO Z 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板（vivo Pad / iQOO Pad）"
+  }
+ ]
+}

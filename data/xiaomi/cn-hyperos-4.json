@@ -1,0 +1,500 @@
+{
+ "title": "澎湃 OS 4（国行版）",
+ "android": 17,
+ "released": "2026 年 8 月",
+ "summary": "2026 年 8 月 13 日发布，Beta 版 8 月 14 日开始推送，正式版 10 月 15 日起分批推送到存量机型。",
+ "status_note": "本页功能列表整理自官方发布信息，功能名称以手机上实际显示为准。设置路径会在实测后补上。",
+ "models": [
+  {
+   "name": "Xiaomi 17 Ultra / 徕卡版",
+   "series": "xiaomi",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 17 Pro Max",
+   "series": "xiaomi",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 17 Pro",
+   "series": "xiaomi",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 17",
+   "series": "xiaomi",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K100 Pro Max",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K100 Pro",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K90 Pro Max / 冠军版",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K90",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi Pad 8 Pro",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi Pad 8",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 17 Max",
+   "series": "xiaomi",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 17T Pro",
+   "series": "xiaomi-t",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 17T",
+   "series": "xiaomi-t",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K90 Max",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K90 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI Turbo 5 Max",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI Turbo 5",
+   "series": "redmi-k",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "REDMI K Pad 2",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "Xiaomi 15 Ultra / 双卫星版",
+   "series": "xiaomi",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi 15S Pro",
+   "series": "xiaomi",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi 15 Pro",
+   "series": "xiaomi",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi 15",
+   "series": "xiaomi",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi MIX Flip 2",
+   "series": "fold",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi Civi 5 Pro",
+   "series": "civi",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI K80 Pro / 冠军版",
+   "series": "redmi-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI K80 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI K80",
+   "series": "redmi-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Turbo 4 Pro",
+   "series": "redmi-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Turbo 4",
+   "series": "redmi-k",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi Pad 7 Ultra",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi Pad 7S Pro 12.5",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi Pad 7 Pro",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi Pad 7",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI K Pad",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Note 17 Pro",
+   "series": "redmi-note",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Note 17",
+   "series": "redmi-note",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Note 15 Pro+",
+   "series": "redmi-note",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Note 15 Pro",
+   "series": "redmi-note",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Note 15",
+   "series": "redmi-note",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Pad 2 Pro 5G",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "REDMI Pad 2 Pro",
+   "series": "pad",
+   "upgrade": "2026-11"
+  },
+  {
+   "name": "Xiaomi 14 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi 14 Pro",
+   "series": "xiaomi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi 14",
+   "series": "xiaomi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi 13 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi 13 Pro",
+   "series": "xiaomi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi 13",
+   "series": "xiaomi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi MIX Fold 4",
+   "series": "fold",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi MIX Fold 3",
+   "series": "fold",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi MIX Flip",
+   "series": "fold",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi Civi 4 Pro",
+   "series": "civi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI K70 Pro / 冠军版",
+   "series": "redmi-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI K70 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI K70",
+   "series": "redmi-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI K70E",
+   "series": "redmi-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI K60 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Turbo 3",
+   "series": "redmi-k",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Note 15R Pro",
+   "series": "redmi-note",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Note 15R",
+   "series": "redmi-note",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Note 14 Pro+",
+   "series": "redmi-note",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Note 14 Pro",
+   "series": "redmi-note",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Note 14 5G",
+   "series": "redmi-note",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI M100",
+   "series": "redmi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI R70m 5G",
+   "series": "redmi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI R70 5G",
+   "series": "redmi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI 17 5G",
+   "series": "redmi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI 15R 5G",
+   "series": "redmi",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "Xiaomi Pad 6S Pro 12.4",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Pad 2",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Pad 2 SE 4G",
+   "series": "pad",
+   "upgrade": "2026-12"
+  },
+  {
+   "name": "REDMI Pad 2 SE",
+   "series": "pad",
+   "upgrade": "2026-12"
+  }
+ ],
+ "upgrade_note": "月份是「开启陆续推送」的时间，不是每台都在同一天收到。",
+ "sections": [
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "柔光玻璃",
+     "desc": "新的半透明材质，会按屏幕内容自动调整通透度，点按和拖拽时有跟随的光效。",
+     "support": "all",
+     "note": "Beta 期间只支持骁龙 8 至尊版及以上、天玑 9500 及以上、玄戒 O1 及以上的机型，其他机型会随正式版陆续适配。"
+    },
+    {
+     "name": "锁屏时钟自由摆放",
+     "desc": "锁屏时钟的位置可以自由调整。",
+     "support": "all"
+    },
+    {
+     "name": "通知堆叠",
+     "desc": "通知叠在一起收纳。",
+     "support": "all"
+    },
+    {
+     "name": "文件夹大小切换",
+     "desc": "桌面文件夹可以一键切换大小。",
+     "support": "all"
+    },
+    {
+     "name": "小组件堆叠",
+     "desc": "桌面小组件可以叠成一组。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅度",
+   "features": [
+    {
+     "name": "负载精算与内存预载",
+     "desc": "官方称连续用 9 小时后，打开 30 款 App 的总时间比澎湃 OS 3 少 17.5%。",
+     "support": "all"
+    },
+    {
+     "name": "相机启动加快",
+     "desc": "官方称相机冷启动从约 1044 毫秒缩短到约 809 毫秒。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "超级小爱 2.0",
+     "desc": "基于小米 MiMo 大模型，一句话完成相册精选、出行规划、全屋智能联动和车辆预调节。",
+     "support": "all",
+     "note": "部分 AI 功能只限支持的机型。"
+    },
+    {
+     "name": "专家模式",
+     "desc": "可以生成深度研究报告、PPT 和简单网页。",
+     "support": "all"
+    },
+    {
+     "name": "灵感球",
+     "desc": "新的 AI 交互入口。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "跨设备",
+   "features": [
+    {
+     "name": "电脑对话接力",
+     "desc": "和 Windows、macOS 电脑接力对话，还能隔空调取电脑里的文件。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "快科技：澎湃 OS 4 发布",
+   "url": "https://news.mydrivers.com/1/1144/1144630.htm"
+  },
+  {
+   "title": "快科技：澎湃 OS 4 正式版推送计划",
+   "url": "https://tech.ifeng.com/c/8wUmQy0waZj"
+  },
+  {
+   "title": "IT之家：澎湃 OS 4 推送计划（11 月更新）",
+   "url": "https://www.ithome.com/1/026/898.htm"
+  },
+  {
+   "title": "快科技：柔光玻璃适配机型",
+   "url": "https://tech.ifeng.com/c/8vbNn0MrZ4z"
+  }
+ ],
+ "series": [
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi 数字系列"
+  },
+  {
+   "id": "xiaomi-t",
+   "name": "Xiaomi T 系列"
+  },
+  {
+   "id": "fold",
+   "name": "MIX 折叠屏 / MIX"
+  },
+  {
+   "id": "civi",
+   "name": "Civi 系列"
+  },
+  {
+   "id": "redmi-k",
+   "name": "REDMI K / Turbo 系列"
+  },
+  {
+   "id": "redmi-note",
+   "name": "REDMI Note 系列"
+  },
+  {
+   "id": "redmi",
+   "name": "REDMI 数字系列"
+  },
+  {
+   "id": "poco",
+   "name": "POCO"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

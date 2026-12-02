@@ -1,0 +1,141 @@
+{
+ "title": "OriginOS 6（国际版）",
+ "android": 16,
+ "released": "2025 年 10 月",
+ "summary": "vivo 国际版第一次改用 OriginOS，取代原本的 Funtouch OS。随 vivo X300 系列推出，Funtouch OS 15 机型陆续升级。",
+ "status_note": "国际版的升级名单各地区不同，这里只列出已确认的机型。功能和国行版大致相同，差异已标出。",
+ "models": [
+  {
+   "name": "vivo X300 Pro",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X300",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X200 Pro",
+   "series": "x",
+   "upgrade": "2025 年底起"
+  },
+  {
+   "name": "iQOO 13",
+   "series": "iqoo",
+   "upgrade": "2025 年底起"
+  }
+ ],
+ "upgrade_note": "X200 Pro、iQOO 13 是最早开放国际版预览计划的机型；其他机型请看当地 vivo 公告。",
+ "sections": [
+  {
+   "title": "和国行版的差异",
+   "features": [
+    {
+     "name": "私密空间",
+     "desc": "独立的隐私空间，可以把敏感资料和 App 分开放。",
+     "support": "all",
+     "note": "国际版新增，Funtouch OS 和国行 OriginOS 5 都没有。"
+    },
+    {
+     "name": "实况照片 AI 消除",
+     "desc": "国行版有，国际版没有。",
+     "support": [],
+     "note": "国际版不支持。"
+    },
+    {
+     "name": "摇一摇跨品牌传图",
+     "desc": "国行版有，国际版没有。",
+     "support": [],
+     "note": "国际版不支持。"
+    }
+   ]
+  },
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "Origin 设计",
+     "desc": "全新的界面风格，透明和模糊是主要元素，搭配新字体 vivo Sans（支持 40 多种语言）。",
+     "support": "all"
+    },
+    {
+     "name": "锁屏翻转卡片",
+     "desc": "锁屏上可以翻转查看的信息卡片。",
+     "support": "all"
+    },
+    {
+     "name": "新控制中心",
+     "desc": "重新设计的控制中心样式。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅度",
+   "features": [
+    {
+     "name": "流畅引擎",
+     "desc": "加快 App 冷启动和数据读取，提高帧率稳定性。官方承诺旗舰机型 5 年流畅如新。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "GSMArena：OriginOS 6 goes global",
+   "url": "https://m.gsmarena.com/vivo_originos_6_goes_global_whats_new-news-69918.php"
+  },
+  {
+   "title": "Android Authority：global OriginOS 6",
+   "url": "https://www.androidauthority.com/p-3603373"
+  },
+  {
+   "title": "PhoneArena：Funtouch OS replaced",
+   "url": "https://www.phonearena.com/news/global-vivo-users-your-software-experience-is-about-to-change_id174347"
+  }
+ ],
+ "series": [
+  {
+   "id": "x",
+   "name": "X 系列（数字旗舰）"
+  },
+  {
+   "id": "xfold",
+   "name": "X Fold 折叠屏"
+  },
+  {
+   "id": "xflip",
+   "name": "X Flip / X Note 等"
+  },
+  {
+   "id": "s",
+   "name": "S 系列"
+  },
+  {
+   "id": "y",
+   "name": "Y 系列"
+  },
+  {
+   "id": "v",
+   "name": "V 系列（国际版）"
+  },
+  {
+   "id": "iqoo",
+   "name": "iQOO 数字系列"
+  },
+  {
+   "id": "iqoo-neo",
+   "name": "iQOO Neo 系列"
+  },
+  {
+   "id": "iqoo-z",
+   "name": "iQOO Z 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板（vivo Pad / iQOO Pad）"
+  }
+ ]
+}

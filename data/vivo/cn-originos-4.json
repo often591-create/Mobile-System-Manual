@@ -1,0 +1,500 @@
+{
+ "title": "OriginOS 4（国行版）",
+ "android": 14,
+ "released": "2023 年 11 月",
+ "summary": "2023 年 11 月 1 日发布，随 vivo X100 系列与 iQOO 12 系列预装，存量机型 2023 年 12 月底起分七批公测。",
+ "status_note": "本页功能列表整理自官方发布信息，功能名称为翻译整理，以手机上实际显示为准。设置路径会在实测后补上。",
+ "models": [
+  {
+   "name": "vivo X100 Pro",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X100",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "iQOO 12 Pro",
+   "series": "iqoo",
+   "upgrade": "预装"
+  },
+  {
+   "name": "iQOO 12",
+   "series": "iqoo",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X Fold2",
+   "series": "xfold",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "vivo X Flip",
+   "series": "xflip",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "vivo X90 Pro+",
+   "series": "x",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "vivo X90 Pro",
+   "series": "x",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "vivo X90",
+   "series": "x",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "vivo X90s",
+   "series": "x",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "iQOO 11 Pro",
+   "series": "iqoo",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "iQOO 11S",
+   "series": "iqoo",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "iQOO 11",
+   "series": "iqoo",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "vivo X Fold+",
+   "series": "xfold",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "vivo X Fold",
+   "series": "xfold",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "vivo X Note",
+   "series": "xflip",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "iQOO 10 Pro",
+   "series": "iqoo",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "iQOO 10",
+   "series": "iqoo",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "iQOO Neo8 Pro",
+   "series": "iqoo-neo",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "iQOO Neo8",
+   "series": "iqoo-neo",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "vivo X80 Pro",
+   "series": "x",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo X80 Pro 天玑 9000 版",
+   "series": "x",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo X80",
+   "series": "x",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo S17 Pro",
+   "series": "s",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo S17",
+   "series": "s",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo S17e",
+   "series": "s",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo S17t",
+   "series": "s",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "iQOO 9 Pro",
+   "series": "iqoo",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "iQOO 9",
+   "series": "iqoo",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "iQOO Neo7 竞速版",
+   "series": "iqoo-neo",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "iQOO Neo7",
+   "series": "iqoo-neo",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "iQOO Neo7 SE",
+   "series": "iqoo-neo",
+   "upgrade": "2024-02"
+  },
+  {
+   "name": "vivo X70 Pro+",
+   "series": "x",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo X70 Pro",
+   "series": "x",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo X70t",
+   "series": "x",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo X70",
+   "series": "x",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo S16 Pro",
+   "series": "s",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo S16",
+   "series": "s",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo S16se",
+   "series": "s",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "iQOO 8 Pro",
+   "series": "iqoo",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "iQOO 8",
+   "series": "iqoo",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "iQOO Neo6",
+   "series": "iqoo-neo",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "iQOO Neo6 SE",
+   "series": "iqoo-neo",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "iQOO Z8",
+   "series": "iqoo-z",
+   "upgrade": "2024-03"
+  },
+  {
+   "name": "vivo X60 Pro+",
+   "series": "x",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo X60t Pro+",
+   "series": "x",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo X60 Pro",
+   "series": "x",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo X60t",
+   "series": "x",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo X60 曲屏版",
+   "series": "x",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo X60",
+   "series": "x",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo S15 Pro",
+   "series": "s",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo S15",
+   "series": "s",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo S15e",
+   "series": "s",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo Pad2",
+   "series": "pad",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo Pad Air",
+   "series": "pad",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo Pad",
+   "series": "pad",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "iQOO 7",
+   "series": "iqoo",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "iQOO Z7",
+   "series": "iqoo-z",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "iQOO Pad",
+   "series": "pad",
+   "upgrade": "2024-04"
+  },
+  {
+   "name": "vivo S12 Pro",
+   "series": "s",
+   "upgrade": "2024-05"
+  },
+  {
+   "name": "vivo S12",
+   "series": "s",
+   "upgrade": "2024-05"
+  },
+  {
+   "name": "iQOO Z6",
+   "series": "iqoo-z",
+   "upgrade": "2024-05"
+  },
+  {
+   "name": "vivo Y100",
+   "series": "y",
+   "upgrade": "2024-06"
+  },
+  {
+   "name": "vivo Y78+",
+   "series": "y",
+   "upgrade": "2024-06"
+  }
+ ],
+ "upgrade_note": "月份为官方公测计划的开启时间（每批在该月月底开启）。",
+ "sections": [
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "重新设计的图标",
+     "desc": "系统内超过 2000 个图标重新设计。",
+     "support": "all"
+    },
+    {
+     "name": "vivo Sans 字体",
+     "desc": "和方正字库合作的新字体，不同字号都保持清晰。",
+     "support": "all"
+    },
+    {
+     "name": "人因动效与实时模糊",
+     "desc": "动画曲线更自然，界面支持实时模糊效果。",
+     "support": "all"
+    },
+    {
+     "name": "情境壁纸",
+     "desc": "新的动态壁纸，会随滑动展开画面。",
+     "support": "all"
+    },
+    {
+     "name": "熄屏与锁屏自定义",
+     "desc": "熄屏样式、锁屏字体、颜色和布局都可以自己选。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "蓝心小 V",
+     "desc": "vivo 第一款全局 AI 助理，支持语音、文字和拖拽，可以 AI 写文案、生成图片、聊天。",
+     "support": "all",
+     "note": "不是所有升级到 OriginOS 4 的机型都支持，较旧的机型可能没有。"
+    },
+    {
+     "name": "蓝心千询",
+     "desc": "AI 对话机器人。",
+     "support": "all"
+    },
+    {
+     "name": "超能语义搜索",
+     "desc": "用自然的句子搜索手机里的内容。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "流畅度与续航",
+   "features": [
+    {
+     "name": "虚拟显卡",
+     "desc": "官方称 App 响应速度提升 36%，帧率稳定性提升 70%。",
+     "support": "all"
+    },
+    {
+     "name": "系统轻量化",
+     "desc": "官方称后台进程减少 20%，待机时间增加 15%。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "出行与车载",
+   "features": [
+    {
+     "name": "离库导航优化",
+     "desc": "开出停车场闸机后马上刷新定位和路线。",
+     "support": "all",
+     "note": "只在已接入的城市和停车场生效。"
+    },
+    {
+     "name": "全链路停车助手",
+     "desc": "接近目的地时找停车场、拍照记车位、离场一键缴费。",
+     "support": "all"
+    },
+    {
+     "name": "vivo 智能车载 4.0",
+     "desc": "不用唤醒词也能语音控制导航、音乐和电话。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "生活与无障碍",
+   "features": [
+    {
+     "name": "vivo 办公套件",
+     "desc": "手机和电脑之间协同办公。",
+     "support": "all"
+    },
+    {
+     "name": "家庭健康管家",
+     "desc": "在一个组件里看家人智能设备的健康数据。",
+     "support": "all"
+    },
+    {
+     "name": "vivo 看见",
+     "desc": "帮视障用户辨识画面内容。",
+     "support": "all"
+    },
+    {
+     "name": "vivo 读谱",
+     "desc": "辨识乐谱。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：OriginOS 4 发布",
+   "url": "https://www.ithome.com/0/729/168.htm"
+  },
+  {
+   "title": "IT之家：OriginOS 4 公测适配计划",
+   "url": "https://www.ithome.com/0/729/501.htm"
+  },
+  {
+   "title": "GSMArena：Origin OS 4",
+   "url": "https://www.gsmarena.com/vivo_bring_origin_os_4_with_improved_power_management_and_memory_efficiency-news-60438.php"
+  }
+ ],
+ "series": [
+  {
+   "id": "x",
+   "name": "X 系列（数字旗舰）"
+  },
+  {
+   "id": "xfold",
+   "name": "X Fold 折叠屏"
+  },
+  {
+   "id": "xflip",
+   "name": "X Flip / X Note 等"
+  },
+  {
+   "id": "s",
+   "name": "S 系列"
+  },
+  {
+   "id": "y",
+   "name": "Y 系列"
+  },
+  {
+   "id": "v",
+   "name": "V 系列（国际版）"
+  },
+  {
+   "id": "iqoo",
+   "name": "iQOO 数字系列"
+  },
+  {
+   "id": "iqoo-neo",
+   "name": "iQOO Neo 系列"
+  },
+  {
+   "id": "iqoo-z",
+   "name": "iQOO Z 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板（vivo Pad / iQOO Pad）"
+  }
+ ]
+}

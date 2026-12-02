@@ -1,0 +1,284 @@
+{
+ "title": "澎湃 OS 1（国行版）",
+ "android": 14,
+ "released": "2023 年 10 月",
+ "summary": "2023 年 10 月 26 日随 Xiaomi 14 系列发布，取代 MIUI。存量机型 2023 年 12 月起陆续推送。",
+ "status_note": "本页功能列表整理自官方发布信息，功能名称以手机上实际显示为准。设置路径会在实测后补上。部分较旧的机型升级到的澎湃 OS 1 是基于 Android 13。",
+ "models": [
+  {
+   "name": "Xiaomi 14 Pro",
+   "series": "xiaomi",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi 14",
+   "series": "xiaomi",
+   "upgrade": "预装"
+  },
+  {
+   "name": "REDMI K70 Pro",
+   "series": "redmi-k",
+   "upgrade": "预装"
+  },
+  {
+   "name": "REDMI K70",
+   "series": "redmi-k",
+   "upgrade": "预装"
+  },
+  {
+   "name": "REDMI K70E",
+   "series": "redmi-k",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi 13 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "REDMI K60 至尊版",
+   "series": "redmi-k",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "Xiaomi 13 Pro",
+   "series": "xiaomi",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "Xiaomi 13",
+   "series": "xiaomi",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "REDMI K60 Pro",
+   "series": "redmi-k",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "REDMI K60",
+   "series": "redmi-k",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "Xiaomi Pad 6 Max 14",
+   "series": "pad",
+   "upgrade": "2023-12"
+  },
+  {
+   "name": "Xiaomi MIX Fold 3",
+   "series": "fold",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Xiaomi MIX Fold 2",
+   "series": "fold",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Xiaomi Pad 6 Pro",
+   "series": "pad",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Xiaomi Pad 6",
+   "series": "pad",
+   "upgrade": "2024-01"
+  },
+  {
+   "name": "Xiaomi MIX Fold",
+   "series": "fold",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi MIX 4",
+   "series": "fold",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12S Ultra",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12S Pro",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12S",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12 Pro 天玑版",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12 Pro",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 12X",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 11 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 11 Pro",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 11",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 11 青春活力版",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 10S",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 10 至尊纪念版",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 10 Pro",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi 10",
+   "series": "xiaomi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi Civi 3",
+   "series": "civi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi Civi 2",
+   "series": "civi",
+   "upgrade": "2024 上半年"
+  },
+  {
+   "name": "Xiaomi Civi",
+   "series": "civi",
+   "upgrade": "2024 上半年"
+  }
+ ],
+ "upgrade_note": "第二批（2024 上半年）还包括 REDMI K50、K40、Note 13 等系列，这里还没逐一列出。",
+ "sections": [
+  {
+   "title": "系统底层",
+   "features": [
+    {
+     "name": "底层重构",
+     "desc": "融合 Android 和小米自研 Vela 系统，手机固件只有 8.75 GB。",
+     "support": "all"
+    },
+    {
+     "name": "关键任务识别",
+     "desc": "按任务的重要程度分配资源，性能更强、耗电更低。",
+     "support": "all"
+    },
+    {
+     "name": "超低功耗渲染",
+     "desc": "延长续航，动画也更流畅。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "互联",
+   "features": [
+    {
+     "name": "人车家全生态",
+     "desc": "手机、汽车、智能家居用同一套系统互联，控制中心可以直接管理这些设备。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "外观",
+   "features": [
+    {
+     "name": "锁屏与桌面",
+     "desc": "锁屏可以加小组件；桌面、控制中心、天气、日历、相机都重新设计。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：澎湃 OS 发版节奏公告",
+   "url": "https://www.ithome.com/0/741/018.htm"
+  },
+  {
+   "title": "IT之家：小米 13 Ultra 澎湃 OS 更新内容",
+   "url": "https://www.ithome.com/0/739/351.htm"
+  },
+  {
+   "title": "澎湃新闻：小米澎湃 OS 发布",
+   "url": "https://www.thepaper.cn/newsDetail_forward_25076345"
+  }
+ ],
+ "series": [
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi 数字系列"
+  },
+  {
+   "id": "xiaomi-t",
+   "name": "Xiaomi T 系列"
+  },
+  {
+   "id": "fold",
+   "name": "MIX 折叠屏 / MIX"
+  },
+  {
+   "id": "civi",
+   "name": "Civi 系列"
+  },
+  {
+   "id": "redmi-k",
+   "name": "REDMI K / Turbo 系列"
+  },
+  {
+   "id": "redmi-note",
+   "name": "REDMI Note 系列"
+  },
+  {
+   "id": "redmi",
+   "name": "REDMI 数字系列"
+  },
+  {
+   "id": "poco",
+   "name": "POCO"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

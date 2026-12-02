@@ -1,0 +1,358 @@
+{
+ "title": "OriginOS 7（国行版）",
+ "android": 17,
+ "released": "2026 年 9 月",
+ "summary": "2026 年 9 月 16 日发布，随 vivo X500 系列预装，存量机型 10 月 9 日起分批升级。",
+ "status_note": "本页功能列表整理自官方发布信息，功能名称为翻译整理，以手机上实际显示为准。设置路径会在实测后补上。",
+ "models": [
+  {
+   "name": "vivo X500 Pro Max",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X500 Pro",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X500",
+   "series": "x",
+   "upgrade": "预装"
+  },
+  {
+   "name": "vivo X Fold6",
+   "series": "xfold",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X Fold5",
+   "series": "xfold",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300 Ultra 卫星通信版",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300 Ultra",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300 Pro 卫星通信版",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300 Pro",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300s",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X300E",
+   "series": "x",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo Pad6 Pro",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "iQOO 15 Ultra",
+   "series": "iqoo",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "iQOO 15",
+   "series": "iqoo",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "iQOO 15T",
+   "series": "iqoo",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "iQOO Neo11 至尊版",
+   "series": "iqoo-neo",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "iQOO Neo11",
+   "series": "iqoo-neo",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "iQOO Pad6 Pro",
+   "series": "pad",
+   "upgrade": "2026-10"
+  },
+  {
+   "name": "vivo X Fold3 Pro",
+   "series": "xfold",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo X Fold3",
+   "series": "xfold",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo X200 Ultra",
+   "series": "x",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo X200 Pro（含卫星通信版）",
+   "series": "x",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo X200 Pro mini",
+   "series": "x",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo X200s",
+   "series": "x",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo X200",
+   "series": "x",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo S60",
+   "series": "s",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo S60 元气版",
+   "series": "s",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "vivo Pad5 Pro",
+   "series": "pad",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "iQOO 13",
+   "series": "iqoo",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "iQOO Neo10 Pro+",
+   "series": "iqoo-neo",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "iQOO Neo10 Pro",
+   "series": "iqoo-neo",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "iQOO Neo10",
+   "series": "iqoo-neo",
+   "upgrade": "2026-10 第二批公测"
+  },
+  {
+   "name": "iQOO Pad5 Pro",
+   "series": "pad",
+   "upgrade": "2026-10 第二批公测"
+  }
+ ],
+ "upgrade_note": "第一批为 10 月 9 日开始的正式升级；第二批为 10 月 29 日开始的公测招募，需要在「设置 → 系统管理与升级 → 系统升级 → 右上角 → 升级尝鲜」报名。其他机型等官方后续公告。",
+ "sections": [
+  {
+   "title": "外观与操作",
+   "features": [
+    {
+     "name": "动态透彩材质",
+     "desc": "全局光影材质有「真实」「自然」「柔和」三档质感可以切换。",
+     "support": "all",
+     "note": "高端 X 系列才有完整的模糊质感，中低端机型效果可能较少。"
+    },
+    {
+     "name": "动态光影交互",
+     "desc": "按下按钮时光效像水波一样扩散，滑动时光影跟着手指变化。",
+     "support": "all"
+    },
+    {
+     "name": "原子动效 7.0（液态动效）",
+     "desc": "点击、长按、滑动、拖拽都加入液态动效，覆盖 200 多个场景。",
+     "support": "all"
+    },
+    {
+     "name": "首帧可打断",
+     "desc": "滑动过程中可以随时打断并切换到别的操作。",
+     "support": "all"
+    },
+    {
+     "name": "贴纸库",
+     "desc": "锁屏、熄屏和桌面可以贴贴纸；选一张照片，系统会自动抠出主体做成贴纸。",
+     "support": "all"
+    },
+    {
+     "name": "新锁屏时钟",
+     "desc": "锁屏时钟可以调整粗细和高度。",
+     "support": "all"
+    },
+    {
+     "name": "互动锁屏主题",
+     "desc": "锁屏主题会随触摸或倾斜手机产生动画效果。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "AI 功能",
+   "features": [
+    {
+     "name": "蓝心小 V Pro",
+     "desc": "说一句话，小 V 会自己拆解任务、整理资料、跨 App 一步步执行，可以调用 6000 多项系统能力。",
+     "support": "all"
+    },
+    {
+     "name": "小 V 光效",
+     "desc": "唤醒、聆听、处理中、完成时，屏幕边缘会显示不同的光效。",
+     "support": "all"
+    },
+    {
+     "name": "定制攻略",
+     "desc": "把收藏的攻略、打卡照片、笔记和行程整合成一份旅行路书。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "多任务与效率",
+   "features": [
+    {
+     "name": "原子工作台（直板机）",
+     "desc": "直板手机也能在同一个屏幕上同时开多个 App。",
+     "support": "all",
+     "note": "国际版资料称最多同时运行 5 个 App。"
+    }
+   ]
+  },
+  {
+   "title": "流畅度与续航",
+   "features": [
+    {
+     "name": "蓝河流畅引擎升级",
+     "desc": "官方称可以保持 6 年流畅。",
+     "support": "all"
+    },
+    {
+     "name": "AI 蓝海续航",
+     "desc": "把 AI 加入续航管理，按使用情况调度耗电。",
+     "support": "all"
+    }
+   ]
+  },
+  {
+   "title": "苹果设备互联",
+   "features": [
+    {
+     "name": "Apple Watch 配对",
+     "desc": "通知和运动数据同步到 vivo 健康。",
+     "support": "all"
+    },
+    {
+     "name": "AirPods 状态",
+     "desc": "AirPods 的电量等状态显示在原子岛。",
+     "support": "all"
+    },
+    {
+     "name": "iCloud 文件",
+     "desc": "在 vivo 文件管理里浏览 iCloud 文件。",
+     "support": "all"
+    },
+    {
+     "name": "办公套件接续",
+     "desc": "可以把画面接续到 Mac、iPad 和 Windows 电脑。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT之家：OriginOS 7 发布",
+   "url": "https://ithome.com/1/002/974.htm"
+  },
+  {
+   "title": "IT之家：OriginOS 7 首批升级机型",
+   "url": "https://ithome.com/1/010/819.htm"
+  },
+  {
+   "title": "IT之家：OriginOS 7 第二批公测招募",
+   "url": "https://ithome.com/1/019/321.htm"
+  },
+  {
+   "title": "快科技：OriginOS 7 正式发布",
+   "url": "https://news.mydrivers.com/1/1151/1151541.htm"
+  },
+  {
+   "title": "91mobiles：OriginOS 7 global features",
+   "url": "https://www.91mobiles.com/hub/originos-7-unveiled-globally-vivo-iqoo-smartphones/"
+  }
+ ],
+ "series": [
+  {
+   "id": "x",
+   "name": "X 系列（数字旗舰）"
+  },
+  {
+   "id": "xfold",
+   "name": "X Fold 折叠屏"
+  },
+  {
+   "id": "xflip",
+   "name": "X Flip / X Note 等"
+  },
+  {
+   "id": "s",
+   "name": "S 系列"
+  },
+  {
+   "id": "y",
+   "name": "Y 系列"
+  },
+  {
+   "id": "v",
+   "name": "V 系列（国际版）"
+  },
+  {
+   "id": "iqoo",
+   "name": "iQOO 数字系列"
+  },
+  {
+   "id": "iqoo-neo",
+   "name": "iQOO Neo 系列"
+  },
+  {
+   "id": "iqoo-z",
+   "name": "iQOO Z 系列"
+  },
+  {
+   "id": "pad",
+   "name": "平板（vivo Pad / iQOO Pad）"
+  }
+ ]
+}

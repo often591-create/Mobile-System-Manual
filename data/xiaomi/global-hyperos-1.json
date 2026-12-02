@@ -1,0 +1,135 @@
+{
+ "title": "HyperOS 1（国际版）",
+ "android": 14,
+ "released": "2024 年第一季",
+ "summary": "国际版 2024 年第一季开始升级，取代 MIUI。Xiaomi 14 系列出厂预装。",
+ "status_note": "这里只列出第一波国际版机型。功能和国行版大致相同，但部分国内服务没有。",
+ "models": [
+  {
+   "name": "Xiaomi 14",
+   "series": "xiaomi",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi 14 Ultra",
+   "series": "xiaomi",
+   "upgrade": "预装"
+  },
+  {
+   "name": "Xiaomi 13",
+   "series": "xiaomi",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "Xiaomi 13 Pro",
+   "series": "xiaomi",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "Xiaomi 13 Ultra",
+   "series": "xiaomi",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "Xiaomi 13T",
+   "series": "xiaomi-t",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "Xiaomi 13T Pro",
+   "series": "xiaomi-t",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "Xiaomi Pad 6",
+   "series": "pad",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "REDMI Note 12",
+   "series": "redmi-note",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "REDMI Note 12S",
+   "series": "redmi-note",
+   "upgrade": "2024 第一季"
+  },
+  {
+   "name": "POCO F5",
+   "series": "poco",
+   "upgrade": "2024 第一季"
+  }
+ ],
+ "upgrade_note": "之后的批次（Xiaomi 12/12T、REDMI Note 13 等）各地区时间不同。",
+ "sections": [
+  {
+   "title": "主要特色",
+   "features": [
+    {
+     "name": "底层重构",
+     "desc": "融合 Android 和小米自研 Vela 系统。",
+     "support": "all"
+    },
+    {
+     "name": "跨设备智能连接",
+     "desc": "手机、穿戴、智能家居之间互联。",
+     "support": "all"
+    },
+    {
+     "name": "新锁屏与桌面",
+     "desc": "锁屏可以加小组件，界面重新设计。",
+     "support": "all"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "手机王：首波国际版可升级 HyperOS 装置",
+   "url": "https://www.sogi.com.tw/articles/xiaomi_hyperos/6260918"
+  },
+  {
+   "title": "手机王：台湾 HyperOS 更新名单",
+   "url": "https://www.sogi.com.tw/articles/xiaomi_hyperos/6261530"
+  }
+ ],
+ "series": [
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi 数字系列"
+  },
+  {
+   "id": "xiaomi-t",
+   "name": "Xiaomi T 系列"
+  },
+  {
+   "id": "fold",
+   "name": "MIX 折叠屏 / MIX"
+  },
+  {
+   "id": "civi",
+   "name": "Civi 系列"
+  },
+  {
+   "id": "redmi-k",
+   "name": "REDMI K / Turbo 系列"
+  },
+  {
+   "id": "redmi-note",
+   "name": "REDMI Note 系列"
+  },
+  {
+   "id": "redmi",
+   "name": "REDMI 数字系列"
+  },
+  {
+   "id": "poco",
+   "name": "POCO"
+  },
+  {
+   "id": "pad",
+   "name": "平板"
+  }
+ ]
+}

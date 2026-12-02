@@ -10,16 +10,60 @@
           "id": "cn",
           "name": "国行版",
           "versions": [
-            { "id": "originos-6", "name": "OriginOS 6", "android": 16, "year": 2025, "status": "ready", "file": "data/vivo/cn-originos-6.json" },
-            { "id": "originos-5", "name": "OriginOS 5", "android": 15, "year": 2024, "status": "planned" },
-            { "id": "originos-4", "name": "OriginOS 4", "android": 14, "year": 2023, "status": "planned" }
+            {
+              "id": "originos-7",
+              "name": "OriginOS 7",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/vivo/cn-originos-7.json"
+            },
+            {
+              "id": "originos-6",
+              "name": "OriginOS 6",
+              "android": 16,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/vivo/cn-originos-6.json"
+            },
+            {
+              "id": "originos-5",
+              "name": "OriginOS 5",
+              "android": 15,
+              "year": 2024,
+              "status": "ready",
+              "file": "data/vivo/cn-originos-5.json"
+            },
+            {
+              "id": "originos-4",
+              "name": "OriginOS 4",
+              "android": 14,
+              "year": 2023,
+              "status": "ready",
+              "file": "data/vivo/cn-originos-4.json"
+            }
           ]
         },
         {
           "id": "global",
           "name": "国际版",
           "versions": [
-            { "id": "originos-6", "name": "OriginOS 6", "android": 16, "year": 2025, "status": "planned" }
+            {
+              "id": "originos-7",
+              "name": "OriginOS 7",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/vivo/global-originos-7.json"
+            },
+            {
+              "id": "originos-6",
+              "name": "OriginOS 6",
+              "android": 16,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/vivo/global-originos-6.json"
+            }
           ]
         }
       ]
@@ -28,10 +72,82 @@
       "id": "xiaomi",
       "name": "小米 / Redmi / POCO",
       "system": "HyperOS",
-      "note": "2023 年 HyperOS 1.0 起取代 MIUI",
+      "note": "2023 年澎湃 OS（HyperOS）1.0 起取代 MIUI",
       "regions": [
-        { "id": "cn", "name": "国行版", "versions": [] },
-        { "id": "global", "name": "国际版", "versions": [] }
+        {
+          "id": "cn",
+          "name": "国行版",
+          "versions": [
+            {
+              "id": "hyperos-4",
+              "name": "澎湃 OS 4",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/xiaomi/cn-hyperos-4.json"
+            },
+            {
+              "id": "hyperos-3",
+              "name": "澎湃 OS 3",
+              "android": 16,
+              "year": 2025,
+              "status": "ready",
+              "file": "data/xiaomi/cn-hyperos-3.json"
+            },
+            {
+              "id": "hyperos-2",
+              "name": "澎湃 OS 2",
+              "android": 15,
+              "year": 2024,
+              "status": "ready",
+              "file": "data/xiaomi/cn-hyperos-2.json"
+            },
+            {
+              "id": "hyperos-1",
+              "name": "澎湃 OS 1",
+              "android": 14,
+              "year": 2023,
+              "status": "ready",
+              "file": "data/xiaomi/cn-hyperos-1.json"
+            }
+          ]
+        },
+        {
+          "id": "global",
+          "name": "国际版",
+          "versions": [
+            {
+              "id": "hyperos-4",
+              "name": "HyperOS 4",
+              "android": 17,
+              "year": 2026,
+              "status": "ready",
+              "file": "data/xiaomi/global-hyperos-4.json"
+            },
+            {
+              "id": "hyperos-3",
+              "name": "HyperOS 3",
+              "android": 16,
+              "year": 2025,
+              "status": "planned"
+            },
+            {
+              "id": "hyperos-2",
+              "name": "HyperOS 2",
+              "android": 15,
+              "year": 2024,
+              "status": "planned"
+            },
+            {
+              "id": "hyperos-1",
+              "name": "HyperOS 1",
+              "android": 14,
+              "year": 2024,
+              "status": "ready",
+              "file": "data/xiaomi/global-hyperos-1.json"
+            }
+          ]
+        }
       ]
     },
     {
@@ -40,8 +156,16 @@
       "system": "ColorOS · OxygenOS · realme UI",
       "note": "三个品牌系统底层相同，内容共用，差异另外标注",
       "regions": [
-        { "id": "cn", "name": "国行版", "versions": [] },
-        { "id": "global", "name": "国际版", "versions": [] }
+        {
+          "id": "cn",
+          "name": "国行版",
+          "versions": []
+        },
+        {
+          "id": "global",
+          "name": "国际版",
+          "versions": []
+        }
       ]
     },
     {
@@ -50,7 +174,11 @@
       "system": "One UI",
       "note": "2018 年起使用 One UI",
       "regions": [
-        { "id": "all", "name": "全部地区", "versions": [] }
+        {
+          "id": "all",
+          "name": "全部地区",
+          "versions": []
+        }
       ]
     },
     {
@@ -59,8 +187,16 @@
       "system": "MagicOS",
       "note": "2022 年 MagicOS 7.0 起取代 Magic UI",
       "regions": [
-        { "id": "cn", "name": "国行版", "versions": [] },
-        { "id": "global", "name": "国际版", "versions": [] }
+        {
+          "id": "cn",
+          "name": "国行版",
+          "versions": []
+        },
+        {
+          "id": "global",
+          "name": "国际版",
+          "versions": []
+        }
       ]
     }
   ]

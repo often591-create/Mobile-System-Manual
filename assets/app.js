@@ -132,7 +132,7 @@
       store(key, sel.value || null);
       const m = d.models.find(x => x.name === sel.value);
       document.getElementById("modelInfo").textContent = m
-        ? `${m.name}：${m.upgrade === "预装" ? "出厂预装此版本" : "计划于 " + m.upgrade.replace("-", " 年 ") + " 月升级"}`
+        ? `${m.name}：${m.upgrade === "预装" ? "出厂预装此版本" : "计划于 " + when(m.upgrade) + "升级"}`
         : "选好机型后，不支持的功能会变灰。";
       document.getElementById("sections").innerHTML = d.sections.map(sec =>
         `<h2>${esc(sec.title)}</h2>` + sec.features.map(f => featureCard(f, m)).join("")
@@ -140,6 +140,13 @@
     };
     sel.addEventListener("change", render);
     render();
+  }
+
+  // "2025-11" → "2025 年 11 月"；"2026-10 第二批公测" → "2026 年 10 月（第二批公测）"；其他原样显示
+  function when(s) {
+    const m = /^(\d{4})-(\d{2})\s*(.*)$/.exec(s || "");
+    if (!m) return s === "预装" ? "出厂预装" : s;
+    return `${m[1]} 年 ${parseInt(m[2], 10)} 月${m[3] ? `（${m[3]}）` : ""}`;
   }
 
   function supported(f, m) {
@@ -164,7 +171,7 @@
       if (!by[m.upgrade]) { by[m.upgrade] = []; order.push(m.upgrade); }
       by[m.upgrade].push(m.name);
     });
-    return order.map(k => `<details><summary>${k === "预装" ? "出厂预装" : k.replace("-", " 年 ") + " 月"}（${by[k].length} 款）</summary>
+    return order.map(k => `<details><summary>${esc(when(k))}（${by[k].length} 款）</summary>
       <ul>${by[k].map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>`).join("");
   }
 
