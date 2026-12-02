@@ -8,8 +8,8 @@
 
 | 品牌 | 系统 | 进度 |
 |---|---|---|
-| vivo / iQOO | OriginOS | 国行 OriginOS 6 ✅，其他制作中 |
-| 小米 / Redmi / POCO | HyperOS | 制作中 |
+| vivo / iQOO | OriginOS | 国行 4、5、6、7 ✅；国际版 6、7 ✅ |
+| 小米 / Redmi / POCO | HyperOS（澎湃 OS） | 国行 1、2、3、4 ✅；国际版 1、4 ✅，2、3 制作中 |
 | OPPO / 一加 / realme | ColorOS · OxygenOS · realme UI | 制作中 |
 | 三星 | One UI | 制作中 |
 | 荣耀 | MagicOS | 制作中 |
