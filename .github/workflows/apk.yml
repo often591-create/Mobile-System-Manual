@@ -1,0 +1,54 @@
+name: 编译 APK
+
+# 网页内容或 App 程序有变动时，自动编译 APK 并发布到 Releases
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "assets/**"
+      - "data/**"
+      - "android/**"
+      - ".github/workflows/apk.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+
+      - name: 编译
+        working-directory: android
+        run: gradle assembleRelease --no-daemon
+
+      - name: 整理文件名
+        run: cp android/app/build/outputs/apk/release/app-release.apk MobileSystemManual.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MobileSystemManual-apk
+          path: MobileSystemManual.apk
+
+      - name: 发布到 Releases（固定为 latest）
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: 手机系统说明书（最新版）
+          body: |
+            第 ${{ github.run_number }} 次自动编译，内容与网页版同步。
+            下载 MobileSystemManual.apk 安装即可，新版可以直接覆盖安装。
+          files: MobileSystemManual.apk
+          make_latest: true

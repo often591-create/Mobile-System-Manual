@@ -1,2 +1,9 @@
 .DS_Store
 Thumbs.db
+
+# Android 编译产生的文件
+.gradle/
+build/
+local.properties
+.idea/
+*.iml

@@ -34,3 +34,9 @@ data/<品牌>/*.json  每个系统版本的内容（功能、机型、升级时�
 ### 设置路径
 
 功能的 `path` 字段填实测后的设置路径，例如 `"设置 → 显示与亮度 → 护眼模式"`。没填的会显示「待实测」。
+
+## APK 版
+
+`android/` 是 APK 版的程序，会把网页内容打包进 App，没网络也能看。
+每次推送到 `main`，GitHub Actions 会自动编译，并发布到 Releases 的 `latest`：
+https://github.com/often591-create/mobile-system-manual/releases/tag/latest
