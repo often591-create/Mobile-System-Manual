@@ -83,8 +83,10 @@
     if (!b || !b.dev) return notFound();
     if (!versionCache[b.dev]) versionCache[b.dev] = await getJSON(b.dev);
     if (!versionCache.common) versionCache.common = await getJSON("data/dev-common.json");
+    if (!versionCache.options) versionCache.options = await getJSON("data/dev-options.json");
     const d = versionCache[b.dev];
     const c = versionCache.common;
+    const o = versionCache.options;
     setCrumbs([{ text: b.name, href: `#/${bid}` }, { text: "开发者模式" }]);
     const items = list => list.map(i => `<div class="feat">
       <div class="n">${esc(i.name)}</div>
@@ -99,9 +101,45 @@
       ${d.enable_note ? `<div class="notice">${esc(d.enable_note)}</div>` : ""}
       ${secs(d.sections)}
       ${secs(c.sections)}
+      ${allOptions(o)}
       <h2>资料来源</h2>
       <ul class="src">${sources.map(s =>
         `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>`;
+
+    // 搜索：输入关键字时展开所有分类，只显示符合的选项
+    const box = document.getElementById("optSearch");
+    box.addEventListener("input", () => {
+      const q = box.value.trim().toLowerCase();
+      document.querySelectorAll("#allOpts details").forEach(det => {
+        let shown = 0;
+        det.querySelectorAll(".opt").forEach(el => {
+          const hit = !q || el.dataset.k.includes(q);
+          el.style.display = hit ? "" : "none";
+          if (hit) shown++;
+        });
+        det.style.display = shown ? "" : "none";
+        det.open = !!q;
+      });
+    });
+  }
+
+  function allOptions(o) {
+    const total = o.categories.reduce((n, c) => n + c.options.length, 0);
+    const legend = Object.entries(o.levels).map(([k, v]) =>
+      `<span class="lv lv-${k}">${esc(v)}</span>`).join(" ");
+    return `<h2>全部开发者选项（${total} 项）</h2>
+      <p class="sub">${esc(o.note)}</p>
+      <div class="legend">${legend}</div>
+      <input id="optSearch" class="search" type="search" placeholder="搜索选项，例如：动画、蓝牙、USB">
+      <div id="allOpts" class="models">${o.categories.map(cat => `<details>
+        <summary>${esc(cat.title)}（${cat.options.length} 项）</summary>
+        ${cat.options.map(x => `<div class="opt" data-k="${esc((x.name + " " + x.en + " " + x.desc).toLowerCase())}">
+          <div class="n">${esc(x.name)} <span class="lv lv-${x.level}">${esc(o.levels[x.level])}</span></div>
+          <div class="en">${esc(x.en)}</div>
+          <div class="d">${esc(x.desc)}</div>
+          ${x.tip ? `<div class="note">${esc(x.tip)}</div>` : ""}
+        </div>`).join("")}
+      </details>`).join("")}</div>`;
   }
 
   // 第三层：系统版本（系统名称 + 安卓版本一起显示）

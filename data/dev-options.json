@@ -1,0 +1,647 @@
+{
+ "note": "以下以原生安卓（Android 14～16）的开发者选项为准。各品牌可能改名、换位置或隐藏部分选项，也可能新增自己的选项（见上面「这个品牌特有的地方」）。",
+ "levels": {
+  "ok": "可以放心用",
+  "try": "可以试，记得改回",
+  "dev": "开发调试用",
+  "no": "不建议动"
+ },
+ "categories": [
+  {
+   "title": "基本",
+   "options": [
+    {
+     "name": "开发者选项总开关",
+     "en": "Use developer options",
+     "desc": "最上面的开关，关掉后大部分开发者选项都会停用。",
+     "level": "ok",
+     "tip": "用完关掉，可以避免银行 App 拒绝运行。"
+    },
+    {
+     "name": "内存",
+     "en": "Memory",
+     "desc": "查看过去 3～24 小时的平均内存使用量，以及每个 App 占用多少。",
+     "level": "ok"
+    },
+    {
+     "name": "错误报告",
+     "en": "Take bug report",
+     "desc": "收集手机目前的日志，方便回报问题给开发者或客服。",
+     "level": "ok",
+     "tip": "日志可能包含个人信息，只传给信任的对象。"
+    },
+    {
+     "name": "桌面备份密码",
+     "en": "Desktop backup password",
+     "desc": "设定用电脑 adb backup 备份时的密码。",
+     "level": "dev"
+    },
+    {
+     "name": "保持唤醒状态",
+     "en": "Stay awake",
+     "desc": "充电时屏幕不会自动关闭。",
+     "level": "try",
+     "tip": "OLED 屏长时间显示同一画面可能烧屏。"
+    },
+    {
+     "name": "启用蓝牙 HCI 信息收集日志",
+     "en": "Enable Bluetooth HCI snoop log",
+     "desc": "记录蓝牙封包，开发者分析蓝牙问题用。",
+     "level": "dev",
+     "tip": "会持续写入储存空间，不用时关掉。"
+    },
+    {
+     "name": "OEM 解锁",
+     "en": "OEM unlocking",
+     "desc": "允许解锁 Bootloader，刷机或 ROOT 前要打开。",
+     "level": "no",
+     "tip": "解锁会清空资料、降低安全性，部分品牌失去保修或支付功能。"
+    },
+    {
+     "name": "正在运行的服务",
+     "en": "Running services",
+     "desc": "查看目前在背景运行的服务和占用的内存，也能手动停止。",
+     "level": "ok",
+     "tip": "停止系统服务可能导致功能异常。"
+    },
+    {
+     "name": "颜色模式 / 图片颜色模式",
+     "en": "Picture color mode",
+     "desc": "使用 sRGB 色彩模式。",
+     "level": "dev"
+    },
+    {
+     "name": "WebView 实现",
+     "en": "WebView implementation",
+     "desc": "选择 App 内网页使用哪个 WebView 引擎。",
+     "level": "no"
+    },
+    {
+     "name": "自动系统更新",
+     "en": "Automatic system updates",
+     "desc": "重启时自动安装系统更新。部分品牌把这个功能放在系统更新设置里。",
+     "level": "ok"
+    },
+    {
+     "name": "演示模式",
+     "en": "Demo mode / System UI demo mode",
+     "desc": "让状态栏显示固定的时间和满格信号，截图或录教学用。",
+     "level": "try"
+    },
+    {
+     "name": "快捷设置开发者图块",
+     "en": "Quick settings developer tiles",
+     "desc": "把常用的开发者选项加到下拉控制中心。",
+     "level": "ok"
+    }
+   ]
+  },
+  {
+   "title": "调试",
+   "options": [
+    {
+     "name": "USB 调试",
+     "en": "USB debugging",
+     "desc": "用数据线连接电脑使用 adb 工具。第一次连接时会弹窗要你确认电脑。",
+     "level": "try",
+     "tip": "不用时关掉，不要在公共电脑上允许。"
+    },
+    {
+     "name": "撤销 USB 调试授权",
+     "en": "Revoke USB debugging authorizations",
+     "desc": "清除所有曾经允许过的电脑，之后要重新确认。",
+     "level": "ok"
+    },
+    {
+     "name": "停用 adb 授权超时功能",
+     "en": "Disable adb authorization timeout",
+     "desc": "让已授权的电脑永远有效，不会在 7 天后过期。",
+     "level": "no"
+    },
+    {
+     "name": "无线调试",
+     "en": "Wireless debugging",
+     "desc": "Android 11 起可以用 Wi-Fi 代替数据线连 adb，需要先配对。",
+     "level": "try",
+     "tip": "连上公共 Wi-Fi 时不要开。"
+    },
+    {
+     "name": "错误报告快捷方式",
+     "en": "Bug report shortcut",
+     "desc": "在电源键菜单加入「错误报告」按钮。",
+     "level": "dev"
+    },
+    {
+     "name": "启用详细供应商日志记录",
+     "en": "Enable verbose vendor logging",
+     "desc": "错误报告会包含更多厂商日志。",
+     "level": "dev",
+     "tip": "可能包含隐私信息并占用更多空间。"
+    },
+    {
+     "name": "选择模拟位置信息应用",
+     "en": "Select mock location app",
+     "desc": "选一个 App 来提供假的 GPS 位置。",
+     "level": "dev",
+     "tip": "部分 App 会检测虚拟定位并封号或拒绝服务。"
+    },
+    {
+     "name": "启用视图属性检查功能",
+     "en": "Enable view attribute inspection",
+     "desc": "让 Android Studio 的版面检查工具读到更多属性。",
+     "level": "dev"
+    },
+    {
+     "name": "选择调试应用",
+     "en": "Select debug app",
+     "desc": "指定要调试的 App。",
+     "level": "dev"
+    },
+    {
+     "name": "等待调试器",
+     "en": "Wait for debugger",
+     "desc": "被选的 App 会等调试器连上才开始运行。",
+     "level": "dev"
+    },
+    {
+     "name": "通过 USB 验证应用",
+     "en": "Verify apps over USB",
+     "desc": "用 adb 安装的 App 也会做安全检查。",
+     "level": "ok",
+     "tip": "建议保持开启。"
+    },
+    {
+     "name": "验证可调试应用的字节码",
+     "en": "Verify bytecode of debuggable apps",
+     "desc": "检查可调试 App 的程序码。",
+     "level": "dev"
+    },
+    {
+     "name": "日志记录器缓冲区大小",
+     "en": "Logger buffer sizes",
+     "desc": "设定日志可以保存多少，例如 256K、1M。",
+     "level": "dev"
+    },
+    {
+     "name": "在设备上持久保存日志",
+     "en": "Store logger data persistently on device",
+     "desc": "重启后仍保留日志。",
+     "level": "dev",
+     "tip": "会占用储存空间。"
+    },
+    {
+     "name": "功能标记",
+     "en": "Feature flags",
+     "desc": "开启系统中还在测试的功能。",
+     "level": "no"
+    },
+    {
+     "name": "启用 GPU 调试层",
+     "en": "Enable GPU debug layers",
+     "desc": "允许加载 Vulkan 验证层，图形开发用。",
+     "level": "dev"
+    },
+    {
+     "name": "图形驱动程序偏好设置",
+     "en": "Graphics driver preferences",
+     "desc": "让指定 App 使用不同的显卡驱动（例如测试版驱动）。",
+     "level": "no"
+    },
+    {
+     "name": "系统跟踪",
+     "en": "System tracing",
+     "desc": "录制系统运行记录，分析卡顿用。",
+     "level": "dev"
+    }
+   ]
+  },
+  {
+   "title": "网络",
+   "options": [
+    {
+     "name": "无线显示认证",
+     "en": "Wireless display certification",
+     "desc": "Wi-Fi Display（无线投屏）认证测试用。",
+     "level": "dev"
+    },
+    {
+     "name": "启用 WLAN 详细日志记录",
+     "en": "Enable Wi-Fi verbose logging",
+     "desc": "Wi-Fi 日志会更详细，选网络时会显示信号数值。",
+     "level": "dev"
+    },
+    {
+     "name": "WLAN 扫描调节",
+     "en": "Wi-Fi scan throttling",
+     "desc": "限制 App 扫描 Wi-Fi 的次数来省电。",
+     "level": "ok",
+     "tip": "建议保持开启。"
+    },
+    {
+     "name": "WLAN 非持久性 MAC 地址随机化",
+     "en": "Wi-Fi non-persistent MAC randomization",
+     "desc": "每次连接都换一个随机 MAC 地址，隐私更好。",
+     "level": "try",
+     "tip": "部分公司或学校网络会因此认不到你的设备。"
+    },
+    {
+     "name": "始终开启移动数据网络",
+     "en": "Mobile data always active",
+     "desc": "连着 Wi-Fi 时也保持流动数据待命，切换更快。",
+     "level": "try",
+     "tip": "会稍微多耗电。"
+    },
+    {
+     "name": "网络共享硬件加速",
+     "en": "Tethering hardware acceleration",
+     "desc": "热点分享时用硬件加速。",
+     "level": "ok",
+     "tip": "热点有问题时可以试着关掉。"
+    },
+    {
+     "name": "选择 USB 配置 / 默认 USB 配置",
+     "en": "Select / Default USB configuration",
+     "desc": "插上电脑时默认用充电、传文件（MTP）、传照片（PTP）、USB 网络共享或 MIDI。",
+     "level": "ok"
+    },
+    {
+     "name": "显示没有名称的蓝牙设备",
+     "en": "Show Bluetooth devices without names",
+     "desc": "搜索蓝牙时连没有名字的设备也显示。",
+     "level": "ok"
+    },
+    {
+     "name": "停用绝对音量功能",
+     "en": "Disable absolute volume",
+     "desc": "手机和蓝牙耳机的音量分开控制。",
+     "level": "try",
+     "tip": "耳机音量太大或太小、无法调整时可以试。"
+    },
+    {
+     "name": "蓝牙 AVRCP 版本",
+     "en": "Bluetooth AVRCP version",
+     "desc": "选择控制蓝牙播放的协议版本。",
+     "level": "try",
+     "tip": "耳机按键或歌曲信息不正常时可以试。"
+    },
+    {
+     "name": "蓝牙 MAP 版本",
+     "en": "Bluetooth MAP version",
+     "desc": "选择蓝牙读取短信的协议版本（车机常用）。",
+     "level": "try"
+    },
+    {
+     "name": "蓝牙音频编解码器",
+     "en": "Bluetooth audio codec",
+     "desc": "查看或切换蓝牙耳机的编码：SBC、AAC、aptX、aptX HD、LDAC、LC3 等。",
+     "level": "try",
+     "tip": "只能选耳机也支持的编码；重新连接后可能恢复默认。"
+    },
+    {
+     "name": "蓝牙音频采样率",
+     "en": "Bluetooth audio sample rate",
+     "desc": "设定编码的采样率，例如 44.1kHz、48kHz、96kHz。",
+     "level": "try"
+    },
+    {
+     "name": "蓝牙音频每样本位数",
+     "en": "Bluetooth audio bits per sample",
+     "desc": "设定 16、24 或 32 位。",
+     "level": "try"
+    },
+    {
+     "name": "蓝牙音频声道模式",
+     "en": "Bluetooth audio channel mode",
+     "desc": "单声道或立体声。",
+     "level": "try"
+    },
+    {
+     "name": "蓝牙音频 LDAC 编解码器：播放质量",
+     "en": "Bluetooth audio LDAC codec: playback quality",
+     "desc": "LDAC 的码率：音质优先（990kbps）、标准（660kbps）、连接优先（330kbps）或自动。",
+     "level": "try",
+     "tip": "选音质优先时距离远或环境复杂会断断续续。"
+    },
+    {
+     "name": "启用 / 停用可选编解码器",
+     "en": "Enable / Disable optional codecs",
+     "desc": "开启或关闭耳机额外支持的编码。",
+     "level": "try"
+    },
+    {
+     "name": "蓝牙 LE Audio",
+     "en": "Bluetooth LE audio",
+     "desc": "开启新一代低功耗蓝牙音频（LC3）。",
+     "level": "try",
+     "tip": "需要耳机支持。"
+    },
+    {
+     "name": "最大连接蓝牙音频设备数",
+     "en": "Maximum connected Bluetooth audio devices",
+     "desc": "同时连几个蓝牙音频设备。",
+     "level": "try"
+    },
+    {
+     "name": "停用蓝牙 A2DP 硬件卸载",
+     "en": "Disable Bluetooth A2DP hardware offload",
+     "desc": "蓝牙音频改用软件处理。",
+     "level": "no",
+     "tip": "部分人用来强制改编码，但可能增加耗电或断音。"
+    }
+   ]
+  },
+  {
+   "title": "输入",
+   "options": [
+    {
+     "name": "显示点按操作反馈",
+     "en": "Show taps",
+     "desc": "手指点到哪里就显示一个圆点，录屏教学好用。",
+     "level": "ok"
+    },
+    {
+     "name": "指针位置",
+     "en": "Pointer location",
+     "desc": "顶部显示触摸坐标，并画出手指移动轨迹。",
+     "level": "try"
+    }
+   ]
+  },
+  {
+   "title": "绘图",
+   "options": [
+    {
+     "name": "显示表面更新",
+     "en": "Show surface updates",
+     "desc": "画面更新时整个窗口闪一下。",
+     "level": "dev",
+     "tip": "画面会一直闪，对光敏感的人不要开。"
+    },
+    {
+     "name": "显示布局边界",
+     "en": "Show layout bounds",
+     "desc": "显示每个元素的边框和边距，看版面结构用。",
+     "level": "try"
+    },
+    {
+     "name": "强制使用从右到左的布局方向",
+     "en": "Force RTL layout direction",
+     "desc": "画面变成像阿拉伯文那样从右到左排列。",
+     "level": "dev"
+    },
+    {
+     "name": "窗口动画缩放",
+     "en": "Window animation scale",
+     "desc": "弹窗、对话框动画的速度。",
+     "level": "ok",
+     "tip": "改成 0.5x 会感觉更快；关闭最快但较突兀。"
+    },
+    {
+     "name": "过渡动画缩放",
+     "en": "Transition animation scale",
+     "desc": "页面切换动画的速度。",
+     "level": "ok",
+     "tip": "改成 0.5x 会感觉更快。"
+    },
+    {
+     "name": "动画程序时长缩放",
+     "en": "Animator duration scale",
+     "desc": "App 内部动画的速度。",
+     "level": "ok",
+     "tip": "改成 0.5x 会感觉更快；关闭可能让部分 App 的加载动画消失。"
+    },
+    {
+     "name": "模拟辅助显示设备",
+     "en": "Simulate secondary displays",
+     "desc": "在画面上叠一个假的第二屏幕，测试投屏用。",
+     "level": "dev"
+    },
+    {
+     "name": "最小宽度",
+     "en": "Smallest width",
+     "desc": "调整整体显示大小，数字越大画面能放越多东西。",
+     "level": "try",
+     "tip": "数值改太大字会很小，改太小可能排版错乱。"
+    },
+    {
+     "name": "刘海屏 / 显示屏剪裁",
+     "en": "Display cutout",
+     "desc": "模拟不同形状的刘海或挖孔。",
+     "level": "dev"
+    },
+    {
+     "name": "显示刷新频率",
+     "en": "Show refresh rate",
+     "desc": "左上角显示目前的屏幕刷新率（Hz）。",
+     "level": "ok",
+     "tip": "可以用来确认高刷新率有没有生效。"
+    },
+    {
+     "name": "覆盖强制深色模式",
+     "en": "Override force-dark",
+     "desc": "让不支持深色模式的 App 也强制变深色。",
+     "level": "try",
+     "tip": "部分 App 会变得难以阅读。"
+    }
+   ]
+  },
+  {
+   "title": "硬件加速渲染",
+   "options": [
+    {
+     "name": "显示视图更新",
+     "en": "Show view updates",
+     "desc": "用 GPU 画的元素更新时会闪烁。",
+     "level": "dev",
+     "tip": "画面会一直闪。"
+    },
+    {
+     "name": "显示硬件层更新",
+     "en": "Show hardware layers updates",
+     "desc": "硬件层更新时闪绿色。",
+     "level": "dev"
+    },
+    {
+     "name": "调试 GPU 过度绘制",
+     "en": "Debug GPU overdraw",
+     "desc": "用颜色显示每个像素被重复画了几次，开发者优化用。",
+     "level": "dev"
+    },
+    {
+     "name": "调试非矩形剪裁操作",
+     "en": "Debug non-rectangular clip operations",
+     "desc": "显示非矩形剪裁区域。",
+     "level": "dev"
+    },
+    {
+     "name": "强制进行 GPU 渲染",
+     "en": "Force GPU rendering",
+     "desc": "强制 App 用 GPU 画 2D 画面。新系统多半已没有这项。",
+     "level": "no",
+     "tip": "会增加耗电。"
+    },
+    {
+     "name": "强制启用 4x MSAA",
+     "en": "Force 4x MSAA",
+     "desc": "OpenGL ES 游戏和 App 开启 4 倍抗锯齿，画面边缘更平滑。",
+     "level": "try",
+     "tip": "会明显增加耗电和发热。"
+    },
+    {
+     "name": "停用 HW 叠加层",
+     "en": "Disable HW overlays",
+     "desc": "所有画面合成都改用 GPU。",
+     "level": "no",
+     "tip": "会增加耗电。"
+    },
+    {
+     "name": "模拟颜色空间",
+     "en": "Simulate color space",
+     "desc": "模拟色盲：全色盲、红绿色盲、蓝黄色盲等，设计配色时检查用。",
+     "level": "try"
+    },
+    {
+     "name": "设置 GPU 渲染程序",
+     "en": "Set GPU renderer",
+     "desc": "切换 OpenGL 或 Vulkan 渲染。",
+     "level": "no"
+    }
+   ]
+  },
+  {
+   "title": "媒体",
+   "options": [
+    {
+     "name": "停用 USB 音频转接",
+     "en": "Disable USB audio routing",
+     "desc": "插 USB 声卡或 USB 耳机时不要自动切换过去。",
+     "level": "try"
+    }
+   ]
+  },
+  {
+   "title": "监控",
+   "options": [
+    {
+     "name": "启用严格模式",
+     "en": "Strict mode enabled",
+     "desc": "App 在主线程做耗时操作时屏幕边框闪红。",
+     "level": "dev"
+    },
+    {
+     "name": "HWUI 呈现模式分析 / GPU 渲染模式分析",
+     "en": "Profile HWUI rendering",
+     "desc": "在屏幕上用长条图显示每一帧的绘制时间，绿线是 60fps 标准。",
+     "level": "try",
+     "tip": "可以用来粗略看哪里卡。"
+    }
+   ]
+  },
+  {
+   "title": "应用",
+   "options": [
+    {
+     "name": "不保留活动",
+     "en": "Don't keep activities",
+     "desc": "离开 App 画面后立刻销毁，测试 App 用。",
+     "level": "no",
+     "tip": "开着会让 App 一直重新载入、输入的内容消失。"
+    },
+    {
+     "name": "后台进程限制",
+     "en": "Background process limit",
+     "desc": "限制背景最多跑几个 App。",
+     "level": "no",
+     "tip": "会导致 App 一直重开、收不到通知。"
+    },
+    {
+     "name": "显示后台 ANR",
+     "en": "Show background ANRs",
+     "desc": "背景 App 没反应时也弹出「应用无响应」。",
+     "level": "dev"
+    },
+    {
+     "name": "显示通知渠道警告",
+     "en": "Show notification channel warnings",
+     "desc": "App 发出不合规定的通知时显示警告。",
+     "level": "dev"
+    },
+    {
+     "name": "强制允许将应用写入外部存储设备",
+     "en": "Force allow apps on external",
+     "desc": "让任何 App 都可以移到 SD 卡。",
+     "level": "try"
+    },
+    {
+     "name": "强制将活动设为可调整大小",
+     "en": "Force activities to be resizable",
+     "desc": "让所有 App 都能分屏或小窗。",
+     "level": "try",
+     "tip": "部分 App 画面可能错乱。"
+    },
+    {
+     "name": "启用可自由调整的窗口",
+     "en": "Enable freeform windows",
+     "desc": "开启自由调整大小的窗口。",
+     "level": "try"
+    },
+    {
+     "name": "在多窗口模式下启用不可调整大小",
+     "en": "Enable non-resizable in multi window",
+     "desc": "不支持分屏的 App 也能放进分屏。",
+     "level": "try"
+    },
+    {
+     "name": "强制使用桌面模式",
+     "en": "Force desktop mode",
+     "desc": "接外接显示器时显示桌面模式。",
+     "level": "try",
+     "tip": "需要手机支持视频输出。"
+    },
+    {
+     "name": "在外接显示屏上启用桌面体验功能",
+     "en": "Enable desktop experience features",
+     "desc": "Android 16 起外接显示器的桌面模式相关功能。",
+     "level": "try"
+    },
+    {
+     "name": "重置 ShortcutManager 调用频率限制",
+     "en": "Reset ShortcutManager rate-limiting",
+     "desc": "测试快捷方式功能用。",
+     "level": "dev"
+    },
+    {
+     "name": "待机应用",
+     "en": "Standby apps",
+     "desc": "查看和调整每个 App 的待机分组（影响后台活动）。",
+     "level": "try"
+    },
+    {
+     "name": "游戏驱动 / 游戏模式偏好",
+     "en": "Game driver preferences",
+     "desc": "指定游戏用的显卡驱动。",
+     "level": "no"
+    },
+    {
+     "name": "应用兼容性变更",
+     "en": "App compatibility changes",
+     "desc": "开关各 App 的新系统行为，开发者测试用。",
+     "level": "dev"
+    },
+    {
+     "name": "停用屏幕共享保护",
+     "en": "Disable screen share protections",
+     "desc": "屏幕共享时不再隐藏通知和密码等敏感内容。",
+     "level": "no",
+     "tip": "只适合演示或测试。"
+    },
+    {
+     "name": "重置为默认设置（自动填充等）",
+     "en": "Autofill / reset",
+     "desc": "测试自动填充功能的日志和设定。",
+     "level": "dev"
+    }
+   ]
+  }
+ ]
+}

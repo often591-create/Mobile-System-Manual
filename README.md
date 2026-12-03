@@ -25,6 +25,7 @@ data/brands.json    品牌、地区、系统版本目录
 data/<品牌>/*.json  每个系统版本的内容（功能、机型、升级时间）
 data/<品牌>/dev.json 开发者模式说明（品牌专属）
 data/dev-common.json 开发者模式说明（各品牌通用）
+data/dev-options.json 全部开发者选项清单（原生安卓）
 ```
 
 新增内容只需要改 `data/` 里的 JSON 文件，不用动网页程序。
