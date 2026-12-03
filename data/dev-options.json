@@ -1,5 +1,5 @@
 {
- "note": "以下以原生安卓（Android 14～16）的开发者选项为准。各品牌可能改名、换位置或隐藏部分选项，也可能新增自己的选项（见上面「这个品牌特有的地方」）。",
+ "note": "以下以原生安卓（Android 14～16）的开发者选项为准。各品牌可能改名、换位置或隐藏部分选项，也可能新增自己的选项（见上面「这个品牌特有的地方」）。 标有「实测有」的，是在对应手机上亲眼看到的；没标的不代表没有，可能只是还没核对。",
  "levels": {
   "ok": "可以放心用",
   "try": "可以试，记得改回",
@@ -21,48 +21,72 @@
      "name": "内存",
      "en": "Memory",
      "desc": "查看过去 3～24 小时的平均内存使用量，以及每个 App 占用多少。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "错误报告",
      "en": "Take bug report",
      "desc": "收集手机目前的日志，方便回报问题给开发者或客服。",
      "level": "ok",
-     "tip": "日志可能包含个人信息，只传给信任的对象。"
+     "tip": "日志可能包含个人信息，只传给信任的对象。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "桌面备份密码",
      "en": "Desktop backup password",
      "desc": "设定用电脑 adb backup 备份时的密码。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "保持唤醒状态",
      "en": "Stay awake",
      "desc": "充电时屏幕不会自动关闭。",
      "level": "try",
-     "tip": "OLED 屏长时间显示同一画面可能烧屏。"
+     "tip": "OLED 屏长时间显示同一画面可能烧屏。",
+     "seen": [
+      "vivo"
+     ],
+     "alias": {
+      "vivo": "不锁定屏幕"
+     }
     },
     {
      "name": "启用蓝牙 HCI 信息收集日志",
      "en": "Enable Bluetooth HCI snoop log",
      "desc": "记录蓝牙封包，开发者分析蓝牙问题用。",
      "level": "dev",
-     "tip": "会持续写入储存空间，不用时关掉。"
+     "tip": "会持续写入储存空间，不用时关掉。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "OEM 解锁",
      "en": "OEM unlocking",
      "desc": "允许解锁 Bootloader，刷机或 ROOT 前要打开。",
      "level": "no",
-     "tip": "解锁会清空资料、降低安全性，部分品牌失去保修或支付功能。"
+     "tip": "解锁会清空资料、降低安全性，部分品牌失去保修或支付功能。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "正在运行的服务",
      "en": "Running services",
      "desc": "查看目前在背景运行的服务和占用的内存，也能手动停止。",
      "level": "ok",
-     "tip": "停止系统服务可能导致功能异常。"
+     "tip": "停止系统服务可能导致功能异常。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "颜色模式 / 图片颜色模式",
@@ -74,25 +98,55 @@
      "name": "WebView 实现",
      "en": "WebView implementation",
      "desc": "选择 App 内网页使用哪个 WebView 引擎。",
-     "level": "no"
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "自动系统更新",
      "en": "Automatic system updates",
      "desc": "重启时自动安装系统更新。部分品牌把这个功能放在系统更新设置里。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "演示模式",
      "en": "Demo mode / System UI demo mode",
      "desc": "让状态栏显示固定的时间和满格信号，截图或录教学用。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "快捷设置开发者图块",
      "en": "Quick settings developer tiles",
      "desc": "把常用的开发者选项加到下拉控制中心。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "语法性别",
+     "en": "Grammatical gender",
+     "desc": "设置系统对你称呼时使用的语法性别（部分语言才有影响）。",
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "启动画面（SplashScreen）",
+     "en": "SplashScreen",
+     "desc": "开启后，支持新版启动画面接口的 App 会显示对应的启动动画效果。",
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -104,83 +158,112 @@
      "en": "USB debugging",
      "desc": "用数据线连接电脑使用 adb 工具。第一次连接时会弹窗要你确认电脑。",
      "level": "try",
-     "tip": "不用时关掉，不要在公共电脑上允许。"
+     "tip": "不用时关掉，不要在公共电脑上允许。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "撤销 USB 调试授权",
      "en": "Revoke USB debugging authorizations",
      "desc": "清除所有曾经允许过的电脑，之后要重新确认。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "停用 adb 授权超时功能",
      "en": "Disable adb authorization timeout",
      "desc": "让已授权的电脑永远有效，不会在 7 天后过期。",
-     "level": "no"
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "无线调试",
      "en": "Wireless debugging",
      "desc": "Android 11 起可以用 Wi-Fi 代替数据线连 adb，需要先配对。",
      "level": "try",
-     "tip": "连上公共 Wi-Fi 时不要开。"
+     "tip": "连上公共 Wi-Fi 时不要开。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "错误报告快捷方式",
      "en": "Bug report shortcut",
      "desc": "在电源键菜单加入「错误报告」按钮。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "启用详细供应商日志记录",
      "en": "Enable verbose vendor logging",
      "desc": "错误报告会包含更多厂商日志。",
      "level": "dev",
-     "tip": "可能包含隐私信息并占用更多空间。"
-    },
-    {
-     "name": "选择模拟位置信息应用",
-     "en": "Select mock location app",
-     "desc": "选一个 App 来提供假的 GPS 位置。",
-     "level": "dev",
-     "tip": "部分 App 会检测虚拟定位并封号或拒绝服务。"
+     "tip": "可能包含隐私信息并占用更多空间。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "启用视图属性检查功能",
      "en": "Enable view attribute inspection",
      "desc": "让 Android Studio 的版面检查工具读到更多属性。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "选择调试应用",
      "en": "Select debug app",
      "desc": "指定要调试的 App。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "等待调试器",
      "en": "Wait for debugger",
      "desc": "被选的 App 会等调试器连上才开始运行。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "通过 USB 验证应用",
      "en": "Verify apps over USB",
      "desc": "用 adb 安装的 App 也会做安全检查。",
      "level": "ok",
-     "tip": "建议保持开启。"
+     "tip": "建议保持开启。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "验证可调试应用的字节码",
      "en": "Verify bytecode of debuggable apps",
      "desc": "检查可调试 App 的程序码。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "日志记录器缓冲区大小",
      "en": "Logger buffer sizes",
      "desc": "设定日志可以保存多少，例如 256K、1M。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "在设备上持久保存日志",
@@ -193,25 +276,85 @@
      "name": "功能标记",
      "en": "Feature flags",
      "desc": "开启系统中还在测试的功能。",
-     "level": "no"
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "启用 GPU 调试层",
      "en": "Enable GPU debug layers",
      "desc": "允许加载 Vulkan 验证层，图形开发用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "实验功能：启用 ANGLE",
+     "en": "Enable ANGLE (experimental)",
+     "desc": "让 ANGLE 作为默认的 OpenGL ES 驱动。实验阶段，可能和部分相机、视频 App 不兼容。",
+     "level": "no",
+     "seen": [
+      "vivo"
+     ],
+     "tip": "先备份资料再开；出问题就关掉。"
+    },
+    {
+     "name": "ANGLE 偏好设置",
+     "en": "ANGLE preferences",
+     "desc": "针对单个 App 选择是否使用 ANGLE。",
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "图形驱动程序偏好设置",
      "en": "Graphics driver preferences",
      "desc": "让指定 App 使用不同的显卡驱动（例如测试版驱动）。",
-     "level": "no"
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "系统跟踪",
      "en": "System tracing",
      "desc": "录制系统运行记录，分析卡顿用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "允许在「设置」页面上叠加显示应用",
+     "en": "Allow overlays on Settings",
+     "desc": "允许悬浮窗 App 盖在系统设置页面上。默认关闭是为了防止恶意 App 骗你点授权。",
+     "level": "no",
+     "seen": [
+      "vivo"
+     ],
+     "tip": "不要开，除非你很清楚在做什么。"
+    },
+    {
+     "name": "允许模拟调制解调器",
+     "en": "Allow mock modem",
+     "desc": "让设备运行模拟调制解调器服务，用于检测和设备测试。",
+     "level": "no",
+     "seen": [
+      "vivo"
+     ],
+     "tip": "正常使用不要开。"
+    },
+    {
+     "name": "Trace 调试",
+     "en": "Trace debugging",
+     "desc": "vivo 机型上看到的开关，开启后记录追踪信息供调试分析，说明较少。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -219,108 +362,194 @@
    "title": "网络",
    "options": [
     {
+     "name": "5G 网络模式",
+     "en": "5G network mode",
+     "desc": "选择 5G 的连接方式，默认「自动选择（建议）」。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ],
+     "tip": "乱改可能掉网或更耗电。"
+    },
+    {
      "name": "无线显示认证",
      "en": "Wireless display certification",
      "desc": "Wi-Fi Display（无线投屏）认证测试用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "启用 WLAN 详细日志记录",
      "en": "Enable Wi-Fi verbose logging",
      "desc": "Wi-Fi 日志会更详细，选网络时会显示信号数值。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "WLAN 扫描调节",
      "en": "Wi-Fi scan throttling",
      "desc": "限制 App 扫描 Wi-Fi 的次数来省电。",
      "level": "ok",
-     "tip": "建议保持开启。"
+     "tip": "建议保持开启。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "WLAN 非持久性 MAC 地址随机化",
      "en": "Wi-Fi non-persistent MAC randomization",
      "desc": "每次连接都换一个随机 MAC 地址，隐私更好。",
      "level": "try",
-     "tip": "部分公司或学校网络会因此认不到你的设备。"
+     "tip": "部分公司或学校网络会因此认不到你的设备。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "始终开启移动数据网络",
      "en": "Mobile data always active",
      "desc": "连着 Wi-Fi 时也保持流动数据待命，切换更快。",
      "level": "try",
-     "tip": "会稍微多耗电。"
+     "tip": "会稍微多耗电。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "网络共享硬件加速",
      "en": "Tethering hardware acceleration",
      "desc": "热点分享时用硬件加速。",
      "level": "ok",
-     "tip": "热点有问题时可以试着关掉。"
+     "tip": "热点有问题时可以试着关掉。",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "网络下载速率限制",
+     "en": "Network download rate limit",
+     "desc": "设置网络带宽下载速率上限，会套用到所有提供网络连接的网络。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ],
+     "tip": "测试用，记得改回无限制。"
     },
     {
      "name": "选择 USB 配置 / 默认 USB 配置",
      "en": "Select / Default USB configuration",
      "desc": "插上电脑时默认用充电、传文件（MTP）、传照片（PTP）、USB 网络共享或 MIDI。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "显示没有名称的蓝牙设备",
      "en": "Show Bluetooth devices without names",
      "desc": "搜索蓝牙时连没有名字的设备也显示。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "停用绝对音量功能",
      "en": "Disable absolute volume",
      "desc": "手机和蓝牙耳机的音量分开控制。",
      "level": "try",
-     "tip": "耳机音量太大或太小、无法调整时可以试。"
+     "tip": "耳机音量太大或太小、无法调整时可以试。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙 AVRCP 版本",
      "en": "Bluetooth AVRCP version",
      "desc": "选择控制蓝牙播放的协议版本。",
      "level": "try",
-     "tip": "耳机按键或歌曲信息不正常时可以试。"
+     "tip": "耳机按键或歌曲信息不正常时可以试。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙 MAP 版本",
      "en": "Bluetooth MAP version",
      "desc": "选择蓝牙读取短信的协议版本（车机常用）。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "HD 高解析音讯",
+     "en": "HD audio",
+     "desc": "开启后优先用高解析音频传输（需耳机支持）。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙音频编解码器",
      "en": "Bluetooth audio codec",
      "desc": "查看或切换蓝牙耳机的编码：SBC、AAC、aptX、aptX HD、LDAC、LC3 等。",
      "level": "try",
-     "tip": "只能选耳机也支持的编码；重新连接后可能恢复默认。"
+     "tip": "只能选耳机也支持的编码；重新连接后可能恢复默认。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙音频采样率",
      "en": "Bluetooth audio sample rate",
      "desc": "设定编码的采样率，例如 44.1kHz、48kHz、96kHz。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙音频每样本位数",
      "en": "Bluetooth audio bits per sample",
      "desc": "设定 16、24 或 32 位。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙音频声道模式",
      "en": "Bluetooth audio channel mode",
      "desc": "单声道或立体声。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "蓝牙音频 LDAC 编解码器：播放质量",
      "en": "Bluetooth audio LDAC codec: playback quality",
      "desc": "LDAC 的码率：音质优先（990kbps）、标准（660kbps）、连接优先（330kbps）或自动。",
      "level": "try",
-     "tip": "选音质优先时距离远或环境复杂会断断续续。"
+     "tip": "选音质优先时距离远或环境复杂会断断续续。",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "蓝牙音频 LHDC 编解码器：播放质量",
+     "en": "Bluetooth Audio LHDC Codec: Playback Quality",
+     "desc": "选择 LHDC 编码的播放质量。只有连接支持 LHDC 的耳机时才可选。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "启用 / 停用可选编解码器",
@@ -339,14 +568,20 @@
      "name": "最大连接蓝牙音频设备数",
      "en": "Maximum connected Bluetooth audio devices",
      "desc": "同时连几个蓝牙音频设备。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "停用蓝牙 A2DP 硬件卸载",
      "en": "Disable Bluetooth A2DP hardware offload",
      "desc": "蓝牙音频改用软件处理。",
      "level": "no",
-     "tip": "部分人用来强制改编码，但可能增加耗电或断音。"
+     "tip": "部分人用来强制改编码，但可能增加耗电或断音。",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -357,13 +592,19 @@
      "name": "显示点按操作反馈",
      "en": "Show taps",
      "desc": "手指点到哪里就显示一个圆点，录屏教学好用。",
-     "level": "ok"
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "指针位置",
      "en": "Pointer location",
      "desc": "顶部显示触摸坐标，并画出手指移动轨迹。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -375,73 +616,124 @@
      "en": "Show surface updates",
      "desc": "画面更新时整个窗口闪一下。",
      "level": "dev",
-     "tip": "画面会一直闪，对光敏感的人不要开。"
+     "tip": "画面会一直闪，对光敏感的人不要开。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "显示布局边界",
      "en": "Show layout bounds",
      "desc": "显示每个元素的边框和边距，看版面结构用。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "强制使用从右到左的布局方向",
      "en": "Force RTL layout direction",
      "desc": "画面变成像阿拉伯文那样从右到左排列。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "窗口动画缩放",
      "en": "Window animation scale",
      "desc": "弹窗、对话框动画的速度。",
      "level": "ok",
-     "tip": "改成 0.5x 会感觉更快；关闭最快但较突兀。"
+     "tip": "改成 0.5x 会感觉更快；关闭最快但较突兀。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "过渡动画缩放",
      "en": "Transition animation scale",
      "desc": "页面切换动画的速度。",
      "level": "ok",
-     "tip": "改成 0.5x 会感觉更快。"
+     "tip": "改成 0.5x 会感觉更快。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "动画程序时长缩放",
      "en": "Animator duration scale",
      "desc": "App 内部动画的速度。",
      "level": "ok",
-     "tip": "改成 0.5x 会感觉更快；关闭可能让部分 App 的加载动画消失。"
+     "tip": "改成 0.5x 会感觉更快；关闭可能让部分 App 的加载动画消失。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "模拟辅助显示设备",
      "en": "Simulate secondary displays",
      "desc": "在画面上叠一个假的第二屏幕，测试投屏用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "最小宽度",
      "en": "Smallest width",
      "desc": "调整整体显示大小，数字越大画面能放越多东西。",
      "level": "try",
-     "tip": "数值改太大字会很小，改太小可能排版错乱。"
+     "tip": "数值改太大字会很小，改太小可能排版错乱。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "刘海屏 / 显示屏剪裁",
      "en": "Display cutout",
      "desc": "模拟不同形状的刘海或挖孔。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "透明导航栏",
+     "en": "Transparent navigation bar",
+     "desc": "使用透明色作为导航栏的默认背景色。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "显示刷新频率",
      "en": "Show refresh rate",
      "desc": "左上角显示目前的屏幕刷新率（Hz）。",
      "level": "ok",
-     "tip": "可以用来确认高刷新率有没有生效。"
+     "tip": "可以用来确认高刷新率有没有生效。",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "显示 HDR/SDR 比率",
+     "en": "Show HDR/SDR ratio",
+     "desc": "显示当前的 HDR/SDR 比率，调试 HDR 内容用。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "覆盖强制深色模式",
      "en": "Override force-dark",
      "desc": "让不支持深色模式的 App 也强制变深色。",
      "level": "try",
-     "tip": "部分 App 会变得难以阅读。"
+     "tip": "部分 App 会变得难以阅读。",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -453,25 +745,46 @@
      "en": "Show view updates",
      "desc": "用 GPU 画的元素更新时会闪烁。",
      "level": "dev",
-     "tip": "画面会一直闪。"
+     "tip": "画面会一直闪。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "显示硬件层更新",
      "en": "Show hardware layers updates",
      "desc": "硬件层更新时闪绿色。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "调试 GPU 过度绘制",
      "en": "Debug GPU overdraw",
      "desc": "用颜色显示每个像素被重复画了几次，开发者优化用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "调试非矩形剪裁操作",
      "en": "Debug non-rectangular clip operations",
      "desc": "显示非矩形剪裁区域。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "允许窗口级模糊处理",
+     "en": "Allow window-level blur",
+     "desc": "允许系统对窗口层级做模糊（毛玻璃）效果。关了之后部分模糊效果会消失。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "强制进行 GPU 渲染",
@@ -485,20 +798,29 @@
      "en": "Force 4x MSAA",
      "desc": "OpenGL ES 游戏和 App 开启 4 倍抗锯齿，画面边缘更平滑。",
      "level": "try",
-     "tip": "会明显增加耗电和发热。"
+     "tip": "会明显增加耗电和发热。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "停用 HW 叠加层",
      "en": "Disable HW overlays",
      "desc": "所有画面合成都改用 GPU。",
      "level": "no",
-     "tip": "会增加耗电。"
+     "tip": "会增加耗电。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "模拟颜色空间",
      "en": "Simulate color space",
      "desc": "模拟色盲：全色盲、红绿色盲、蓝黄色盲等，设计配色时检查用。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "设置 GPU 渲染程序",
@@ -515,7 +837,28 @@
      "name": "停用 USB 音频转接",
      "en": "Disable USB audio routing",
      "desc": "插 USB 声卡或 USB 耳机时不要自动切换过去。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "媒体转码设置",
+     "en": "Media transcoding settings",
+     "desc": "设置系统是否自动转换媒体格式（如 HEVC 转 AVC）以兼容旧 App。",
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "媒体 DRM 设置",
+     "en": "Media DRM settings",
+     "desc": "查看和调整数字版权（DRM）相关设置。",
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -526,14 +869,20 @@
      "name": "启用严格模式",
      "en": "Strict mode enabled",
      "desc": "App 在主线程做耗时操作时屏幕边框闪红。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "HWUI 呈现模式分析 / GPU 渲染模式分析",
      "en": "Profile HWUI rendering",
      "desc": "在屏幕上用长条图显示每一帧的绘制时间，绿线是 60fps 标准。",
      "level": "try",
-     "tip": "可以用来粗略看哪里卡。"
+     "tip": "可以用来粗略看哪里卡。",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   },
@@ -545,51 +894,93 @@
      "en": "Don't keep activities",
      "desc": "离开 App 画面后立刻销毁，测试 App 用。",
      "level": "no",
-     "tip": "开着会让 App 一直重新载入、输入的内容消失。"
+     "tip": "开着会让 App 一直重新载入、输入的内容消失。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "后台进程限制",
      "en": "Background process limit",
      "desc": "限制背景最多跑几个 App。",
      "level": "no",
-     "tip": "会导致 App 一直重开、收不到通知。"
+     "tip": "会导致 App 一直重开、收不到通知。",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "后台检查",
+     "en": "Background check",
+     "desc": "查看各 App 的后台状态检查，用于排查后台行为。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "始终显示崩溃对话框",
+     "en": "Always show crash dialog",
+     "desc": "App 崩溃时每次都弹出对话框。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "显示后台 ANR",
      "en": "Show background ANRs",
      "desc": "背景 App 没反应时也弹出「应用无响应」。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "显示通知渠道警告",
      "en": "Show notification channel warnings",
      "desc": "App 发出不合规定的通知时显示警告。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "强制允许将应用写入外部存储设备",
      "en": "Force allow apps on external",
      "desc": "让任何 App 都可以移到 SD 卡。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "强制将活动设为可调整大小",
      "en": "Force activities to be resizable",
      "desc": "让所有 App 都能分屏或小窗。",
      "level": "try",
-     "tip": "部分 App 画面可能错乱。"
+     "tip": "部分 App 画面可能错乱。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "启用可自由调整的窗口",
      "en": "Enable freeform windows",
      "desc": "开启自由调整大小的窗口。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "在多窗口模式下启用不可调整大小",
      "en": "Enable non-resizable in multi window",
      "desc": "不支持分屏的 App 也能放进分屏。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "强制使用桌面模式",
@@ -602,19 +993,37 @@
      "name": "在外接显示屏上启用桌面体验功能",
      "en": "Enable desktop experience features",
      "desc": "Android 16 起外接显示器的桌面模式相关功能。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "重置 ShortcutManager 调用频率限制",
      "en": "Reset ShortcutManager rate-limiting",
      "desc": "测试快捷方式功能用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "停止限制子进程",
+     "en": "Disable child process restrictions",
+     "desc": "停止限制 App 子进程的系统资源用量。",
+     "level": "no",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "待机应用",
      "en": "Standby apps",
      "desc": "查看和调整每个 App 的待机分组（影响后台活动）。",
-     "level": "try"
+     "level": "try",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "游戏驱动 / 游戏模式偏好",
@@ -626,22 +1035,110 @@
      "name": "应用兼容性变更",
      "en": "App compatibility changes",
      "desc": "开关各 App 的新系统行为，开发者测试用。",
-     "level": "dev"
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "停用屏幕共享保护",
      "en": "Disable screen share protections",
      "desc": "屏幕共享时不再隐藏通知和密码等敏感内容。",
      "level": "no",
-     "tip": "只适合演示或测试。"
+     "tip": "只适合演示或测试。",
+     "seen": [
+      "vivo"
+     ]
     },
     {
      "name": "重置为默认设置（自动填充等）",
      "en": "Autofill / reset",
      "desc": "测试自动填充功能的日志和设定。",
      "level": "dev"
+    },
+    {
+     "name": "自动填充：记录级别",
+     "en": "Autofill: log level",
+     "desc": "设置自动填充服务的日志记录详细程度，默认关闭。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "自动填充：每个会话的请求数上限",
+     "en": "Autofill: max requests per session",
+     "desc": "限制单个自动填充会话的请求数，默认 10。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    },
+    {
+     "name": "自动填充：可见数据集数量上限",
+     "en": "Autofill: max visible datasets",
+     "desc": "限制自动填充下拉里可见的数据集数量，默认使用系统值。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "存储",
+   "options": [
+    {
+     "name": "共用数据",
+     "en": "Shared data (blobs)",
+     "desc": "查看和管理 App 之间共用的数据块。没有共用数据时灰掉不能点。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "位置",
+   "options": [
+    {
+     "name": "选择模拟位置信息应用",
+     "en": "Select mock location app",
+     "desc": "选择一个 App 来伪造定位。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ],
+     "tip": "不用时设成「未设定」，否则地图和打卡类 App 可能定位异常。"
+    },
+    {
+     "name": "强制启用完整的 GNSS 测量",
+     "en": "Force full GNSS measurements",
+     "desc": "工作周期关闭时仍追踪所有 GNSS 星座和频率，耗电增加，测定位用。",
+     "level": "dev",
+     "seen": [
+      "vivo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "输入法",
+   "options": [
+    {
+     "name": "触控笔手写",
+     "en": "Stylus handwriting",
+     "desc": "开启后，焦点在输入框时，输入法会接收触控笔的 MotionEvent，用来手写输入。",
+     "level": "ok",
+     "seen": [
+      "vivo"
+     ]
     }
    ]
   }
- ]
+ ],
+ "seen_labels": {
+  "vivo": "X200 Ultra 实测有"
+ }
 }

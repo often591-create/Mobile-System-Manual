@@ -101,7 +101,7 @@
       ${d.enable_note ? `<div class="notice">${esc(d.enable_note)}</div>` : ""}
       ${secs(d.sections)}
       ${secs(c.sections)}
-      ${allOptions(o)}
+      ${allOptions(o, bid)}
       <h2>资料来源</h2>
       <ul class="src">${sources.map(s =>
         `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>`;
@@ -123,7 +123,7 @@
     });
   }
 
-  function allOptions(o) {
+  function allOptions(o, bid) {
     const total = o.categories.reduce((n, c) => n + c.options.length, 0);
     const legend = Object.entries(o.levels).map(([k, v]) =>
       `<span class="lv lv-${k}">${esc(v)}</span>`).join(" ");
@@ -133,8 +133,9 @@
       <input id="optSearch" class="search" type="search" placeholder="搜索选项，例如：动画、蓝牙、USB">
       <div id="allOpts" class="models">${o.categories.map(cat => `<details>
         <summary>${esc(cat.title)}（${cat.options.length} 项）</summary>
-        ${cat.options.map(x => `<div class="opt" data-k="${esc((x.name + " " + x.en + " " + x.desc).toLowerCase())}">
-          <div class="n">${esc(x.name)} <span class="lv lv-${x.level}">${esc(o.levels[x.level])}</span></div>
+        ${cat.options.map(x => `<div class="opt" data-k="${esc((x.name + " " + x.en + " " + x.desc + " " + Object.values(x.alias || {}).join(" ")).toLowerCase())}">
+          <div class="n">${esc(x.name)} <span class="lv lv-${x.level}">${esc(o.levels[x.level])}</span>${(x.seen || []).includes(bid) ? ` <span class="lv lv-seen">${esc((o.seen_labels || {})[bid] || "实测有")}</span>` : ""}</div>
+          ${x.alias && x.alias[bid] ? `<div class="en">这个品牌显示为：${esc(x.alias[bid])}</div>` : ""}
           <div class="en">${esc(x.en)}</div>
           <div class="d">${esc(x.desc)}</div>
           ${x.tip ? `<div class="note">${esc(x.tip)}</div>` : ""}
